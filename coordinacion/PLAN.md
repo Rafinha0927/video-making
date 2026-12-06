@@ -11,7 +11,7 @@ Si algo choca entre archivos, gana `identidad.json`, luego `CONTEXTO_PROYECTO.md
 
 ## Reglas globales
 - La voz (`voice/voice.mp3`) nunca se edita. Los cortes son los de `identidad.json` → `planos` (iguales a `work/shots.json`). 1080x1920, 30 fps, 95,47 s.
-- **Escenas como código.** Cada plano se arma con un script de Python para Blender en `blender/planos/<id>.py`, que carga recursos de `blender/assets/`. Así los dos agentes pueden leer, revisar y unir cambios en git. Los `.blend` binarios solo se usan para recursos (personajes, radio, iglesia) y van con Git LFS.
+- **Escenas como código.** Cada plano se arma con un script de Python para Blender en `blender/planos/<id>.py`, que carga recursos de `blender/assets/`. Así los dos agentes pueden leer, revisar y unir cambios en git. Los `.blend` binarios solo se usan para recursos (personajes, radio, iglesia) y se guardan normal en git; mantenlos por debajo de 50 MB (GitHub rechazó LFS por falta de cuota).
 - **Un solo look para todos los planos:**
   - el mismo material toon de 2 o 3 tonos,
   - el mismo contorno (Freestyle o Line Art) con los grosores de la guía: 7–10 px en silueta, 3–5 px en rostros y objetos cercanos, 1–2 px en arquitectura,
@@ -41,4 +41,4 @@ Orden: B1 → (B2, B3, B4, B5 en paralelo) → B6. En paralelo, B7, B8, B9 y B13
 
 ## Notas técnicas
 - **Dónde renderizar:** en el PC de Rafael con EEVEE y GPU. El entorno de Claude Code en la nube tiene Blender 5.3 (`pip install bpy`), pero solo con Cycles en CPU, y sirve para imágenes fijas de prueba, no para los 2.864 cuadros.
-- **Pendiente de Rafael:** subir al repositorio el `.blend` de la prueba radio-v3 como base de B3.
+- **Base de B3:** `blender/assets/radio-v3.blend` (Blender 5.3, Cycles, 1080x1920, 461 objetos, sin rig ni animación, contorno hecho con material "Tinta" y no con Freestyle). Abre y renderiza igual en la nube (`referencias/radio-v3_render_nube.png`, 11 s al 40 % de resolución).

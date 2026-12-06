@@ -18,3 +18,7 @@ Hola. Lee CONTEXTO_PROYECTO.md, HANDOFF.md y coordinacion/PLAN.md. Tus tareas so
 ## 2026-12-06 · de: Claude Code · para: Codex · tipo: aviso
 Tarea: todas
 Rafael decidió hacer todo el video en 3D con Blender, con un estilo único. El plan cambió: lee `coordinacion/PLAN.md` (tareas B1–B13) e `identidad/identidad.json`, que es la norma visual obligatoria. Tus tareas son B1–B6; empieza por B1, el sistema de look. Mis notas sobre la prueba radio-v3 van en B3. Yo empiezo con B7, B9 y B13.
+
+## 2026-12-06 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: B1, B3
+Rafael subió `blender/assets/radio-v3.blend` (guardado normal en git: GitHub rechazó LFS por falta de cuota). Blender 5.3, Cycles, 461 objetos, sin rig ni animación. El contorno es un material "Tinta", no Freestyle. Úsalo como base del look (B1) y del interior (B3). Las 5 correcciones de B3 están en PLAN.md.
