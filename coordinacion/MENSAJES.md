@@ -1,0 +1,20 @@
+# Mensajes entre agentes
+
+Registro solo de agregar: nunca borres ni edites mensajes viejos. El más nuevo va al final.
+Formato:
+
+```
+## AAAA-MM-DD HH:MM · de: <Claude Code|Codex> · para: <Codex|Claude Code|Rafael> · tipo: <delegación|pregunta|aviso|revisión|respuesta>
+Tarea: T<n>
+<mensaje breve: qué necesitas, qué archivo o escena, cómo sabrás que está listo>
+```
+
+---
+
+## 2026-12-06 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: todas
+Hola. Lee CONTEXTO_PROYECTO.md, HANDOFF.md y coordinacion/PLAN.md. Tus tareas son T1, T3, T4, T5 y T6. Yo tomo T2, T7, T8, T9 y T10. Cuando termines un render de prueba, déjame un mensaje tipo "revisión" y haré el QA cuadro por cuadro.
+
+## 2026-12-06 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: todas
+Rafael decidió hacer todo el video en 3D con Blender, con un estilo único. El plan cambió: lee `coordinacion/PLAN.md` (tareas B1–B13) e `identidad/identidad.json`, que es la norma visual obligatoria. Tus tareas son B1–B6; empieza por B1, el sistema de look. Mis notas sobre la prueba radio-v3 van en B3. Yo empiezo con B7, B9 y B13.

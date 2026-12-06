@@ -1,0 +1,230 @@
+{
+  "meta": {
+    "name": "Tinta y ámbar",
+    "version": 2,
+    "referencia": "armero-concepto.png",
+    "uso": "Dirección de arte para cortos verticales. La imagen es conceptual y no documenta la geografía ni la hora real.",
+    "prueba": "radio-v3.png",
+    "alcance": "Dirección de arte del canal. La escena de la radio es una prueba fija de Blender. Los otros planos son propuestas."
+  },
+  "design_system": {
+    "formato": "1080 × 1920, 30 fps. Una acción dominante por plano. Mantener caras, manos y pistas lejos de los controles laterales y el pie de pantalla.",
+    "paleta_propuesta": {
+      "tinta": "#211514",
+      "luz": "#FFAC48",
+      "altas_luces": "#FFE3B6",
+      "sombra": "#123544",
+      "noche": "#091C29",
+      "acento_de_Andres": "#F5A400"
+    },
+    "linea": "A 1080 px de ancho, probar 7–10 px en silueta de personaje en plano medio, 3–5 px en rostro y objetos cercanos, 1–2 px en arquitectura. Perder línea con la distancia. Comprobar a 360 px y en movimiento.",
+    "texto": "Montserrat Black o una sans de peso 900. Probar 76 px sobre un ancho de 1080, contorno de tinta de 8 px y relleno marfil. Destacar en ámbar una sola palabra. Agrupar de dos a cuatro palabras y respetar unidades de sentido.",
+    "composicion": "Comenzar con el texto al 70 % de la altura y dejar libre el 18 % inferior y el 14 % derecho. Son márgenes de prueba. Revisar con los controles de cada plataforma y mover el bloque completo si cubre una mano, la mirada o la pista."
+  },
+  "design_style": {
+    "constantes": "Personajes originales 2D de silueta clara y dos tonos de sombra. Escenarios 3D con materiales táctiles. Un objeto reconocible abre y cierra la historia. El brillo más intenso señala lo que importa.",
+    "variacion": "Cada historia elige un objeto, un color de acento y una fuente de luz propios. En misterio, aislar la pista con luz lateral. En aventura, usar planos abiertos y desplazamientos. En tragedia, acercarse a los personajes y dejar en reposo el desenlace.",
+    "armero": [
+      "El dial en primer plano refleja la ventana. Cambiar el foco a Andrés al escuchar la advertencia.",
+      "Presentar la iglesia en tres cuartos, torre lateral, reloj y cúpula posterior. Respetar la hora narrada. Reservar el sol bajo para una transición temporal.",
+      "Con el apagón desaparece el ámbar del dial. Mantener legibles los ojos en azul frío.",
+      "Mostrar el glaciar y seguir el agua hasta el cauce. Un árbol arrastrado da escala al lahar. Separar los planos geográficos para evitar una falsa proximidad entre volcán y pueblo.",
+      "Amanecer pálido, cámara quieta y rostros agotados. Volver al encuadre inicial de la radio para cerrar el bucle."
+    ]
+  },
+  "visual_effects": {
+    "vidrio": "Reflejar una fuente reconocible. Variar el reflejo con el ángulo de cámara y preservar la lectura del dial.",
+    "optica": "Destello breve al descubrir el sol tras un borde. Apagarlo al ocultarse. Evitar velos sobre ojos, texto o reloj.",
+    "integracion": "Luz de borde en el lado iluminado del personaje, sombra de contacto en pies y manos, perspectiva atmosférica en fondos. Comprobar que la línea no parpadee.",
+    "camara": "Probar focales equivalentes a 50–65 mm en detalles y 28–35 mm en exteriores. Mover la cámara para revelar información. Revisar la silueta al inicio, mitad y cierre del movimiento."
+  },
+  "oficio": {
+    "Personaje y actuación": [
+      [
+        "Una silueta que cuenta",
+        "A 360 px de ancho deben distinguirse la inclinación de la cabeza y el apoyo del cuerpo. En plano entero comprobar ambos pies, la sombra de contacto y la unión de las piernas bajo el vestuario. En detalle, cortar por el torso y evitar las articulaciones."
+      ],
+      [
+        "Primero los ojos",
+        "Andrés mira el dial, baja las cejas y después inclina el cuerpo. Separar los gestos unos fotogramas. Para el miedo, tensar los hombros. Para el duelo, bajar la mirada y aflojar la mandíbula."
+      ],
+      [
+        "Una familia reconocible",
+        "Conservar la chaqueta mostaza y el flequillo lateral de Andrés. Dar al padre hombros anchos, postura adulta y mayor altura a igual distancia. Sofía lleva rosado y una zancada corta. Verificar proporciones en un plano compartido."
+      ]
+    ],
+    "Luz y materiales": [
+      [
+        "La luz tiene un origen",
+        "Ubicar la fuente antes de añadir brillos. En casa, la ventana recorta el pelo y dibuja una diagonal en el muro. El dial puede teñir el latón cercano. Al apagarse, ese rebote desaparece con él."
+      ],
+      [
+        "Tres superficies, tres respuestas",
+        "En vidrio, una franja inclinada que cambia con la cámara. En latón, filos luminosos y desgaste en los mandos. En madera, veta alineada con la tabla y brillo ancho. Evitar que la rejilla produzca ondas al reducir la imagen."
+      ],
+      [
+        "Aire y profundidad",
+        "Dejar el contraste más alto en el rostro y la pista. Reservar polvo para el haz de luz, ceniza para el exterior y lluvia fina para la tormenta. Si al pausar una partícula parece una barra, alejarla de cámara."
+      ]
+    ],
+    "Cámara y ritmo": [
+      [
+        "El primer segundo",
+        "Abrir sobre el vidrio. Al oír «radio», llevar el foco a los ojos y revelar el apoyo de la mano. La prueba de cuerpo entero sirve para revisar anatomía. El montaje puede abrir con un detalle."
+      ],
+      [
+        "Escala del peligro",
+        "Establecer el terreno en un plano abierto. Seguir un mismo tronco en la corriente y usar la vegetación de la orilla para mostrar el crecimiento. Mantener la dirección del flujo entre cortes."
+      ],
+      [
+        "Cerrar el círculo",
+        "Al amanecer sostener el encuadre. Recuperar al final el tamaño y la posición del dial de apertura. Probar el corte del último al primer fotograma con la voz intacta."
+      ]
+    ]
+  },
+  "arcos": [
+    [
+      "Interior",
+      "Ámbar y madera",
+      "La voz parece cercana. El reflejo del vidrio conduce al rostro."
+    ],
+    [
+      "Pueblo",
+      "Cal blanca y ocre",
+      "La torre reúne las miradas. El cielo se oscurece por capas."
+    ],
+    [
+      "Tormenta",
+      "Azul petróleo",
+      "Se apaga el dial. Un filo frío mantiene legibles los ojos."
+    ],
+    [
+      "Amanecer",
+      "Marfil y ceniza",
+      "Bajar la saturación y detener la cámara. Dar espacio al silencio."
+    ]
+  ],
+  "planos": [
+    {
+      "id": "hook",
+      "desde": 0,
+      "hasta_exclusivo": 197,
+      "direccion": "Usar el reflejo como entrada al dial. Reservar el lado opuesto para la reacción de Andrés."
+    },
+    {
+      "id": "armero",
+      "desde": 197,
+      "hasta_exclusivo": 300,
+      "direccion": "Entrar en tres cuartos. Mostrar torre lateral, reloj y cúpula posterior con la foto histórica al lado."
+    },
+    {
+      "id": "ceniza",
+      "desde": 300,
+      "hasta_exclusivo": 429,
+      "direccion": "Contrastar la ceniza con un fondo oscuro. Mantener la hora de la tarde sin adelantar el ocaso."
+    },
+    {
+      "id": "cura",
+      "desde": 429,
+      "hasta_exclusivo": 608,
+      "direccion": "Bajar desde el altavoz hasta el cura. Dejar aire sobre la cabeza y mostrar a quién habla."
+    },
+    {
+      "id": "manos",
+      "desde": 608,
+      "hasta_exclusivo": 703,
+      "direccion": "Enfocar primero las motas de ceniza y luego los dedos. Separar las manos del fondo."
+    },
+    {
+      "id": "papa",
+      "desde": 703,
+      "hasta_exclusivo": 883,
+      "direccion": "Comparar alturas en el mismo plano. Una sonrisa tranquila del padre debe contrastar con la duda de Andrés."
+    },
+    {
+      "id": "periodico",
+      "desde": 883,
+      "hasta_exclusivo": 928,
+      "direccion": "Usar el periódico como transición al relieve. Reservar la distancia para el plano geográfico."
+    },
+    {
+      "id": "erupcion",
+      "desde": 928,
+      "hasta_exclusivo": 1069,
+      "direccion": "Abrir el cráter en un perfil irregular. La columna crece y oculta parte del glaciar."
+    },
+    {
+      "id": "tormenta",
+      "desde": 1069,
+      "hasta_exclusivo": 1284,
+      "direccion": "Un relámpago revela la calle. Al perder la luz se extinguen dial y reflejo a la vez."
+    },
+    {
+      "id": "como",
+      "desde": 1284,
+      "hasta_exclusivo": 1394,
+      "direccion": "Conectar pueblo y cima mediante una ruta legible. Mostrar la distancia una sola vez y verificar el dato."
+    },
+    {
+      "id": "glaciar",
+      "desde": 1394,
+      "hasta_exclusivo": 1640,
+      "direccion": "Mantener el borde del hielo en cuadro mientras retrocede. Mostrar cómo el agua incorpora material."
+    },
+    {
+      "id": "lahar",
+      "desde": 1640,
+      "hasta_exclusivo": 1923,
+      "direccion": "Seguir el tronco dentro de un cañón con volumen. Leer primero el frente del flujo y después los escombros."
+    },
+    {
+      "id": "crece",
+      "desde": 1923,
+      "hasta_exclusivo": 1957,
+      "direccion": "Repetir una curva del cauce a mayor nivel. Evitar rótulos nuevos en este corte breve."
+    },
+    {
+      "id": "rugido",
+      "desde": 1957,
+      "hasta_exclusivo": 2146,
+      "direccion": "Interrumpir las miradas cotidianas con un giro hacia el sonido. Conservar la dirección de salida."
+    },
+    {
+      "id": "corre",
+      "desde": 2146,
+      "hasta_exclusivo": 2299,
+      "direccion": "Iniciar el seguimiento fuera de la pared. Revisar manos unidas, alternancia de pies y contacto con el suelo."
+    },
+    {
+      "id": "amanecer",
+      "desde": 2299,
+      "hasta_exclusivo": 2400,
+      "direccion": "Separar las siluetas del horizonte. Mandíbula relajada, ropa sucia, cámara quieta."
+    },
+    {
+      "id": "cifras",
+      "desde": 2400,
+      "hasta_exclusivo": 2537,
+      "direccion": "Dar espacio a la cifra y evitar duplicarla en subtítulos. Verificarla documentalmente antes de publicar."
+    },
+    {
+      "id": "mapa",
+      "desde": 2537,
+      "hasta_exclusivo": 2695,
+      "direccion": "Mostrar el mapa completo con la zona marcada desde el inicio. Distinguir una recreación de un documento histórico."
+    },
+    {
+      "id": "end",
+      "desde": 2695,
+      "hasta_exclusivo": 2864,
+      "direccion": "Volver al vidrio de la radio. Comparar la posición de la aguja y la escala con el primer fotograma."
+    }
+  ],
+  "revision": [
+    "Ver a 360 px de ancho y sin audio. Identificar al protagonista y el objeto en un segundo.",
+    "Revisar inicio, mitad, cierre y ambos lados del corte. Buscar pies flotantes, manos perdidas y paredes delante de cámara.",
+    "Reproducir a velocidad normal y a media velocidad. Vigilar parpadeo de líneas, reflejos deslizantes y partículas invasivas.",
+    "Comprobar palabras contra la voz original y dejar una copia limpia. Los tiempos de escena solo orientan el montaje.",
+    "Contrastar fechas, cifras y geografía con fuentes verificables. Identificar a los personajes ficticios y tratar a las víctimas con respeto."
+  ]
+}

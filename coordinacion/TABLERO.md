@@ -1,0 +1,21 @@
+# Tablero de tareas (Armero v3, todo en Blender)
+
+Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mueve su tarea. Antes de tomar una tarea, haz `git pull` y revisa que siga `libre`.
+
+| # | Tarea | Dueño | Estado | Rama | Nota |
+|---|-------|-------|--------|------|------|
+| B1 | Sistema de look | Codex | libre | – |  |
+| B2 | Rigs y hoja de personajes | Codex | libre | – | Espera B1 |
+| B3 | Interior de la radio | Codex | libre | – | Espera B1 y el .blend de radio-v3 |
+| B4 | Pueblo e iglesia | Codex | libre | – | Espera B1 |
+| B5 | Volcán, cañón y lahar | Codex | libre | – | Espera B1 |
+| B6 | Animación de los 19 planos | Codex | libre | – | Espera B2–B5 |
+| B7 | Línea de tiempo y cortes | Claude Code | libre | – |  |
+| B8 | Periódico y mapas | Claude Code | libre | – | Espera B1 |
+| B9 | Tiempos por palabra y subtítulos | Claude Code | libre | – |  |
+| B10 | Audio y mezcla | Claude Code | libre | – | Espera B6 |
+| B11 | QA de cada entrega | Claude Code | libre | – | Cada entrega |
+| B12 | Render final y entrega | Claude Code | libre | – | Al final |
+| B13 | Verificar cifras con fuentes | Claude Code | libre | – |  |
+
+Las tareas T1–T11 del plan anterior (motor three.js) quedan archivadas: el motor del navegador solo sirve de borrador.

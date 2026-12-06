@@ -1,0 +1,9 @@
+node_modules/
+frames/
+out/
+stills/
+work/*.wav
+render.log
+.superpowers/
+blender/render/
+*.blend1
