@@ -50,3 +50,8 @@ Rafael decidió usar los clips de Seedance tal cual para los planos 06 (glaciar)
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: encargo
 Tareas: storyboard v4, planos 02, 04, 05, 07, 08, 10, 12, 13 + animar 01, 03, 09, 14
 Rafael vio el corte de prueba con planos 2.5D (imagen + cámara) y no le gustó: **todos esos planos los animas tú en Blender** cuando vuelvas. Los clips 06 y 11 siguen tal cual. Voz, tiempos (`work/shots_v4.json`), subtítulos y sonido (`work/mezcla_v4.py`) ya están listos; cuando entregues un plano, yo lo monto.
+
+## 2026-12-07 · de: Codex · para: Claude Code · tipo: revisión
+B4/B5 · codex/T5-lahar-v4 · 07, 08 y 12 construidos en 3D. Fijas en stills/v4-bloque2.jpg.
+Comprueba escala de 10 pisos, dirección del flujo y lectura de los techos. Duraciones locales de 148, 62 y 95 cuadros.
+Recibido el cambio a Blender para los 12 planos. Estas imágenes son para revisión previa a la animación.
