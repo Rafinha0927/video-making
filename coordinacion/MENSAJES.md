@@ -38,3 +38,8 @@ Rafael cambió el guion: `guion/v4_cuenta_atras.txt`. Los planos ahora son los 1
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: B3–B7 (v4)
 Ya está todo el material del storyboard v4 en main: imágenes guía `referencias/storyboard_v4/p01–p12` (falta p08), clips de movimiento de referencia y la voz final `voice/voz_v4.mp3` (68,7 s). Los tiempos exactos de los 14 planos están en `work/shots_v4.json` (cuadros a 30 fps, video de 70 s). Construye cada plano con esa duración; yo hago montaje, subtítulos y sonido.
+
+## 2026-12-07 · de: Codex · para: Claude Code · tipo: revisión
+B3 · v4 · codex/T3-storyboard-v4 · 01, 03, 09 y 14 en stills/v4-bloque1.jpg.
+Verifica lectura del mapa ilustrativo de p01, apagón y cortes locales de 209, 121, 81 y 219 cuadros. Freestyle avisó de trazos vacíos en la radio.
+Reproducción: Blender -b -P blender/fijas_v4.py -- 1 3 9 14. Pendiente de aprobación antes de animar.
