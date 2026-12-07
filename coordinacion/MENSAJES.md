@@ -64,3 +64,8 @@ Recibido el cambio a Blender para los 12 planos. Estas imágenes son para revisi
 ## 2026-12-07 · de: Codex · para: Rafael y Claude Code · tipo: revisión
 Primera entrega de lahar en codex/T3-storyboard-v4 (PR #4), con main integrado. Revisar stills/v4-bloque2.jpg y los originales 07, 08 y 12 en stills/v4/ (540 × 960).
 Espero la revisión de Rafael antes de renderizar movimiento. Siguen 02/04/05/10/13 y al final 01/03/09/14. Claude Code monta 06 y 11.
+
+## 2026-12-07 · de: Codex · para: Rafael y Claude Code · tipo: revisión
+Lahar, segunda versión · codex/T3-storyboard-v4 · stills/v4-bloque2.jpg y originales 07/08/12 a 540 × 960 en stills/v4/.
+Cresta continua, edificio con balcones, calles iluminadas, iglesia con cúpula y campana, lluvia y bruma. Se conservan los cortes 148/62/95.
+Rafael, revisa la escala y la lectura del barro antes de pasar al movimiento.

@@ -1,6 +1,6 @@
 """Escenas estáticas del lahar. Unidades métricas en el plano de escala."""
 import json
-from math import cos, sin, pi, atan2
+from math import cos, sin, pi, atan2, exp
 from pathlib import Path
 from random import Random
 
@@ -25,7 +25,7 @@ class Set:
         scene.frame_end = shot['b'] - shot['a']
         scene.world = bpy.data.worlds.new(shot['id'])
         scene.world.use_nodes = True
-        scene.world.node_tree.nodes["Background"].inputs[0].default_value = (.013,.045,.078,1)
+        scene.world.node_tree.nodes["Background"].inputs[0].default_value = (.004,.017,.029,1)
         look.apply(scene)
         self.mat('Roca', '#245062', bump=.17)
         self.mat('Sombra', '#102f3c', bump=.1)
@@ -36,8 +36,8 @@ class Set:
         self.mat('Cal fría', '#d3d6c6', bump=.025)
         self.mat('Teja', '#984e31', bump=.05)
         self.mat('Teja clara', '#bc704e')
-        self.mat('Luz', '#ffac48', glow=3.5)
-        self.mat('Lluvia', '#84b7c5', glow=.18)
+        self.mat('Luz', '#ffac48', glow=6)
+        self.mat('Lluvia', '#84b7c5', glow=.19)
 
     def mat(self, name, color, glow=0, bump=0, rough=.65):
         mat = bpy.data.materials.new(name)
@@ -143,102 +143,205 @@ def turbulence(x, y):
     return noise.fractal(Vector((x,y,.37)), .9, 2.1, 4, noise_basis='PERLIN_NEW')
 
 
-def scale(s):
-    r = s.rng
-    s.camera((0,-45,1.4), (0,0,14), 39)
-    s.light((-8,-12,35), (-4,0,12), 10800, '#ffcf88', 12)
-    s.light((9,-12,22), (5,0,14), 7600, '#8acfff', 12)
-    s.light((0,-10,4), (0,-11,0), 1050, '#ffbb59', 4)
-    s.shape('Lodo', (0,0,-.18), (140,140,.35))
-    for side in (-1,1):
-        for i in range(22):
-            x = side*r.uniform(14,19)
-            s.shape('Roca' if i%3 else 'Sombra', (x,r.uniform(-7,18),r.uniform(5,32)),
-                    (r.uniform(7,10),12,r.uniform(18,41)), 'rock', (0,r.uniform(-.18,.18),0))
-    s.mat('Espectro', '#52879a', glow=.52)
-    s.mat('Trazo', '#b9f5ff', glow=1.35)
-    s.shape('Espectro', (6.1,1.6,15), (7.2,3,30))
+def wet_earth(s):
+    """Variación continua de limo y arcilla sobre la geometría deformada."""
+    tree = s.cache['Lodo'].node_tree
+    bsdf = tree.nodes['Principled BSDF']
+    coord = tree.nodes.new('ShaderNodeTexCoord')
+    tex = tree.nodes.new('ShaderNodeTexNoise')
+    tex.inputs['Scale'].default_value = .87
+    tex.inputs['Detail'].default_value = 5
+    tex.inputs['Distortion'].default_value = 1.3
+    tree.links.new(coord.outputs['Object'], tex.inputs['Vector'])
+    ramp = tree.nodes.new('ShaderNodeValToRGB')
+    stops = ramp.color_ramp.elements
+    stops[0].position = .21
+    stops[0].color = (*look.linear('#31221e'),1)
+    stops[1].position = .81
+    stops[1].color = (*look.linear('#a78058'),1)
+    stops.new(.52).color = (*look.linear('#68503c'),1)
+    tree.links.new(tex.outputs[0], ramp.inputs[0])
+    tree.links.new(ramp.outputs[0], bsdf.inputs[0])
+    bsdf.inputs['Roughness'].default_value = .32
+
+
+def mist(s, point, size, density):
+    mat = bpy.data.materials.new('Bruma azul')
+    mat.use_nodes = True
+    tree = mat.node_tree
+    tree.nodes.remove(tree.nodes['Principled BSDF'])
+    volume = tree.nodes.new('ShaderNodeVolumeScatter')
+    volume.inputs['Density'].default_value = density
+    volume.inputs['Color'].default_value = (.46,.71,.85,1)
+    volume.inputs['Anisotropy'].default_value = .32
+    tree.links.new(volume.outputs[0],tree.nodes['Material Output'].inputs['Volume'])
+    s.cache['Bruma'] = mat
+    s.shape('Bruma',point,size)
+
+
+def tower_scale(s):
+    # Las franjas y los balcones se repiten cada tres metros.
+    s.mat('Espectro','#345561',glow=.42)
+    s.mat('Trazo','#a8e3ee',glow=.88)
+    s.mat('Galería','#508b9c',glow=.52)
+    s.shape('Espectro',(6.1,1.6,15),(7.2,3,30))
     for level in range(10):
         z = 3*level
-        s.shape('Trazo', (6.1,0,z+.10), (7.34,.08,.085))
-        for x in (3.9,6.1,8.3):
-            s.shape('Trazo', (x,-.02,z+1.52), (1.36,.12,1.68))
-            s.shape('Espectro', (x,-.1,z+1.52), (1.16,.08,1.48))
-            s.shape('Trazo', (x,-.16,z+1.52), (.045,.03,1.45))
+        s.shape('Galería',(6.1,0,z+.12),(7.4,.16,.17))
+        for x in (3.65,5.5,6.7,8.55):
+            s.shape('Trazo',(x,-.02,z+1.51),(1.08,.12,1.64))
+            s.shape('Espectro',(x,-.1,z+1.51),(.94,.08,1.48))
+            s.shape('Galería',(x,-.16,z+1.51),(.056,.03,1.45))
+        s.shape('Galería',(6.1,-.46,z+.34),(3.56,.99,.22))
+        for x in (4.43,5.26,6.1,6.94,7.77):
+            s.shape('Trazo',(x,-.94,z+.82),(.05,.06,.86))
+        s.shape('Trazo',(6.1,-.94,z+1.24),(3.46,.08,.08))
     for x in (2.5,9.7):
-        s.shape('Trazo', (x,-.04,15), (.11,.09,30))
-    s.shape('Trazo', (6.1,0,30), (7.4,.17,.16))
+        s.shape('Trazo',(x,-.04,15),(.11,.09,30))
+    s.shape('Trazo',(6.1,0,30),(7.4,.17,.16))
+    s.shape('Galería',(5.5,1,30.39),(2.7,1.8,.76))
 
-    def front(u,v):
-        x = -13+14.9*u
-        z = 30*v + v**4*(1.1*sin(9*u)+.54*sin(23*u))
-        y = -.7-4.2*(1-v)**6-1.6*v**9 + turbulence(x*.46,z*.095)*1.7
-        return x,y,z
-    s.grid('Lodo', 112,148,front)
-    for i in range(330):
-        u = r.random()
-        v = r.choice([r.random()**4, 1-r.random()**6])
-        x,y,z = front(u,v)
-        d = r.uniform(.06,.78)
-        s.shape('Espuma' if i%6==0 else 'Lodo', (x,y-r.random()*1.4,z+r.uniform(0,1)),
-                (d,d,d*r.uniform(.65,1.4)), 'ball')
-    for i in range(48):
-        x,y,z = front(r.random(),r.random())
-        d = r.uniform(.24,1.65)
-        s.shape('Tronco', (x,y-.52,z), (d,d,d*.83), 'rock')
-    s.log((-4,-3.3,12), (1.4,.2,-2.1), .49)
-    s.log((-7,-3.6,23), (-1.65,.2,-1.2), .37)
-    # Silueta humana de 1,70 m en la base de la comparación.
-    s.mat('Mostaza v4','#f5a400', glow=.45)
-    s.shape('Tinta', (0,-12,1.47), (.48,.45,.46), 'ball')
-    s.shape('Mostaza v4', (0,-12,.99), (.46,.32,.67), 'ball')
+
+def scale(s):
+    r = s.rng
+    s.camera((-.7,-44,1.7),(.1,0,14.7),38)
+    s.light((-10,-9,32),(-4,0,11),8000,'#ffce8a',10)
+    s.light((8,-11,26),(6,0,14),3100,'#82c7ed',13)
+    s.light((-3,-1,37),(-4,-5,24),6800,'#ffdea4',8)
+    s.light((0,-8,3),(0,-12,0),900,'#ffbd64',3)
+    mist(s,(0,6,16),(44,31,42),.011)
+    tower_scale(s)
     for side in (-1,1):
-        s.beam('Tinta', (side*.10,-12,.76), (side*.2,-12,.02), .12)
-        s.beam('Tinta', (side*.18,-12,1.17), (side*.34,-12,.76), .09)
+        def cliff(u,v):
+            y,z = u*49-24,v*53-3
+            x = 10.8+.23*y+1.55*sin(.24*y+.12*z)+turbulence(y*.45,z*.115)*2.4
+            return side*(x+1.6),y,z
+        s.grid('Roca',98,86,cliff)
+        for i in range(48):
+            y = r.uniform(-25,-10)
+            x = side*(11.7+y*.25+r.uniform(-1.5,1.4))
+            s.shape('Sombra',(x,y,.15),(r.uniform(2,5),4,r.uniform(1,6)),'rock')
+    def ground(u,v):
+        x,y = u*40-20,v*45-34
+        return x,y,.09*turbulence(x*1.5,y*2)
+    s.grid('Lodo',130,145,ground)
+    def front(u,v):
+        x = -14+16.45*u
+        crest = 29.2+1.8*sin(5*u)+.85*sin(17*u)+.31*sin(49*u)
+        z = crest*v
+        y = -.7-8*(1-v)**5-3.4*v**10+1.24*turbulence(x*.45,z*.18)
+        y += .32*sin(4*x+.6*z+sin(x+z))+.48*sin(2*x+.3*z)
+        return x,y,z
+    s.grid('Lodo',175,182,front)
+    # La cresta se pliega sobre el frente en una lámina continua.
+    def curl(u,v):
+        x,y,z = front(u,1)
+        a = pi*v
+        depth = 1.1+.47*sin(21*u)+.23*sin(43*u)
+        return x,y-depth*(1-cos(a)),z+depth*sin(a)-v**6*(1+sin(33*u))
+    s.grid('Lodo',175,24,curl)
+    for i in range(380):
+        u = r.random()
+        x,y,z = curl(u,r.random())
+        d = r.uniform(.03,.22)
+        s.shape('Espuma' if i%4==0 else 'Lodo',(x,y-r.random()*2,z+r.random()**3*2),
+                (d,d,d*1.35),'ball')
+    for i in range(78):
+        x,y,z = front(r.random(),r.random()**2)
+        d = r.uniform(.14,1.95)
+        s.shape('Tronco' if i%3 else 'Roca',(x,y-.35,z),(d,d,d*.79),'rock',(r.random(),r.random(),0))
+    for i in range(70):
+        x,y = r.uniform(-9,8),r.uniform(-11,-5)
+        d = r.uniform(.12,2.3)
+        s.shape('Lodo' if i%3 else 'Tronco',(x,y,.16),(d*1.5,d,d*.8),'rock')
+    s.log((-4,-3.3,12),(1.4,.2,-2.1),.49)
+    s.log((-7,-3.6,23),(-1.65,.2,-1.2),.37)
+    s.mat('Mostaza v4','#f5a400',glow=.32)
+    s.shape('Tinta',(0,-13,1.47),(.5,.46,.47),'ball')
+    s.shape('Mostaza v4',(0,-13,.99),(.46,.32,.67),'ball')
+    for side in (-1,1):
+        s.beam('Tinta',(side*.1,-13,.76),(side*.2,-13,.02),.12)
+        s.beam('Tinta',(side*.18,-13,1.17),(side*.34,-13,.76),.09)
+
+
+def village(s):
+    r = s.rng
+    angle = .31
+    def town(x,y,z):
+        return x*cos(angle)-y*sin(angle),x*sin(angle)+y*cos(angle)-13,z
+    for row in range(-5,4):
+        for col in range(-9,10):
+            x = col*1.42+(col//3)*.7
+            y = row*1.21+(row//2)*.51
+            if y>2 and abs(x)>8 or r.random()<.07:
+                continue
+            h = r.uniform(.44,.92)
+            w = r.uniform(.94,1.33)
+            s.shape('Roca',town(x,y,h/2),(w,.98,h),rotation=(0,0,angle))
+            for side in (-1,1):
+                s.shape('Teja' if (col+row)%3 else 'Tronco',town(x,y+side*.26,h+.13),
+                        (w+.08,.62,.09),rotation=(-side*.46,0,angle))
+                if r.random()<.7:
+                    s.shape('Luz',town(x+side*.29,y-.502,h*.49),(.15,.04,.19),rotation=(0,0,angle))
+            if col%3==0 and row%2==0:
+                s.shape('Luz',town(x-.97,y-.82,.65),(.14,.14,.16),'ball')
+                s.light(town(x-.97,y-.82,1.26),town(x-.97,y-.82,0),75,'#ff983e',.85)
+    for x in (-4.7,5.5):
+        s.shape('Cal fría',town(x,3,1.12),(.82,.87,2.24),rotation=(0,0,angle))
+        for k in range(6):
+            w = 1-.15*k
+            s.shape('Teja',town(x,3,2.27+.12*k),(w,w,.14),rotation=(0,0,angle))
 
 
 def aerial(s):
     r = s.rng
-    s.camera((0,-24,53), (0,0,0), ortho=43)
-    s.light((-8,-2,21), (0,1,0), 4900, '#93d6ff', 14)
-    s.light((5,15,14), (0,3,0), 2900, '#ffca86', 8)
-    s.shape('Sombra', (0,0,-.4), (55,70,.8))
+    s.camera((0,-29,49),(0,0,0),ortho=42)
+    s.light((-13,9,17),(0,1,0),3900,'#77b8da',11)
+    s.light((3,18,12),(0,0,0),2700,'#ffe0ac',6)
+    s.light((7,-12,16),(0,-11,0),950,'#86bce6',10)
+    mist(s,(0,16,5),(45,18,14),.014)
+    s.shape('Sombra',(0,0,-.4),(55,70,.8))
     for side in (-1,1):
-        for i in range(48):
-            y = r.uniform(4,26)
-            x = side*(3.4+max(0,13-y)*1.1+r.uniform(0,8))
-            s.shape('Roca' if i%3 else 'Sombra',(x,y,1),(5,7,r.uniform(5,14)),'rock')
+        def slope(u,v):
+            y = v*34-5
+            rim = 2.5+max(0,14-y)**1.26*.49+sin(y*.55)*.55
+            x = rim+u*12
+            height = (1-exp(-u*7))*(5+.19*y)+1.92*turbulence(x*.47,y*.39)
+            return side*x,y,max(.04,height)
+        s.grid('Roca',94,116,slope)
+        for i in range(160):
+            y = r.uniform(2,22)
+            x = side*(3.1+max(0,14-y)**1.26*.49+r.uniform(0,4))
+            d = r.uniform(.34,1.8)
+            s.shape('Sombra',(x,y,.43),(d,d*1.4,d*2.4),'rock')
     def fan(u,v):
         t = 2*u-1
-        width = 2.3+9*(1-v)**2
-        x = t*width+.65*sin(10*v)
-        y = -7+v*32+(1-v)**5*(4*t*t+.64*sin(31*t)+.49*sin(54*t))
-        z = .24+(1-t*t)*(.45+.18*sin(26*v+5*t*t))+.27*turbulence(x*.63,y*.58)
+        width = 2.3+9.6*(1-v)**2-.92*exp(-v*39)
+        x = t*width+1.28*sin(9*v)+.26*sin(17*v+4*t)
+        fingers = 1.12*sin(12*t+.5)+.35*sin(21*t)+.11*sin(39*t)
+        y = -7.45+v*33+(1-v)**6*(4.7*t*t+fingers+1.3*t**12)
+        eddy = sin(6*y/5+3*t+sin(x*.91))+.5*sin(x*2-y)
+        z = .14+(1-t*t)*(.52+.22*eddy)+.12*turbulence(x*.97,y*.77)
+        z += .085*sin(23*t+eddy*2+2*turbulence(x*.3,y*.26))+.36*exp(-v*47)
         return x,y,z
-    s.grid('Lodo',160,168,fan)
-    for i in range(95):
-        x,y,z = fan(r.random(),r.uniform(.01,.68))
-        d = r.uniform(.1,.52)
-        s.shape('Tronco',(x,y,z),(d,d*1.4,d),'rock')
-    s.log((1,.2,1),(.31,1.6,.04),.23)
-    for row in range(8):
-        for col in range(13):
-            x = (col-6)*2.15
-            y = -10-row*1.86+.26*x
-            if row%3==2 or col%4==3:
-                continue
-            s.shape('Roca',(x,y,.39),(1.7,1.35,.78), rotation=(0,0,.25))
-            for side in (-1,1):
-                s.shape('Teja',(x-side*.09,y+side*.36,.97),(1.84,.86,.13),
-                        rotation=(-side*.47,0,.25))
-            for side in (-1,1):
-                s.shape('Luz',(x+side*.56,y-.83,.61),(.29,.29,.18),'ball')
-            if col%4==1 and row%3==0:
-                s.light((x,y-1,2.2),(x,y-1,0),240,'#ffa338',2)
+    s.grid('Lodo',196,205,fan)
+    def lip(u,v):
+        x,y,z = fan(u,0)
+        return x,y-.41*sin(v*pi*.88),z*(1-v**1.8)
+    s.grid('Lodo',196,9,lip)
+    for i in range(135):
+        x,y,z = fan(r.random(),r.uniform(.01,.75))
+        d = r.uniform(.09,.65)
+        s.shape('Tronco',(x,y,z),(d,d*1.4,d*.77),'rock')
+    for i in range(9):
+        x,y,z = fan(r.uniform(.1,.9),r.uniform(.04,.55))
+        s.log((x,y,z+.1),(r.uniform(-.6,.6),r.uniform(.41,1.28),.05),.13)
+    village(s)
 
 
 def build(scene, number):
     stage = Set(scene, number)
+    wet_earth(stage)
     if number == 7:
         scale(stage)
     elif number == 8:
@@ -265,12 +368,25 @@ def house(s, x, y, height):
 
 def tower(s, x, y):
     s.shape('Cal fría',(x,y,4.3),(2.85,2.85,9))
-    for z in (5.8,8.85):
+    for dx in (-1.35,1.35):
+        for dy in (-1.35,1.35):
+            s.shape('Pátina',(x+dx,y+dy,4.4),(.24,.24,8.82))
+            for z in (5.57,8.64):
+                s.shape('Cal fría',(x+dx,y+dy,z),(.39,.39,.27))
+    for z in (3.13,5.8,8.85):
         s.shape('Cal fría',(x,y,z),(3.1,3.1,.21))
     for side in (-1,1):
         s.shape('Sombra',(x+side*1.433,y,7.36),(.06,1.04,1.85))
         s.shape('Sombra',(x,y+side*1.433,7.36),(1.04,.06,1.85))
         s.shape('Sombra',(x,y+side*1.433,8.23),(1.04,.06,1.04),'ball')
+    for i in range(16):
+        a = i*pi/15
+        s.shape('Pátina',(x+.59*cos(a),y-1.49,8.14+.59*sin(a)),
+                (.16,.14,.15),rotation=(0,-a,0))
+    s.shape('Campana',(x,y-1.49,7.45),(.54,.17,.74),'ball')
+    s.shape('Campana',(x,y-1.52,7.18),(.79,.21,.11))
+    s.shape('Campana',(x,y-1.54,7.06),(.13,.13,.18),'ball')
+    s.beam('Tronco',(x,y-1.5,7.7),(x,y-1.5,8.38),.08)
     for color, radius, depth in [('Sombra',1.85,1.45),('Cal fría',1.59,1.51)]:
         s.shape(color, (x,y-depth,4.42),(radius,radius,.1),'disk',(pi/2,0,0))
     for i in range(12):
@@ -284,15 +400,29 @@ def tower(s, x, y):
         s.shape('Teja',(x,y,9+i*.125),(w,w,.16))
     s.beam('Tronco',(x,y,10.74),(x,y,11.7),.09)
     s.beam('Tronco',(x-.32,y,11.38),(x+.32,y,11.38),.09)
-    s.shape('Roca',(x-3.6,y+2,4),(5.2,5.2,5.8),'ball')
+    s.shape('Pátina',(x-3.6,y+2,4),(5.2,5.2,5.8),'ball')
+    s.shape('Cal fría',(x-3.6,y+2,2),(5.3,5.3,4.4),'disk')
+    for i in range(12):
+        a = i*pi/6
+        for j in range(8):
+            def rib(t):
+                return (x-3.6+2.63*cos(a)*cos(t),y+2+2.63*sin(a)*cos(t),4+2.95*sin(t))
+            s.beam('Sombra',rib(j*pi/16),rib((j+1)*pi/16),.065)
+    s.shape('Pátina',(x-3.6,y+2,7),(.48,.48,.64),'disk')
 
 
 def roofs(s):
     r = s.rng
-    s.camera((9,-20,14),(0,1,2.4),lens=40)
-    s.light((-6,14,13),(0,0,0),6500,'#b4e4ff',7)
-    s.light((6,-6,14),(-2,3,4),3600,'#9ed8ff',9)
-    s.light((-7,-4,8),(-4,1,1),950,'#ffc183',5)
+    s.camera((10,-20,13.5),(0,1,2.35),lens=41)
+    mist(s,(0,15,5),(44,23,21),.029)
+    s.light((-3,18,11),(-3,8,5),910,'#91c8eb',7)
+    s.light((.5,4,6),(-2.6,9.5,5),325,'#e6f4ff',3)
+    s.mat('Follaje','#224438',bump=.34)
+    s.mat('Pátina','#82989a',bump=.03)
+    s.mat('Campana','#9b713c',rough=.35)
+    s.light((-6,14,13),(0,0,0),2650,'#a6d4eb',5)
+    s.light((6,-6,14),(-2,3,4),1300,'#92bddb',9)
+    s.light((-7,-4,8),(-4,1,1),285,'#ffc183',5)
     s.cache['Lodo'].node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value = .21
     def flood(u,v):
         x,y = u*36-18,v*50-18
@@ -312,9 +442,20 @@ def roofs(s):
         else:
             d = r.uniform(.08,.46)
             s.shape('Tronco',(x,y,.09),(d,d*1.6,d*.62),'rock')
-    for i in range(65):
-        s.shape('Sombra',(r.uniform(-19,18),r.uniform(17,26),0),
-                (5,7,r.uniform(8,21)),'rock')
-    for i in range(1150):
+    for i in range(95):
+        x,y = r.uniform(-22,21),r.uniform(17,31)
+        h = r.uniform(4,10)
+        s.shape('Sombra',(x,y,0),(7,8,h),'ball')
+        for j in range(4):
+            s.shape('Follaje',(x+r.uniform(-2,2),y,h*.49),(3.5,3.5,4),'rock')
+    for i in range(22):
+        x,y = r.choice([-1,1])*r.uniform(7.7,12),r.uniform(-6,17)
+        house(s,x,y,r.uniform(.8,2.7))
+    for x,y in [(-2.68,-4),(-2.89,4.3),(2.92,2.42),(-4.45,7.65),(2.7,13)]:
+        for i in range(16):
+            d = r.uniform(.33,1.32)
+            s.shape('Follaje',(x+r.uniform(-.64,.64),y+r.uniform(-.56,.56),r.uniform(0,.95)),
+                    (d,d,d),'rock')
+    for i in range(680):
         x,y,z = r.uniform(-12,12),r.uniform(-10,16),r.uniform(0,13)
-        s.beam('Lluvia',(x,y,z),(x+.085,y,z+r.uniform(.26,.68)),.012)
+        s.beam('Lluvia',(x,y,z),(x+.085,y,z+r.uniform(.23,.56)),.010)
