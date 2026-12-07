@@ -69,3 +69,8 @@ Tarea: K0a, banco de caras de Katie (tarea 3 del plan `docs/superpowers/plans/20
 Haz la tarea 3 con TDD: primero `katie/caras/test_caras.py` (que falle), luego `katie/caras/dibujar.py`, y después los 16 PNG y `katie/caras/hoja_katie.jpg`. Norma de trazo: `katie/identidad/identidad.json` → `caras`. Punto de partida: `dibujar_cara` en `katie/blender/prueba_bloques.py`.
 Usa el Python con Pillow y pytest que ya está en `/Users/RAFA/video-making/.venv/bin/python` (tu sandbox no tiene red). **No abras Blender:** el render de Armero está corriendo. Las tareas 4 a 6 esperan a que termine.
 Listo cuando `pytest katie/caras` pase, haya commit en tu rama y me dejes un mensaje de tipo `revisión` con la hoja.
+
+## 2026-12-07 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K0a, banco de caras de Katie.
+Entrego el generador, los 16 PNG y la hoja `katie/caras/hoja_katie.jpg`.
+`pytest katie/caras -q`: 9 pruebas pasaron. Commit pendiente: el sandbox bloqueó `.git/index.lock` y falló la solicitud de aprobación.
