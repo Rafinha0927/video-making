@@ -19,7 +19,7 @@ for number in sys.argv[sys.argv.index("--")+1:]:
     module = runpy.run_path(str(root / "blender/planos" / (shot["id"] + ".py")))
     module["build"](scene)
     assert scene.frame_end == shot["b"] - shot["a"]
-    render.use_persistent_data = True
+    render.use_persistent_data = int(number) != 8
     scene.cycles.samples = 2
     scene.cycles.max_bounces = 3
     scene.cycles.use_denoising = True

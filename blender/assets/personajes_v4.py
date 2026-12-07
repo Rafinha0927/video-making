@@ -178,7 +178,7 @@ def table(s, x, y, z, width):
 
 
 def porch(s):
-    s.camera((0,-12,5.7),(0,0,3.18),lens=59)
+    s.camera((.28,-11,5.02),(.01,0,3.04),lens=60)
     s.light((-5,-4,7),(0,0,3),940,'#ffcf89',5)
     s.light((4,-3,5),(0,0,3),370,'#ffe5c6',4)
     s.light((-2,3,6),(-1,0,2),1000,'#ffbd70',3)
@@ -204,11 +204,40 @@ def porch(s):
         for j in range(21):
             s.beam('Teja' if j%3 else 'Teja clara',(x-1.56+j*.155,7.14,3.65),
                    (x-1.56+j*.155,9,4.43),.17)
-    Puppet(s,'Andrés',(-1.29,0,0),.97,'Mostaza Andrés',lean=.56,tilt=.22,
+    boy = Puppet(s,'Andrés',(-1.21,0,0),.97,'Mostaza Andrés',lean=.61,tilt=.34,
            hands=((.91,2.21),(1.48,2.41)))
-    Puppet(s,'Sofía',(1.18,.18,.03),.717,'Rosa',lean=-.11,tilt=-.17,gaze=-1,
+    girl = Puppet(s,'Sofía',(1.09,.18,.03),.717,'Rosa',lean=-.12,tilt=-.26,gaze=-1,
            hands=((-1,2.84),(.31,2.7)))
+    s.mat('Reflejo miel','#ffd388',glow=.47)
+    s.mat('Rubor','#e99471')
+    for child in (boy,girl):
+        child.line('Reflejo miel',[(-.92,.33),(-.78,.61),(-.5,.83),(-.2,.941)],.021,-.498)
+        for side in (-1,1):
+            child.oval('Rubor',side*.515,-.385,.115,.04,-.461)
+    girl.oval('Marfil papel',-.36,-.311,.042,.027,-.527)
+    boy.parent = boy.root
+    boy.line('Hilo',[(.02,1.48),(.2,1.83),(.32,2.18),(.45,2.72)],.016,-.113)
+    boy.line('Tronco',[(.02,2.97),(.34,2.73),(.73,2.82)],.047,-.15)
+    boy.line('Mostaza Andrés',[(.02,3),(.34,2.78),(.73,2.87)],.034,-.186)
     table(s,.99,-.96,1.72,2.9)
+    s.mat('Lápiz','#c33b2f')
+    s.mat('Hoja verde','#627039')
+    for x in (-1.95,1.92):
+        timber(s,(x,1.77,2.22),(.56,.49,.47),'Teja')
+        timber(s,(x,1.77,2.45),(.62,.55,.09),'Teja clara')
+        for j in range(20):
+            angle = j*2.4
+            tip = (x+.44*cos(angle),1.7+.27*sin(angle),2.59+.47*sin(j*.8)**2)
+            s.beam('Hoja verde',(x,1.77,2.35),tip,.025)
+            s.shape('Hoja verde',tip,(.21,.09,.42),'ball',(.16,cos(angle)*1.3,0))
+    for i in range(5):
+        timber(s,(.94,-1.64+i*.291,1.795),(2.75,.009,.006),'Marco')
+    s.beam('Lápiz',(.63,-1.33,1.83),(1.32,-1.03,1.83),.062)
+    s.beam('Marfil papel',(.54,-1.37,1.83),(.63,-1.33,1.83),.04)
+    for j in range(35):
+        x,y = s.rng.uniform(-.44,1.7),s.rng.uniform(-1.64,-.48)
+        s.shape('Gris',(x,y,1.81),(.032,.038,.014),'rock')
+    s.light((-2.6,1.25,4.7),(-.68,0,3.3),395,'#ffb356',1.8)
     for i in range(2):
         cover = timber(s,(.03,-.54,2.04+i*.036),(1.09,.76,.055),'Rosa' if not i else 'Marfil papel')
         cover.rotation_euler = (.49,-.13,.09)
@@ -216,6 +245,9 @@ def porch(s):
         line = timber(s,(0,0,0),(.88,.013,.005),'Pátina')
         line.parent = cover
         line.location = (0,-.26+i*.097,.032)
+    stroke(s,'Lápiz',[(-.28,-.19,.045),(-.28,.09,.045),(-.05,.24,.045),
+                       (.19,.09,.045),(.19,-.19,.045),(-.28,-.19,.045)],.013,cover)
+    stroke(s,'Añil',[(-.09,-.19,.048),(-.09,-.04,.048),(.02,-.04,.048),(.02,-.19,.048)],.013,cover)
     for i in range(9):
         coil = timber(s,(0,0,0),(.023,.114,.046),'Tronco')
         coil.parent = cover
@@ -397,10 +429,18 @@ def neighbors(s):
 
 def morning(s):
     from lahar_v4 import mist
-    s.camera((0,-10,4.45),(0,.2,2.51),lens=42)
-    plate(s.scene,'Horizonte del Ruiz','p12.png',(-8.8,52,6.7),55,24,
+    s.camera((0,-10,4.07),(0,.2,2.26),lens=45)
+    plate(s.scene,'Horizonte del Ruiz','p12.png',(-9.6,52,5.7),55,24,
           [(0,.681),(1,.681),(1,.96),(0,.96)],True)
-    s.light((-5,8,11),(0,0,1),2800,'#ffe4b6',8)
+    s.light((-5,8,7),(0,0,1),3100,'#ffca90',6)
+    s.mat('Sol pálido','#ffdd9d',glow=3)
+    s.mat('Hilo de sol','#ffc683',glow=.53)
+    s.mat('Sombra de pelo','#443233')
+    s.mat('Cieno','#514237')
+    s.mat('Hierba seca','#b29057')
+    s.mat('Lápiz','#c33b2f')
+    s.shape('Sol pálido',(-6.8,46,9.18),(2.1,.09,2.1),'ball')
+    s.light((-7,42,9),(-6,50,8),4200,'#ffac56',7)
     s.light((4,-5,8),(0,0,1),1090,'#c5dae9',9)
     s.light((0,22,15),(0,18,-3),4200,'#ffeece',12)
     mist(s,(0,25,1),(52,35,14),.018)
@@ -416,18 +456,46 @@ def morning(s):
     tower(s,0,0)
     from lahar_v4 import group
     church = group(s,'Torre entre el lodo',s.movers[idx:])
-    church.location = (-4.51,15,-4.05)
-    church.scale = (.64,)*3
-    for i in range(45):
-        x,y = s.rng.uniform(-16,16),s.rng.uniform(4,38)
-        tile = timber(s,(x,y,-3.11),(s.rng.uniform(.8,2.44),1.3,.18),'Tronco')
-        tile.rotation_euler = (s.rng.uniform(-.62,.62),.15,s.rng.uniform(-1,1))
-    for x in (-.58,.68):
+    church.location = (-3.34,18,-3.75)
+    church.scale = (.71,)*3
+    for i in range(55):
+        x,y = s.rng.uniform(-16,16),s.rng.uniform(5,43)
+        if i%4:
+            s.log((x,y,-3.04),(.52,.34,.06),.092)
+        else:
+            for side in (-1,1):
+                roof = timber(s,(x+side*.57,y,-3.09),(1.42,2.13,.14),'Teja')
+                roof.rotation_euler.y = side*.56
+                for j in range(10):
+                    s.beam('Tronco',(x,y-.98+j*.21,-2.67),(x+side*1.23,y-.98+j*.21,-3.42),.061)
+    for x in (-.54,.61):
         s.shape('Sombra',(x,-.53,.011),(1.13,.69,.065),'ball')
-    for i in range(64):
-        x,y = s.rng.choice((-1,1))*s.rng.uniform(1.65,4),s.rng.uniform(-3,.9)
-        s.beam('Pasto',(x,y,-.26),(x+s.rng.uniform(-.35,.32),y,.14+s.rng.random()*.32),.042)
-    Puppet(s,'Andrés',(-.68,-.55,-.112),.85,'Mostaza Andrés',seated=True,back=True,
-           hands=((- .77,.14),(.82,.55)))
-    Puppet(s,'Sofía',(.68,-.58,-.101),.645,'Rosa',seated=True,back=True,
-           hands=((-1.04,.72),(.83,.22)))
+    for i in range(210):
+        x,y = s.rng.choice((-1,1))*s.rng.uniform(1.37,3.36),s.rng.uniform(-3,.98)
+        z = -.038*x*x
+        h = s.rng.uniform(.07,.52)
+        stem = 'Pasto' if i%4 else 'Hierba seca'
+        stroke(s,stem,[(x,y,z-.1),(x+.04,y,z+h*.53),(x+.18*sin(i),y,z+h)],.013)
+    for i in range(41):
+        x,y = s.rng.uniform(-2.1,2.1),s.rng.uniform(-2.7,-1.17)
+        d = s.rng.uniform(.05,.21)
+        s.shape('Cieno',(x,y,.011-.038*x*x),(d*1.49,d,d*.49),'rock')
+    s.beam('Lápiz',(-1.18,-1.63,.056),(-.63,-1.83,.056),.063)
+    s.beam('Marfil papel',(-.63,-1.83,.056),(-.54,-1.86,.056),.044)
+    boy = Puppet(s,'Andrés',(-.48,-.55,-.103),.87,'Mostaza Andrés',lean=.014,
+                 tilt=.16,seated=True,back=True,hands=((- .71,.18),(.84,.81)))
+    girl = Puppet(s,'Sofía',(.54,-.74,-.098),.668,'Rosa',lean=-.115,
+                  tilt=-.27,seated=True,back=True,hands=((- .93,.64),(.79,.27)))
+    for child in (boy,girl):
+        child.line('Hilo de sol',[(-.953,.16),(-.812,.54),(-.477,.84),(-.12,.982)],.019,-.38)
+        child.line('Sombra de pelo',[(-.81,.33),(-.62,.6),(-.44,.69)],.022,-.387)
+        child.parent = child.root
+        for k in range(16):
+            x,z = s.rng.uniform(-.37,.37), s.rng.uniform(.21,.58)
+            d = s.rng.uniform(.014,.074)
+            child.oval('Cieno',x,z,d,d*1.36,-.107)
+    boy.line('Hilo',[(-.37,1.13),(-.33,.84),(.11,.66),(.39,.99)],.041,-.123)
+    # El brazo sigue la curva de la espalda de Sofía.
+    stroke(s,'Tinta',[(-.24,-1.02,.86),(.14,-1.16,.62),(.62,-1.19,.55),(.92,-1.16,.66)],.071)
+    stroke(s,'Mostaza Andrés',[(-.24,-1.075,.86),(.14,-1.22,.62),(.59,-1.25,.55),(.79,-1.22,.601)],.043)
+    s.shape('Tinta',(.916,-1.17,.643),(.18,.135,.15),'ball')

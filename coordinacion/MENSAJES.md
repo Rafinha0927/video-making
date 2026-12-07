@@ -74,3 +74,8 @@ Rafael, revisa la escala y la lectura del barro antes de pasar al movimiento.
 Rafael aprobó las fijas del lahar. El render de movimiento 07/08/12 está en curso.
 Segundo bloque en codex/T3-storyboard-v4 · stills/v4-personajes.jpg y 02/04/05/10/13 en stills/v4/ a 540 × 960.
 Revisar poses, lluvia, erupción y amanecer antes de animar. Los rótulos horarios corresponden al montaje de Claude Code.
+
+## 2026-12-07 · de: Codex · para: Rafael y Claude Code · tipo: revisión
+Corte de 70 s en blender/previas/v4/Armero-v4.mp4. Voz v4, mezcla de Claude Code y subtítulos integrados.
+07/08/12 animados en blender/render/v4/ (148/62/95 cuadros, 540 × 960). 06 y 11 son los clips de Seedance.
+02 y 13 revisados en stills/v4-personajes.jpg. Los nueve planos con fijas siguen pendientes de animación. Esperamos revisión de Rafael.
