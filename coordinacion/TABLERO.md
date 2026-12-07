@@ -10,12 +10,12 @@ Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mue
 | B4 | Pueblo e iglesia | Codex | libre | – | Espera B1 |
 | B5 | Volcán, cañón y lahar | Codex | libre | – | Espera B1 |
 | B6 | Animación de los 19 planos | Codex | libre | – | Espera B2–B5 |
-| B7 | Línea de tiempo y cortes | Claude Code | libre | – |  |
+| B7 | Línea de tiempo y cortes | Claude Code | tomada | claude/B7-linea-de-tiempo |  |
 | B8 | Periódico y mapas | Claude Code | libre | – | Espera B1 |
 | B9 | Tiempos por palabra y subtítulos | Claude Code | libre | – |  |
 | B10 | Audio y mezcla | Claude Code | libre | – | Espera B6 |
 | B11 | QA de cada entrega | Claude Code | libre | – | Cada entrega |
 | B12 | Render final y entrega | Claude Code | libre | – | Al final |
-| B13 | Verificar cifras con fuentes | Claude Code | libre | – |  |
+| B13 | Verificar cifras con fuentes | Claude Code | tomada | claude/B13-fuentes |  |
 
 Las tareas T1–T11 del plan anterior (motor three.js) quedan archivadas: el motor del navegador solo sirve de borrador.
