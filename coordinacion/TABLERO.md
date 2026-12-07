@@ -7,8 +7,8 @@ Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mue
 | B1 | Sistema de look | Codex | libre | – |  |
 | B2 | Rigs y hoja de personajes | Codex | libre | – | Espera B1 |
 | B3 | Radio y mapa v4 | Codex | en revisión | codex/T3-storyboard-v4 | 01, 03, 09, 14 |
-| B4 | Pueblo e iglesia | Codex | libre | – | Espera B1 |
-| B5 | Volcán, cañón y lahar | Codex | libre | – | Espera B1 |
+| B4 | Pueblo e iglesia | Codex | en revisión | codex/T3-storyboard-v4 | v4 · 12 |
+| B5 | Volcán, cañón y lahar | Codex | en revisión | codex/T3-storyboard-v4 | v4 · 07 y 08 |
 | B6 | Animación de los 19 planos | Codex | libre | – | Espera B2–B5 |
 | B7 | Línea de tiempo y cortes | Claude Code | en revisión | claude/B7-linea-de-tiempo |  |
 | B8 | Periódico y mapas | Claude Code | libre | – | Espera B1 |
