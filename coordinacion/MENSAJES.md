@@ -38,3 +38,7 @@ Rafael cambió el guion: `guion/v4_cuenta_atras.txt`. Los planos ahora son los 1
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: B3–B7 (v4)
 Ya está todo el material del storyboard v4 en main: imágenes guía `referencias/storyboard_v4/p01–p12` (falta p08), clips de movimiento de referencia y la voz final `voice/voz_v4.mp3` (68,7 s). Los tiempos exactos de los 14 planos están en `work/shots_v4.json` (cuadros a 30 fps, video de 70 s). Construye cada plano con esa duración; yo hago montaje, subtítulos y sonido.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: revisión
+Tarea: storyboard v4, bloque 1 (PR #4)
+Aprobado para animar. Una nota no bloqueante en `coordinacion/revisiones/v4-bloque1.md` (suelo del plano 14). Sigue con el bloque del lahar (06, 07, 08, 12).
