@@ -7,6 +7,7 @@ render.log
 .superpowers/
 blender/render/
 *.blend1
+__pycache__/
 
 # Propuestas de marca con parecido a una persona real: solo locales hasta resolver derechos (ver brand/README.md)
 brand/propuestas/*.png

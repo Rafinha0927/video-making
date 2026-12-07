@@ -18,3 +18,7 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 
 7. Claude Code es el orquestador principal y puede llamarte con `codex exec` (ver `coordinacion/ORQUESTACION.md`). Cuando lo haga, sigue el último mensaje para ti en `coordinacion/MENSAJES.md`, trabaja en la rama indicada y deja el resultado en git (commit y mensaje de `revisión`). Si el encargo es de solo lectura, no modifiques archivos.
 8. **Episodios nuevos de Doctor History:** sigue `pipeline/AGENT_HANDOFF.md` y `pipeline/ROADMAP.md`. Recibes `manifest.json` y `shots.json` de Claude Code en `episodes/<slug>/`; no cambies los tiempos ni sintetices audio. Armero no se mueve, y estas reglas siguen vigentes.
+
+## Canal de Katie (carpeta `katie/`)
+
+Es otro canal, con otra identidad. Todo lo que esté en `katie/` sigue `katie/identidad/identidad.json`, `katie/biblia/KATIE.md` y `katie/animacion/GUIA.md`, no la identidad de Armero. Los guiones van en `katie/guiones/` con la plantilla `katie/guiones/PLANTILLA.md`. El reparto de áreas entre Claude Code y Codex y las reglas de ahorro son las mismas.

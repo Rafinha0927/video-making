@@ -2,6 +2,10 @@
 
 Rafael pidió que los dos agentes trabajen en paralelo gastando lo menos posible. Estas reglas son obligatorias.
 
+## 0. Avanzar antes que pulir (decisión de Rafael)
+- No nos fijemos tanto en la fineza de las escenas. El look de B1 (`blender/assets/look.py`, `stills/B1.jpg`) está aprobado: replícalo en todas las escenas siguientes.
+- Las revisiones solo marcan fallos que rompen la lectura de la escena (algo ilegible, roto o fuera de la paleta). Lo estético fino queda para el final, si sobra tiempo.
+
 ## 1. Leer poco y con precisión
 - Al empezar una sesión, lee **solo**:
   - `CLAUDE.md` o `AGENTS.md`,

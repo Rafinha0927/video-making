@@ -22,3 +22,7 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
    - Genera la narración, la música, los efectos de sonido y, cuando haga falta, imágenes o video con el MCP del plugin `elevenlabs`. Antes de gastar créditos, avísale a Rafael.
    - Git es el sistema de coordinación: ramas por tarea, `TABLERO.md` y `MENSAJES.md`.
 7. **Episodios nuevos de Doctor History:** sigue `pipeline/AGENT_HANDOFF.md` y `pipeline/ROADMAP.md`; cada episodio va en `episodes/<slug>/`, con su etapa en `estado.json`. La marca está en `brand/README.md`. Armero no se mueve (índice en `episodes/armero/`). Estas reglas de Armero siguen vigentes.
+
+## Canal de Katie (carpeta `katie/`)
+
+Es otro canal, con otra identidad. Todo lo que esté en `katie/` sigue `katie/identidad/identidad.json`, `katie/biblia/KATIE.md` y `katie/animacion/GUIA.md`, no la identidad de Armero. Los guiones van en `katie/guiones/` con la plantilla `katie/guiones/PLANTILLA.md`. El reparto de áreas entre Claude Code y Codex y las reglas de ahorro son las mismas.
