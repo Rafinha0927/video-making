@@ -1,6 +1,8 @@
-# 01 · Katie en el bus (guion v1)
+# 01 · Katie en el bus (guion v1.1)
 
 Fuente editable: [Katie en el bus — guion v1](https://claude.ai/artifact/Fq8h8f83Mb5zsYykbSX4bL). Copia en el repo del 7 de diciembre de 2026. Si cambian el documento, actualiza este archivo.
+
+**v1.1 (7 de diciembre de 2026):** se reducen los planos POV de 11 a 6, por decisión de Rafael. Quedan solo los de la llamada del celular (15, 16, 18, 21, 25 y 34), que son el motor del chiste. Los planos 2, 4, 11, 24 y 32 pasan a planos normales. Con esto se cumple la regla de la identidad de usar como máximo un POV de cada siete planos. **El documento de claude.ai todavía tiene la v1.**
 
 ## Ficha de la historia
 
@@ -39,9 +41,9 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 90 segundos de co
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
 | 1 | 0,0–2,0 | General, calle | Katie corre detrás del bus con un café en la mano. | Texto: «POV: eres el conductor y Katie quiere bajarse» | Pasos, motor |
-| 2 | 2,0–3,5 | POV, espejo lateral | Katie golpea la puerta. | KATIE: «¡Espere, espere!» | Golpes en el vidrio |
+| 2 | 2,0–3,5 | Medio, puerta del bus | Katie golpea el vidrio de la puerta, desesperada. | KATIE: «¡Espere, espere!» | Golpes en el vidrio |
 | 3 | 3,5–5,0 | Medio, puerta | Las puertas se abren y Katie sube jadeando. | — | Puertas neumáticas |
-| 4 | 5,0–6,5 | POV, pie en el acelerador | El pie pisa a fondo antes de que ella se siente. | — | Motor ruge |
+| 4 | 5,0–6,5 | Detalle, pie en el acelerador | El pie del conductor pisa a fondo antes de que ella se siente. | — | Motor ruge |
 | 5 | 6,5–8,0 | Primer plano, café | El café sale volando en cámara lenta y le cae en la blusa. | KATIE: «Mi café…» | Salpicadura |
 
 ### Escena 2 · Velocidad extrema (8–20 s)
@@ -53,7 +55,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 90 segundos de co
 | 8 | 12,0–14,0 | Primer plano, abuela | La abuela sigue tejiendo como si nada. | ABUELA: «Hoy va lento.» | Agujas |
 | 9 | 14,0–16,0 | Medio, perro | Un perro saca la cabeza por la ventana con las orejas al viento. | — | Ladrido feliz |
 | 10 | 16,0–18,0 | Primer plano, Katie | Katie se aferra al tubo con la cara aplastada por el viento. | KATIE: «¿Esto es legal?» | Viento |
-| 11 | 18,0–20,0 | POV, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
+| 11 | 18,0–20,0 | Detalle, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
 
 ### Escena 3 · El botón (20–30 s)
 
@@ -76,7 +78,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 90 segundos de co
 | 21 | 37,0–39,0 | POV, celular | Los hijos gritan al tiempo. | HIJOS: «¡Pizza! ¡Pizza!» | — |
 | 22 | 39,0–41,0 | General, cruce | El bus le arranca la puerta a un carro familiar. | — | Golpe metálico |
 | 23 | 41,0–43,0 | Medio, carro | La familia sigue comiendo helado, sin puerta, sin inmutarse. | NIÑO: «Rico.» | Lengüetazo |
-| 24 | 43,0–45,0 | POV, espejo retrovisor | Katie, despeinada, con la puerta del carro colgando del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
+| 24 | 43,0–45,0 | Primer plano, Katie | Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
 
 ### Escena 5 · El frenazo y el colegio (45–58 s)
 
@@ -94,7 +96,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 90 segundos de co
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 32 | 58,0–60,0 | POV, de frente | Katie se despega del vidrio y te mira furiosa. | — | Ventosa |
+| 32 | 58,0–60,0 | Medio, sobre el hombro del conductor | Katie se despega del parabrisas y lo mira furiosa. | — | Ventosa |
 | 33 | 60,0–63,0 | Primer plano, Katie | Katie grita, con la cara roja. | KATIE: «¡Usted es un [PIII] [PIII]! ¡Solo quería BAJARME!» | Pitidos |
 | 34 | 63,0–65,0 | POV, celular | — | ESPOSA: «¿Quién es esa mujer?» | — |
 | 35 | 65,0–67,0 | Medio, muchacho | Un pasajero lo graba todo con el celular. | MUCHACHO: «Esto se hace viral.» | Bip de grabar |

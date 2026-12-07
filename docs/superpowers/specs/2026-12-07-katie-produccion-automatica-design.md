@@ -17,7 +17,7 @@ Rafael quiere producir los videos del canal de Katie mucho más rápido que Arme
 
 ## 2. Objetivos, no objetivos y antigoles
 **Objetivos**
-- Del guion 01 (el bus: 90 s, 8 escenas, 44 planos) a un video final de 1080 × 1920 a 30 fps.
+- Del guion 01 v1.1 (el bus: 90 s, 8 escenas, 44 planos, 6 POV) a un video final de 1080 × 1920 a 30 fps.
 - Rafael revisa 8 partes, cada una en dos pasos: hoja de imágenes fijas y escena animada.
 - Si el guion cambia, se rehacen **solo los planos cuyas filas cambiaron**.
 - Lo que se construya para la historia 01 (personajes, movimientos, caras, escenarios y scripts) se reutiliza en las siguientes.
@@ -154,11 +154,7 @@ Blender no gasta créditos. El costo real está en el tiempo de Codex y en el re
 ## 8. Pendiente para Rafael (no bloquea el arranque)
 - **Elegir la voz de Katie** entre 3 pruebas (unos 300 créditos). Hace falta antes de animar la escena 1, no antes de sus fijas.
 - **Autorizar el presupuesto** de la historia 01: unos 5.000–6.500 créditos.
-- **Choque entre el guion y la identidad:** el guion 01 tiene 11 planos POV de 44 (1 de cada 4), pero la identidad y la guía dicen "POV como máximo uno de cada siete". Hay dos salidas:
-  - ajustar la regla para los guiones en formato POV,
-  - cambiar planos POV por planos medios en el guion.
-
-  Hasta que Rafael decida, el validador solo avisa.
+- ~~Choque POV~~ **Resuelto (7 de diciembre de 2026):** Rafael aprobó reducir los planos POV de 11 a 6 (guion v1.1), solo en la llamada del celular. Se cumple la regla de la identidad (uno de cada siete) sin cambiar la identidad ni la biblia.
 
 ## 9. Lo que queda para quien lo construya
 - La sintaxis exacta del parser y el formato interno de los JSON.
