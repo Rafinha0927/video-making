@@ -20,10 +20,10 @@ CUES = [
     ("papel",            4.45, 1.6, -9,  0.05, 0.4, False),  # "un mapa"
     ("radio_transistor", 14.9, 3.6, -10, 0.1,  0.5, True),   # "La radio repite"
     ("lluvia_tropical",  22.0, 35.3, -14, 1.5, 2.0, True),   # cama de lluvia, 9:09 → techos
-    ("volcan_lejano",    23.85, 5.0, -13, 0.3,  1.5, False),  # "El Ruiz hace erupción"
+    ("volcan_lejano",    23.85, 5.0, -17, 0.3,  1.5, False),  # "El Ruiz hace erupción"
     ("hielo_glaciar",    29.7, 6.0, -12,  0.1,  1.0, False),  # "el fuego toca el hielo"
     ("lahar",            36.1, 6.9, -12,  0.8,  1.2, False),  # el cañón, la ola
-    ("apagon",           43.5, 2.0, -10,  0.0,  0.6, False),  # "Se va la luz"
+    ("apagon",           43.5, 2.0, -14,  0.0,  0.6, False),  # "Se va la luz"
     ("radio_estatica",   44.3, 1.3, -10, 0.0,  0.3, False),  # "La radio se calla": corte seco
     ("lahar",            47.3, 10.0, -10, 0.4,  2.0, False),  # "Un rugido" → techos
     ("vecinos",          48.3, 5.0, -14, 0.5,  1.0, False),  # vecinos
