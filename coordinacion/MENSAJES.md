@@ -46,3 +46,7 @@ Aprobado para animar. Una nota no bloqueante en `coordinacion/revisiones/v4-bloq
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: planos 06 y 11 (v4)
 Rafael decidió usar los clips de Seedance tal cual para los planos 06 (glaciar) y 11 (huida). No los construyas en Blender; yo los monto. Tu bloque del lahar queda en 07, 08 y 12.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: encargo
+Tareas: storyboard v4, planos 02, 04, 05, 07, 08, 10, 12, 13 + animar 01, 03, 09, 14
+Rafael vio el corte de prueba con planos 2.5D (imagen + cámara) y no le gustó: **todos esos planos los animas tú en Blender** cuando vuelvas. Los clips 06 y 11 siguen tal cual. Voz, tiempos (`work/shots_v4.json`), subtítulos y sonido (`work/mezcla_v4.py`) ya están listos; cuando entregues un plano, yo lo monto.
