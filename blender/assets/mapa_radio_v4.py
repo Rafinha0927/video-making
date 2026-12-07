@@ -30,6 +30,22 @@ def light(scene, position, target, watts, color, size):
     data.shape = "DISK"
     data.size = size
     aim(add(scene, "Luz", data, position), target)
+    return data
+
+
+# Cuadro local del plano 09 en que se dice "luz" (43,60 s): ahí se apaga todo.
+APAGON = 14
+
+
+def _corte(datablock, path, antes, despues, index=-1):
+    """Cambio seco de `antes` a `despues` en el cuadro APAGON."""
+    bpy.context.preferences.edit.keyframe_new_interpolation_type = "CONSTANT"
+    for frame, value in ((APAGON - 1, antes), (APAGON, despues)):
+        if index >= 0:
+            getattr(datablock, path)[index] = value
+        else:
+            setattr(datablock, path, value)
+        datablock.keyframe_insert(path, index=index, frame=frame)
 
 
 def surface(name, color, relief=0):
@@ -122,19 +138,34 @@ def radio(scene, dark):
         scene.collection.objects.link(obj)
         if dark and obj.active_material and obj.active_material.name.startswith("Dial"):
             shader = obj.active_material.node_tree.nodes["Principled BSDF"]
-            shader.inputs["Emission Strength"].default_value = 0
-            shader.inputs[0].default_value = (.11,.14,.17,1)
+            emit = shader.inputs["Emission Strength"]
+            base = shader.inputs[0]
+            if dark == "corte":
+                if "apagado" not in obj.active_material:
+                    obj.active_material["apagado"] = 1
+                    _corte(emit, "default_value", emit.default_value, 0)
+                    _corte(base, "default_value", base.default_value[0], .11, 0)
+                    _corte(base, "default_value", base.default_value[1], .14, 1)
+                    _corte(base, "default_value", base.default_value[2], .17, 2)
+            else:
+                emit.default_value = 0
+                base.default_value = (.11,.14,.17,1)
     bpy.data.scenes.remove(source)
 
 
 def detail(scene, dark):
-    radio(scene, dark)
+    # El 09 empieza con la luz del 03 y se apaga en la palabra "luz".
+    radio(scene, "corte" if dark else False)
     box(scene, surface("Mesa", "#713720", .006), (.8,0,-.09), (5,3,.18))
     box(scene, surface("Pared", "#786357", .014), (.8,2,1), (6,.2,6))
-    light(scene, (-1,-1.6,2.7), (.9,0,.6), 85 if dark else 240,
-          "#6dbfff" if dark else "#ffb453", 1.6)
-    light(scene, (2.4,-1.8,1.8), (1,0,.65), 42 if dark else 90,
-          "#609ce9" if dark else "#ffe2ba", 1)
+    a = light(scene, (-1,-1.6,2.7), (.9,0,.6), 240, "#ffb453", 1.6)
+    b = light(scene, (2.4,-1.8,1.8), (1,0,.65), 90, "#ffe2ba", 1)
+    if dark:
+        for data, watts, color in ((a, 85, "#6dbfff"), (b, 42, "#609ce9")):
+            _corte(data, "energy", data.energy, watts)
+            new = look.linear(color)
+            for i in range(3):
+                _corte(data, "color", data.color[i], new[i], i)
     return (1.62,-3.06,1.07), (1.12,-.61,.65), 55
 
 

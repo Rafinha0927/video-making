@@ -102,7 +102,11 @@ class Puppet:
             for sign in (-1,1):
                 self.oval('Pelo negro',sign*.71,-.33,.39,.69,-.24,sign*-.18)
         self.oval('Tinta',0,0,1.04,1.06,-.25)
-        self.oval('Pelo negro' if back else self.skin,0,0,.974,.993,-.307)
+        self.oval('Mechón' if back else self.skin,0,0,.974,.993,-.307)
+        if back:
+            for sign in (-1,1):
+                self.oval('Tinta',sign*.96,-.12,.25,.31,-.2)
+                self.oval(self.skin,sign*.96,-.12,.19,.25,-.24)
         if not back:
             self.hair(girl,adult)
             self.expression(gaze,father)
@@ -225,7 +229,9 @@ def porch(s):
         if i<80:
             x,y,z = s.rng.gauss(.05,.32),s.rng.uniform(-1.35,-.85),s.rng.gauss(2.49,.34)
         d = s.rng.uniform(.012,.053)
-        s.shape('Ceniza' if i%3 else 'Gris',(x,y,z),(d,d*.5,d*.8),'rock')
+        flake = s.shape('Ceniza' if i%3 else 'Gris',(x,y,z),(d,d*.5,d*.8),'rock')
+        if i>=80:
+            s.falling.append(flake)
 
 
 def family(s):
@@ -259,7 +265,10 @@ def family(s):
 
 
 def build(scene, number):
+    global LAST
     stage = Set(scene, number)
+    LAST = stage
+    stage.falling = []
     materials(stage)
     if number == 2:
         porch(stage)
@@ -271,6 +280,7 @@ def build(scene, number):
         neighbors(stage)
     elif number == 13:
         morning(stage)
+    return stage
 
 
 def street(s):
@@ -311,6 +321,7 @@ def rain(s, count, spread):
     for i in range(count):
         x,y,z = r.uniform(-5,5),r.uniform(-3,spread),r.uniform(.16,10)
         s.beam('Lluvia',(x,y,z),(x+.074,y,z+r.uniform(.15,.49)),.006)
+        s.falling.append(s.movers[-1])
 
 
 def storm(s):
@@ -323,17 +334,18 @@ def storm(s):
     shader.inputs['Emission Strength'].default_value = 2.5
     # El resplandor atraviesa la nube justo por encima del perfil del Ruiz.
     s.mat('Rescoldo','#ff7026',glow=4.2)
+    # Cono del Ruiz estrecho: entra completo en el hueco de la calle.
     def ridge(u,v):
-        x = 24*u-12
-        top = 3.8+2.73*max(0,1-abs(x+.55)/7)+.14*sin(x*2.5)
-        return x,31,top*v
-    s.grid('Sombra',116,4,ridge)
-    for i in range(45):
-        x = s.rng.gauss(-.55,.43)
-        z = 6.37+s.rng.random()**3*1.72
-        d = s.rng.uniform(.018,.097)
+        x = 16*u-8
+        top = 1.4+8.4*max(0,1-abs(x+.55)/3.3)+.12*sin(x*2.5)
+        return x,34,top*v
+    s.grid('Sombra',140,4,ridge)
+    for i in range(90):
+        x = s.rng.gauss(-.55,.35+i*.006)
+        z = 9.5+s.rng.random()**2*4.2
+        d = s.rng.uniform(.03,.13)
         s.shape('Rescoldo',(x,30.7,z),(d,d,d*1.5),'ball')
-    s.light((-1,30.3,6.63),(0,35,8),720,'#ff7220',2)
+    s.light((-1,33,10.2),(0,38,14),2600,'#ff6a1c',3)
     s.light((-2,4,11),(0,2,0),1150,'#72c5df',6)
     s.light((0,24,7),(0,13,0),1200,'#ff8239',4)
     s.light((2,-4,6),(0,2,0),370,'#77b0cc',3)
