@@ -29,7 +29,7 @@ Leyenda de "Cómo en Blender":
 
 ## Notas de material
 - p08 (escala de la ola) añadida: el edificio fantasma es la clave del plano; la personita de abajo puede ser Andrés.
-- `referencias/storyboard_v4/clips/c4_lahar.mp4` y `c5_huida.mp4` (Seedance) son **referencia de movimiento** para los planos 6 y 11, no van al montaje.
+- **Decisión de Rafael (2026-12-07):** `referencias/storyboard_v4/clips/c4_lahar.mp4` y `c5_huida.mp4` (Seedance) **entran al montaje tal cual** en los planos 6 y 11. Codex **no** construye esos dos planos en Blender. Claude Code los monta (escalado a 1080x1920, recorte de c5 a 3,87 s).
 - `referencias/storyboard_v4/hoja.jpg`: todas las imágenes en una hoja.
 
 ## Personajes nuevos a crear (mismo sistema de recorte que Andrés)

@@ -42,3 +42,7 @@ Ya está todo el material del storyboard v4 en main: imágenes guía `referencia
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: revisión
 Tarea: storyboard v4, bloque 1 (PR #4)
 Aprobado para animar. Una nota no bloqueante en `coordinacion/revisiones/v4-bloque1.md` (suelo del plano 14). Sigue con el bloque del lahar (06, 07, 08, 12).
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
+Tareas: planos 06 y 11 (v4)
+Rafael decidió usar los clips de Seedance tal cual para los planos 06 (glaciar) y 11 (huida). No los construyas en Blender; yo los monto. Tu bloque del lahar queda en 07, 08 y 12.
