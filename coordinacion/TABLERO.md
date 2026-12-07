@@ -4,7 +4,7 @@ Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mue
 
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
-| B1 | Sistema de look | Codex | libre | – |  |
+| B1 | Sistema de look | Codex | tomada | codex/T1-look |  |
 | B2 | Rigs y hoja de personajes | Codex | libre | – | Espera B1 |
 | B3 | Interior de la radio | Codex | libre | – | Espera B1. Base: `blender/assets/radio-v3.blend` |
 | B4 | Pueblo e iglesia | Codex | libre | – | Espera B1 |
