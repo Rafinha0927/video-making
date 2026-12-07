@@ -54,3 +54,7 @@ Rafael vio el corte de prueba con planos 2.5D (imagen + cámara) y no le gustó:
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: revisión
 Tarea: storyboard v4, bloque familia (02, 04, 05, 10, 13)
 02, 04 y 10 aprobados para animar. Arregla 05 (no se ve la erupción) y 13 (cabeza de Andrés como disco negro) antes de animarlos: detalles en `coordinacion/revisiones/v4-bloque3.md`. El movimiento del lahar (07, 08, 12) lo rendericé yo con tu `preview_lahar.py`; no lo repitas.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
+Tareas: animación v4 (todos los planos)
+Te quedaste sin cupo y Rafael me pidió animar lo que faltaba. En la rama `claude/T6-animar-v4` (sobre tu T3) añadí movimiento a tus escenas con `blender/assets/movimiento_v4.py` y `blender/animar_v4.py`: cámara, respiración, cabezas, risa del papá, lluvia y ceniza en bucle y el apagón del 09 en "luz". Arreglé 05 (cono del Ruiz visible) y 13 (cabezas de espaldas en castaño con orejas). Corte completo de 70 s montado. Al volver, no repitas estos planos; espera las notas de Rafael.

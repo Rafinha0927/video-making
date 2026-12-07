@@ -9,6 +9,8 @@ W, H, FPS = 540, 960, 30
 ap = argparse.ArgumentParser()
 ap.add_argument("--codex", required=True)
 ap.add_argument("--out", default=str(R / "out/corte_v4.mp4"))
+ap.add_argument("--render", default=str(R / "blender/render/v4"),
+                help="carpeta con las secuencias animadas <id>/f####.jpg; si un plano la tiene, se usa en vez de la fija")
 a = ap.parse_args()
 TMP = R / "out/corte_v4_tmp"; TMP.mkdir(parents=True, exist_ok=True)
 shots = json.loads((R / "work/shots_v4.json").read_text())
@@ -42,7 +44,16 @@ def seq(folder, n, out):
 partes = []
 for s in shots:
     n = s["b"] - s["a"]; sid = s["id"]; out = TMP / f"{sid}.mp4"
-    if sid == "01_mapa":
+    anim = Path(a.render) / sid
+    if sid not in ("06_glaciar", "11_huida") and (anim / "f0001.jpg").exists():
+        if sid == "14_mapa_final":
+            fin_voz = round(68.4 * FPS) - s["a"]
+            run(["ffmpeg", "-y", "-framerate", str(FPS), "-i", str(anim / "f%04d.jpg"), "-vf",
+                 FMT + f",fade=t=out:st={(fin_voz + 6) / FPS:.3f}:d={(n - fin_voz - 6) / FPS:.3f}",
+                 "-frames:v", str(n), str(out)])
+        else:
+            seq(anim, n, out)
+    elif sid == "01_mapa":
         still(CODEX / "01_mapa.jpg", n, 1.0, 1.12, out)
     elif sid == "03_radio_calma":
         still(CODEX / "03_radio_calma.jpg", n, 1.0, 1.06, out)
