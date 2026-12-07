@@ -1,4 +1,21 @@
-# Tablero de tareas (Armero v3, todo en Blender)
+# Tablero de tareas
+
+## Doctor History: pipeline y siguientes episodios (desde 2026-12-07)
+
+| # | Tarea | Dueño | Estado | Rama | Nota |
+|---|-------|-------|--------|------|------|
+| A1 | Render maestro de Armero (1080 × 1920, 60 fps) | Rafael y Claude Code | libre | claude/T7-render-final | En el Mac de Rafael con GPU; ver `episodes/armero/README.md` |
+| A2 | QA final, verificación histórica y licencias de Armero | Claude Code | libre | – | Espera A1 |
+| DH1 | Integrar el kit (`pipeline/`, `brand/`, `episodes/`) y la orquestación | Claude Code | en revisión | claude/orquestacion |  |
+| DH2 | Tiempos por palabra y generación de SRT (fase 2) | Claude Code | libre | – | Espera DH1 |
+| DH3 | Mezclador por cues con FFmpeg, M&E incluido (fase 2) | Claude Code | libre | – | Espera DH1 |
+| DH4 | Plantilla de Blender y render por plano con registro de assets (fase 3) | Codex | libre | – | Espera DH1 |
+| DH5 | Episodio piloto corto con presupuesto aprobado | Claude Code + Codex | libre | – | Espera DH2–DH4 y el guion de Rafael |
+| DH6 | Decidir marca: retrato actual o mascota original | Rafael | libre | – | Ver `brand/README.md` |
+
+## Armero v3 (histórico, todo en Blender)
+
+La tabla de abajo es el plan B1–B13 de v3; la v4 avanzó por las ramas T3–T7. Se conserva como registro y no se actualiza.
 
 Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mueve su tarea. Antes de tomar una tarea, haz `git pull` y revisa que siga `libre`.
 

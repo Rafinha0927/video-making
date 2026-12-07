@@ -17,3 +17,4 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 6. Sigue `coordinacion/AHORRO_CREDITOS.md` en cada sesión: lee poco, prueba con imágenes fijas baratas, no dupliques trabajo y para tras 2 fallos iguales.
 
 7. Claude Code es el orquestador principal y puede llamarte con `codex exec` (ver `coordinacion/ORQUESTACION.md`). Cuando lo haga, sigue el último mensaje para ti en `coordinacion/MENSAJES.md`, trabaja en la rama indicada y deja el resultado en git (commit y mensaje de `revisión`). Si el encargo es de solo lectura, no modifiques archivos.
+8. **Episodios nuevos de Doctor History:** sigue `pipeline/AGENT_HANDOFF.md` y `pipeline/ROADMAP.md`. Recibes `manifest.json` y `shots.json` de Claude Code en `episodes/<slug>/`; no cambies los tiempos ni sintetices audio. Armero no se mueve, y estas reglas siguen vigentes.

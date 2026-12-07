@@ -1,0 +1,7 @@
+{
+  "episodio": "armero",
+  "estado": "preview_approved",
+  "historial": [
+    {"fecha": "2026-12-07", "estado": "preview_approved", "por": "Rafael", "nota": "Vista previa v4 de 70 s y 14 planos aprobada como piloto. Falta QA final, verificación histórica, licencias y render maestro."}
+  ]
+}

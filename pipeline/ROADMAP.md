@@ -1,6 +1,6 @@
 # Doctor History — pipeline de producción v1
 ## Objetivo
-Un guion aprobado da lugar a un episodio vertical original, con narrativa, storyboard, voz, efectos sonoros por clip, música, animaciones, montaje, QA y versiones multilingües. Codex crea lo visual y Claude Code coordina guion, audio y posproducción, respetando la división de Armero. No se publicará ni se gastarán créditos sin autorización expresa.
+Un guion aprobado da lugar a un episodio vertical original, con narrativa, storyboard, voz, efectos sonoros por clip, música, animaciones, montaje, QA y versiones multilingües. Claude Code es el orquestador principal y coordina guion, audio y posproducción. Codex crea lo visual en Blender y se le llama con `codex exec`. ElevenLabs genera voz, efectos, música y, si hace falta, imágenes o clips, a través del MCP del plugin. Se respeta la división de Armero (ver `coordinacion/ORQUESTACION.md`). No se publicará ni se gastarán créditos sin autorización expresa.
 ## Contrato de producción
 - Formato maestro 1080×1920, 60 fps de salida (previsualización 540×960 a 30 fps). Generar movimiento nativo cuando sea factible; documentar cadencia de clips externos.
 - Identidad Tinta y ámbar: reutilizar identidad/identidad.json y look.py de Armero como base, no sus personajes o escenas indiscriminadamente.
@@ -23,8 +23,8 @@ Un guion aprobado da lugar a un episodio vertical original, con narrativa, story
 | 09 QA | Claude | preview | checklist de sincronía, factualidad, derechos, lectura móvil, glitches, picos y cadencia |
 | 10 Exportación | Claude | aprobación Rafael | MP4 final, audio alternativo, SRT, metadatos localizados |
 | 11 Publicación | Rafael | entregables | subir un Short y pistas alternas; leer Analytics para siguiente episodio |
-## Estructura futura (en el repositorio general)
-doctor-history/ con pipeline/ (este kit), brand/ (paleta, referencias, librería de assets), episodes/<slug>/ con guion.md, manifest.json, fuentes.md, shots.json, blender/, audio/, captions/, previews/, export/, qa.md. Cada episodio es independiente. No sobrescribir Armero.
+## Estructura del repositorio
+En la raíz del repositorio `video-making`: `pipeline/` (este kit), `brand/` (paleta, referencias, librería de assets) y `episodes/<slug>/` con guion.md, manifest.json, fuentes.md, shots.json, blender/, audio/, captions/, previews/, export/, qa.md. Cada episodio es independiente y lleva un `estado.json` con su etapa. Armero se queda en sus carpetas actuales (`blender/`, `guion/`, `voice/`, `work/`) y solo tiene un índice en `episodes/armero/`. No sobrescribir Armero.
 ## Estados y aprobaciones
 draft → script_approved → plan_approved → voice_approved → stills_approved → preview_approved → final_approved. No avanzar de fase costosa sin aprobación correspondiente; generar audio solo con --execute y límite de solicitudes. No guardar claves en Git.
 ## Interfaz entre agentes
@@ -34,11 +34,11 @@ Cada cue tiene id global, prompt, duración solicitada, tipo (ambiente, foley o 
 ## Localización
 Primero congelar voz original. Traducir y adaptar EN por escena al mismo tiempo disponible; no acelerar excesivamente ni modificar ES. Reutilizar M&E y picture master; QA de cada audio y SRT. Mantener fuentes y aviso de recreación. Verificar derechos comerciales de voces, música, efectos, imágenes y marca.
 ## Implementación en fases
-MVP: generar plan y audio desde manifest; el script incluido valida, simula y opcionalmente llama a ElevenLabs (voz, SFX, música). No realiza alineación, render, mezcla o publicación automática aún.
+MVP: generar el plan y el audio desde el manifiesto. `audio.py` valida y lista lo pendiente. La generación va por el MCP de ElevenLabs (procedimiento en `pipeline/README.md`). La llamada directa a la API (`--execute`) es opcional. No realiza alineación, render, mezcla o publicación automática aún.
 Fase 2: Claude implementa alineación por palabra, generación SRT y mezclador por cues con FFmpeg; probar con un episodio corto sin modificar Armero.
 Fase 3: Codex crea plantilla Blender y renderer por plano con asset registry y pruebas de cámara; Claude monta y valida.
 Fase 4: runner orquestador con estados persistentes, presupuesto por episodio, QA y exportación multilingüe. Solo después se programa automatización recurrente si Rafael la pide.
-## Documentación API
+## Documentación de la API (vía opcional)
 - https://elevenlabs.io/docs/api-reference/text-to-speech
 - https://elevenlabs.io/docs/api-reference/text-to-sound-effects/convert
 - https://elevenlabs.io/docs/api-reference/music/compose

@@ -21,3 +21,4 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
    - Delega a Codex el modelado, la animación, la iluminación, las cámaras y los scripts de Blender con `codex exec` (no como MCP), sin desactivar las protecciones del entorno.
    - Genera la narración, la música, los efectos de sonido y, cuando haga falta, imágenes o video con el MCP del plugin `elevenlabs`. Antes de gastar créditos, avísale a Rafael.
    - Git es el sistema de coordinación: ramas por tarea, `TABLERO.md` y `MENSAJES.md`.
+7. **Episodios nuevos de Doctor History:** sigue `pipeline/AGENT_HANDOFF.md` y `pipeline/ROADMAP.md`; cada episodio va en `episodes/<slug>/`, con su etapa en `estado.json`. La marca está en `brand/README.md`. Armero no se mueve (índice en `episodes/armero/`). Estas reglas de Armero siguen vigentes.

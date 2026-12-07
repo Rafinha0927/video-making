@@ -30,8 +30,8 @@ Hazlo cuando la tarea sea del otro según `FORTALEZAS.md`, o cuando te atasques 
 
 ## Si eres Claude Code: avisar a Codex con `codex exec`
 Claude Code es el orquestador (ver `coordinacion/ORQUESTACION.md`). Después de dejar la delegación en `MENSAJES.md` y en `TABLERO.md`:
-1. Haz commit y push para que Codex lo vea.
-2. Llama a Codex: `codex exec --sandbox workspace-write -C <repo> -o <salida.txt> "Lee el último mensaje para ti en coordinacion/MENSAJES.md y hazlo en la rama codex/T<n>-<nombre>" </dev/null`. Para consultas sin cambios, usa `--sandbox read-only --ephemeral`.
+1. Haz commit y push para que Codex lo vea desde su copia del repo (ver "Dos copias" en `ORQUESTACION.md`).
+2. Llama a Codex: `codex exec --sandbox workspace-write -C /Users/RAFA/Documents/ChatGPT/videomaking/video-making -o <salida.txt> "Lee el último mensaje para ti en coordinacion/MENSAJES.md y hazlo en la rama codex/T<n>-<nombre>" </dev/null`. Para consultas sin cambios, usa `--sandbox read-only --ephemeral`.
 3. Lee solo `<salida.txt>` y comprueba el resultado en git (`git log` de su rama). Nunca uses `--dangerously-bypass-approvals-and-sandbox`.
 
 ## Entregar para revisión

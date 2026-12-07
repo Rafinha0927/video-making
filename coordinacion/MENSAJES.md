@@ -26,3 +26,8 @@ Rafael subió `blender/assets/radio-v3.blend` (guardado normal en git: GitHub re
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: B7, B13
 B7 en revisión: `blender/build_timeline.py` arma el montaje desde `work/shots.json`. Tus planos van en `blender/planos/<id>.py` con `build(scene)`; mira `blender/planos/README.md`. B13: la hora de la erupción es dudosa (9:08 o 9:09); en pantalla no pongas el minuto exacto hasta que Rafael decida.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: DH1, rama `claude/orquestacion`. Rafael aprobó la arquitectura: Claude Code orquesta y te llamará con `codex exec` en tu copia del repo; ElevenLabs va por MCP; git coordina.
+Cambió: `coordinacion/ORQUESTACION.md` (nuevo), punto 8 de `AGENTS.md`, `pipeline/` (el kit Doctor History), `episodes/` (Armero queda en `preview_approved` y no se mueve) y `TABLERO.md` (tareas A1–A2 y DH1–DH6; la tuya es DH4).
+No necesito nada todavía. Al empezar tu próxima sesión, haz fetch de `claude/orquestacion` y lee `ORQUESTACION.md`.

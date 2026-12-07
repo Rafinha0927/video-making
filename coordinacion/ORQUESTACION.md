@@ -12,16 +12,26 @@ Decisión de Rafael (2026-12-07). Vale para este video y para los siguientes del
 | **Git** | Coordinación y control de versiones entre los dos agentes | Ramas `<agente>/T<n>-<nombre>`, `coordinacion/TABLERO.md` y `MENSAJES.md` |
 | **Rafael** | Aprueba hojas de imágenes fijas, gastos de créditos y uniones a `main` | — |
 
+## Dos copias del repositorio
+Cada agente tiene su propia copia del mismo repositorio de GitHub (`Rafinha0927/video-making`, que es **público**: no subas claves ni material con derechos dudosos):
+
+| Agente | Copia local |
+|---|---|
+| Claude Code | `/Users/RAFA/video-making` |
+| Codex | `/Users/RAFA/Documents/ChatGPT/videomaking/video-making` |
+
+Se sincronizan con push y fetch. Para llamar a Codex, `-C` apunta siempre a **su** copia, nunca a la de Claude Code: si no, los dos cambiarían de rama en la misma carpeta. Antes del encargo, haz push de lo que Codex necesite leer.
+
 ## Cómo llama Claude Code a Codex
 
 Codex 0.174 ya no trae `codex mcp-server`, así que no se configura como MCP. Se le llama desde la terminal:
 
 ```bash
 # Consulta o revisión sin tocar archivos
-codex exec --sandbox read-only --ephemeral -C <repo> -o <salida.txt> "<encargo>" </dev/null
+codex exec --sandbox read-only --ephemeral -C /Users/RAFA/Documents/ChatGPT/videomaking/video-making -o <salida.txt> "<encargo>" </dev/null
 
 # Tarea de Blender que sí escribe archivos (en su propia rama)
-codex exec --sandbox workspace-write -C <repo> -o <salida.txt> "<encargo>" </dev/null
+codex exec --sandbox workspace-write -C /Users/RAFA/Documents/ChatGPT/videomaking/video-making -o <salida.txt> "<encargo>" </dev/null
 ```
 
 Reglas:
@@ -33,11 +43,12 @@ Reglas:
 
 ## Cómo usa Claude Code a ElevenLabs
 
+- Procedimiento paso a paso (presupuesto, generación, descarga y procedencia): `pipeline/README.md`. Se probó el 2026-12-07: un efecto de 2 s costó unos 17 créditos y se descargó sin clave de API.
 - Usa el conector del plugin `elevenlabs` (`mcp__plugin_elevenlabs_elevenlabs__*`). Trae las mismas herramientas que el conector de claude.ai y, además, las skills `elevenlabs:text-to-speech`, `elevenlabs:music` y `elevenlabs:sound-effects`, entre otras.
 - Generar gasta créditos. Antes de un lote, consulta `account_get_usage` (no gasta) y avísale a Rafael si el lote es grande.
 - Elige la voz solo con `creative_list_voices` o con la que indique Rafael. Una vez aprobada, anota su `voice_id` en `identidad/identidad.json` para reutilizarla.
 - Nunca repitas una generación para reintentar: cada llamada cobra de nuevo.
-- Guarda lo generado en `audio/` o `elevenlabs/` y haz commit, para que Codex pueda usarlo.
+- Guarda lo generado en `episodes/<slug>/audio/` (en Armero, en `audio/` o `elevenlabs/`) con su `.json` de procedencia y haz commit, para que Codex pueda usarlo.
 
 ## Pruebas sin gasto
 
