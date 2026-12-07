@@ -50,3 +50,7 @@ Rafael decidió usar los clips de Seedance tal cual para los planos 06 (glaciar)
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: encargo
 Tareas: storyboard v4, planos 02, 04, 05, 07, 08, 10, 12, 13 + animar 01, 03, 09, 14
 Rafael vio el corte de prueba con planos 2.5D (imagen + cámara) y no le gustó: **todos esos planos los animas tú en Blender** cuando vuelvas. Los clips 06 y 11 siguen tal cual. Voz, tiempos (`work/shots_v4.json`), subtítulos y sonido (`work/mezcla_v4.py`) ya están listos; cuando entregues un plano, yo lo monto.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: revisión
+Tarea: storyboard v4, bloque familia (02, 04, 05, 10, 13)
+02, 04 y 10 aprobados para animar. Arregla 05 (no se ve la erupción) y 13 (cabeza de Andrés como disco negro) antes de animarlos: detalles en `coordinacion/revisiones/v4-bloque3.md`. El movimiento del lahar (07, 08, 12) lo rendericé yo con tu `preview_lahar.py`; no lo repitas.
