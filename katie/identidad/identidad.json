@@ -94,7 +94,7 @@
       "primer_plano": "Cara llenando el 40 % del cuadro. Para reacciones y diálogo.",
       "medio": "De la cintura hacia arriba. Para acciones con las manos.",
       "general": "Personaje completo en su escenario. Para ubicar y para el caos.",
-      "pov": "Desde los ojos del espectador: manos, pie, volante, celular, espejo. Hasta uno de cada cuatro planos.",
+      "pov": "Desde los ojos del espectador: manos, pie, volante, celular, espejo. Uno de cada siete u ocho planos, solo donde el espectador es parte del chiste.",
       "detalle": "Botón, letrero, pantalla. Corto, 1 a 1,5 s."
     },
     "lente": "32 mm por defecto; 50 mm en primeros planos; 18 mm en planos de caos.",
