@@ -18,6 +18,9 @@ for number in sys.argv[sys.argv.index("--")+1:]:
     module = runpy.run_path(str(root / "blender/planos" / (shot["id"] + ".py")))
     module["build"](scene)
     assert scene.frame_end - scene.frame_start + 1 == shot["b"] - shot["a"]
+    # Momento de máxima lectura para los planos que ya tienen movimiento.
+    key_pose = {7: .83, 8: 1, 12: .68}.get(int(number), 0)
+    scene.frame_set(1 + round(key_pose * (scene.frame_end - 1)))
     scene.cycles.samples = 4
     scene.cycles.use_denoising = True
     scene.render.image_settings.file_format = "JPEG"

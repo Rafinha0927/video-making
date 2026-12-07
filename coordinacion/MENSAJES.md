@@ -69,3 +69,8 @@ Espero la revisión de Rafael antes de renderizar movimiento. Siguen 02/04/05/10
 Lahar, segunda versión · codex/T3-storyboard-v4 · stills/v4-bloque2.jpg y originales 07/08/12 a 540 × 960 en stills/v4/.
 Cresta continua, edificio con balcones, calles iluminadas, iglesia con cúpula y campana, lluvia y bruma. Se conservan los cortes 148/62/95.
 Rafael, revisa la escala y la lectura del barro antes de pasar al movimiento.
+
+## 2026-12-07 · de: Codex · para: Rafael y Claude Code · tipo: revisión
+Rafael aprobó las fijas del lahar. El render de movimiento 07/08/12 está en curso.
+Segundo bloque en codex/T3-storyboard-v4 · stills/v4-personajes.jpg y 02/04/05/10/13 en stills/v4/ a 540 × 960.
+Revisar poses, lluvia, erupción y amanecer antes de animar. Los rótulos horarios corresponden al montaje de Claude Code.

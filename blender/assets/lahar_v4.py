@@ -18,6 +18,7 @@ class Set:
         self.scene = scene
         self.rng = Random(1985 + number)
         self.cache = {}
+        self.movers = []
         shot = SHOTS[number - 1]
         scene.render.engine = 'CYCLES'
         scene.render.fps = 30
@@ -65,6 +66,7 @@ class Set:
         obj = bpy.data.objects.new(name, data)
         self.scene.collection.objects.link(obj)
         obj.location = point
+        self.movers.append(obj)
         return obj
 
     def shape(self, name, point, size, kind='box', rotation=(0,0,0)):
@@ -202,6 +204,44 @@ def tower_scale(s):
     s.shape('Galería',(5.5,1,30.39),(2.7,1.8,.76))
 
 
+def frame(s, t):
+    return 1 + round(t*(s.scene.frame_end-1))
+
+
+def pose(s, obj, t, position, size=None):
+    obj.location = position
+    obj.keyframe_insert('location', frame=frame(s,t))
+    if size is not None:
+        obj.scale = size
+        obj.keyframe_insert('scale', frame=frame(s,t))
+
+
+def group(s, name, parts, pivot=(0,0,0)):
+    parent = s.add(name, None, pivot)
+    for obj in parts:
+        obj.location -= Vector(pivot)
+        obj.parent = parent
+    return parent
+
+
+def ripple(s, surfaces, motion, strength):
+    # Coordenadas compartidas para que la cresta y el frente permanezcan unidos.
+    origin = s.add('Corriente', None, (0,0,0))
+    origin.parent = surfaces[0].parent
+    tex = bpy.data.textures.new('Remolinos', type='CLOUDS')
+    tex.noise_scale = .86
+    tex.noise_depth = 2
+    for surface in surfaces:
+        modifier = surface.modifiers.new('Oleaje', 'DISPLACE')
+        modifier.texture = tex
+        modifier.texture_coords = 'OBJECT'
+        modifier.texture_coords_object = origin
+        modifier.direction = 'Y' if motion[2] else 'Z'
+        modifier.strength = strength
+    for k in range(6):
+        pose(s, origin, k/5, Vector(motion)*(k/5))
+
+
 def scale(s):
     r = s.rng
     s.camera((-.7,-44,1.7),(.1,0,14.7),38)
@@ -232,30 +272,56 @@ def scale(s):
         y = -.7-8*(1-v)**5-3.4*v**10+1.24*turbulence(x*.45,z*.18)
         y += .32*sin(4*x+.6*z+sin(x+z))+.48*sin(2*x+.3*z)
         return x,y,z
-    s.grid('Lodo',175,182,front)
+    s.movers.clear()
+    wall = s.grid('Lodo',175,182,front)
     # La cresta se pliega sobre el frente en una lámina continua.
     def curl(u,v):
         x,y,z = front(u,1)
         a = pi*v
         depth = 1.1+.47*sin(21*u)+.23*sin(43*u)
         return x,y-depth*(1-cos(a)),z+depth*sin(a)-v**6*(1+sin(33*u))
-    s.grid('Lodo',175,24,curl)
+    crest = s.grid('Lodo',175,24,curl)
+    spray_start = len(s.movers)
     for i in range(380):
         u = r.random()
         x,y,z = curl(u,r.random())
         d = r.uniform(.03,.22)
         s.shape('Espuma' if i%4==0 else 'Lodo',(x,y-r.random()*2,z+r.random()**3*2),
                 (d,d,d*1.35),'ball')
+    spray = s.movers[spray_start:]
     for i in range(78):
         x,y,z = front(r.random(),r.random()**2)
         d = r.uniform(.14,1.95)
         s.shape('Tronco' if i%3 else 'Roca',(x,y-.35,z),(d,d,d*.79),'rock',(r.random(),r.random(),0))
+    wave = s.movers.copy()
     for i in range(70):
         x,y = r.uniform(-9,8),r.uniform(-11,-5)
         d = r.uniform(.12,2.3)
         s.shape('Lodo' if i%3 else 'Tronco',(x,y,.16),(d*1.5,d,d*.8),'rock')
+    s.movers.clear()
     s.log((-4,-3.3,12),(1.4,.2,-2.1),.49)
     s.log((-7,-3.6,23),(-1.65,.2,-1.2),.37)
+    logs = s.movers.copy()
+    rise = group(s, 'Frente de treinta metros', wave)
+    for t, height, depth in [(0,.26,4),(.32,.56,2.8),(.69,.93,.65),(.83,1,0),(1,.98,-.72)]:
+        pose(s, rise, t, (0,depth,0), (1,1,height))
+    ripple(s, [wall, crest], (0,0,-8), .44)
+    for i, obj in enumerate(spray):
+        base = obj.location.copy()
+        phase = i * 2.39996
+        for k in range(13):
+            t = k/12
+            a = phase+t*(13+i%7)
+            pose(s, obj, t, base+Vector((.19*sin(a),.42*cos(a),.66*sin(a))))
+    for i in range(2):
+        parts = logs[3*i:3*i+3]
+        pivot = parts[0].location.copy()
+        drift = group(s, 'Árbol arrastrado', parts, pivot)
+        drift.parent = rise
+        for t in (0,.32,.66,1):
+            pose(s, drift, t, pivot+Vector((sin(t*4+i),-.65*t,5-7*t)))
+            drift.rotation_euler.y = (1 if i else -1)*(t-.7)*1.7
+            drift.keyframe_insert('rotation_euler',frame=frame(s,t))
     s.mat('Mostaza v4','#f5a400',glow=.32)
     s.shape('Tinta',(0,-13,1.47),(.5,.46,.47),'ball')
     s.shape('Mostaza v4',(0,-13,.99),(.46,.32,.67),'ball')
@@ -324,11 +390,12 @@ def aerial(s):
         z = .14+(1-t*t)*(.52+.22*eddy)+.12*turbulence(x*.97,y*.77)
         z += .085*sin(23*t+eddy*2+2*turbulence(x*.3,y*.26))+.36*exp(-v*47)
         return x,y,z
-    s.grid('Lodo',196,205,fan)
+    s.movers.clear()
+    current = s.grid('Lodo',196,205,fan)
     def lip(u,v):
         x,y,z = fan(u,0)
         return x,y-.41*sin(v*pi*.88),z*(1-v**1.8)
-    s.grid('Lodo',196,9,lip)
+    leading = s.grid('Lodo',196,9,lip)
     for i in range(135):
         x,y,z = fan(r.random(),r.uniform(.01,.75))
         d = r.uniform(.09,.65)
@@ -336,6 +403,10 @@ def aerial(s):
     for i in range(9):
         x,y,z = fan(r.uniform(.1,.9),r.uniform(.04,.55))
         s.log((x,y,z+.1),(r.uniform(-.6,.6),r.uniform(.41,1.28),.05),.13)
+    stream = group(s, 'Salida del cañón', s.movers.copy())
+    for t, width, advance in [(0,.32,14),(.35,.55,8.4),(.72,.84,3.3),(1,1,0)]:
+        pose(s, stream, t, (0,advance,0), (width,1,1))
+    ripple(s, [current, leading], (0,-5,0), .24)
     village(s)
 
 
@@ -427,13 +498,15 @@ def roofs(s):
     def flood(u,v):
         x,y = u*36-18,v*50-18
         return x,y,.17*turbulence(x*1.4,y*.78)+.055*sin(8*x+2*y)
-    s.grid('Lodo',208,266,flood)
+    surface = s.grid('Lodo',208,266,flood)
+    ripple(s, [surface], (0,-9,0), .23)
     for row in range(-3,6):
         for side in (-1,1):
             if row == 2 and side == -1:
                 continue
             house(s,side*5.15,row*5, r.uniform(.36,1.23))
     tower(s,-2.6,9.5)
+    s.movers.clear()
     for i in range(52):
         x = r.uniform(-2.9,2.9)
         y = r.uniform(-10,16)
@@ -442,6 +515,10 @@ def roofs(s):
         else:
             d = r.uniform(.08,.46)
             s.shape('Tronco',(x,y,.09),(d,d*1.6,d*.62),'rock')
+    drift = group(s, 'Restos flotantes', s.movers.copy())
+    for t,z in [(0,-1.42),(.4,-.41),(.68,0),(1,.88)]:
+        pose(s, surface, t, (0,0,z))
+        pose(s, drift, t, (0,6-10*t,z))
     for i in range(95):
         x,y = r.uniform(-22,21),r.uniform(17,31)
         h = r.uniform(4,10)
@@ -456,6 +533,11 @@ def roofs(s):
             d = r.uniform(.33,1.32)
             s.shape('Follaje',(x+r.uniform(-.64,.64),y+r.uniform(-.56,.56),r.uniform(0,.95)),
                     (d,d,d),'rock')
-    for i in range(680):
-        x,y,z = r.uniform(-12,12),r.uniform(-10,16),r.uniform(0,13)
+    s.movers.clear()
+    for i in range(2400):
+        x,y,z = r.uniform(-12,12),r.uniform(-10,16),r.uniform(-4,47)
         s.beam('Lluvia',(x,y,z),(x+.085,y,z+r.uniform(.23,.56)),.010)
+
+    rain = group(s, 'Lluvia inclinada', s.movers.copy())
+    for k in range(11):
+        pose(s, rain, k/10, (-.55*k,0,-3.1*k))
