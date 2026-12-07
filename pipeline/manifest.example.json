@@ -1,0 +1,11 @@
+{
+  "episode_id": "armero-demo",
+  "language": "es",
+  "voice_id": "REPLACE_WITH_APPROVED_VOICE_ID",
+  "voice_model": "eleven_multilingual_v2",
+  "music": {"prompt": "Original restrained historical documentary underscore, low strings, sparse piano, gradually tense, no vocals, no recognizable melodies.", "duration_s": 15},
+  "clips": [
+    {"id": "01_mapa", "narration": "Un volcán borró un pueblo entero. Y un mapa ya lo había advertido.", "estimated_duration_s": 7, "visual": "Slow push toward an illustrated hazard map in a dark room, ink and amber look.", "sfx": [{"id":"paper","prompt":"Soft dry paper rustle, close microphone, no music or voices","duration_s":1.5,"kind":"foley","offset_s":0.5,"gain_db":-12,"loop":false}]},
+    {"id": "02_ceniza", "narration": "Armero, tres de la tarde. Cae ceniza.", "estimated_duration_s": 5, "visual": "Afternoon porch in a Colombian town, ash falling gently.", "sfx": [{"id":"wind","prompt":"Gentle outdoor wind with dusty leaves rustling, no music or voices","duration_s":5,"kind":"ambience","offset_s":0,"gain_db":-16,"loop":true}]}
+  ]
+}
