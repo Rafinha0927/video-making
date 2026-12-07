@@ -16,3 +16,7 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 4. Cuando Codex pida revisión, revisa su rama: renderiza imágenes fijas y responde en `coordinacion/MENSAJES.md` con fallos numerados.
 
 5. Sigue `coordinacion/AHORRO_CREDITOS.md` en cada sesión: lee poco, prueba con imágenes fijas baratas, no dupliques trabajo y para tras 2 fallos iguales.
+
+## Canal de Katie (carpeta `katie/`)
+
+Es otro canal, con otra identidad. Todo lo que esté en `katie/` sigue `katie/identidad/identidad.json`, `katie/biblia/KATIE.md` y `katie/animacion/GUIA.md`, no la identidad de Armero. Los guiones van en `katie/guiones/` con la plantilla `katie/guiones/PLANTILLA.md`. El reparto de áreas entre Claude Code y Codex y las reglas de ahorro son las mismas.
