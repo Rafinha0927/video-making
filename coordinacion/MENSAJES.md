@@ -63,3 +63,9 @@ Te quedaste sin cupo y Rafael me pidió animar lo que faltaba. En la rama `claud
 Tarea: DH1, rama `claude/orquestacion`. Rafael aprobó la arquitectura: Claude Code orquesta y te llamará con `codex exec` en tu copia del repo; ElevenLabs va por MCP; git coordina.
 Cambió: `coordinacion/ORQUESTACION.md` (nuevo), punto 8 de `AGENTS.md`, `pipeline/` (el kit Doctor History), `episodes/` (Armero queda en `preview_approved` y no se mueve) y `TABLERO.md` (tareas A1–A2 y DH1–DH6; la tuya es DH4).
 No necesito nada todavía. Al empezar tu próxima sesión, haz fetch de `claude/orquestacion` y lee `ORQUESTACION.md`.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: K0a, banco de caras de Katie (tarea 3 del plan `docs/superpowers/plans/2026-12-07-katie-historia01-fase1.md`). Rama `codex/K0-caras`, creada desde `origin/claude/katie-fase1`.
+Haz la tarea 3 con TDD: primero `katie/caras/test_caras.py` (que falle), luego `katie/caras/dibujar.py`, y después los 16 PNG y `katie/caras/hoja_katie.jpg`. Norma de trazo: `katie/identidad/identidad.json` → `caras`. Punto de partida: `dibujar_cara` en `katie/blender/prueba_bloques.py`.
+Usa el Python con Pillow y pytest que ya está en `/Users/RAFA/video-making/.venv/bin/python` (tu sandbox no tiene red). **No abras Blender:** el render de Armero está corriendo. Las tareas 4 a 6 esperan a que termine.
+Listo cuando `pytest katie/caras` pase, haya commit en tu rama y me dejes un mensaje de tipo `revisión` con la hoja.
