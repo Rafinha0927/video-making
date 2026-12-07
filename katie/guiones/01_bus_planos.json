@@ -1,0 +1,90 @@
+{
+  "titulo": "01 · Katie en el bus (guion v2)",
+  "duracion_objetivo_s": 65,
+  "fps": 30,
+  "nota": "Fuente de los tiempos. La tabla de 01_bus.md se genera con katie/guiones/tabla_planos.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido.",
+  "escenas": [
+    {"nombre": "La carrera", "planos": [
+      [1.2, "General, calle", "Katie corre detrás del bus con un café y el bolso rebotando.", "Texto: «POV: eres el conductor y Katie quiere bajarse»", "Pasos, motor"],
+      [0.8, "Detalle, tacones", "Sus pies saltan un charco.", "—", "Chapoteo"],
+      [1.0, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "KATIE: «¡Espere!»", "—"],
+      [1.0, "Primer plano, Katie", "Cara «apurada», sin aire.", "KATIE: «¡Espere, espere!»", "Jadeo"],
+      [1.0, "Detalle, puerta", "Katie golpea el vidrio con la palma.", "—", "Golpes en el vidrio"],
+      [0.8, "POV, mano en la palanca", "Tu mano abre la puerta sin ganas.", "—", "Puertas neumáticas"]
+    ]},
+    {"nombre": "El arranque", "planos": [
+      [1.0, "Medio, puerta", "Katie sube con una sonrisa de alivio.", "KATIE: «Gracias…»", "—"],
+      [0.8, "POV, pie en el acelerador", "El pie pisa a fondo.", "—", "Motor ruge"],
+      [1.2, "Lateral, cámara lenta", "Katie se va hacia atrás y el café sale volando.", "—", "Silbido de aire"],
+      [1.0, "Detalle, café", "El café cae entero sobre su blusa.", "—", "Salpicadura"],
+      [1.0, "Primer plano, Katie", "Cara «ojo temblando», blusa manchada.", "KATIE: «Mi café.»", "—"]
+    ]},
+    {"nombre": "Velocidad extrema", "planos": [
+      [1.2, "General exterior", "El bus pasa a toda velocidad; vuelan hojas y un sombrero.", "—", "Viento, Doppler"],
+      [1.0, "Medio, pasillo", "Tres pasajeros pegados a las ventanas por la fuerza.", "—", "Vidrio que cruje"],
+      [1.2, "Primer plano, abuela", "La abuela teje tranquila, sin moverse.", "ABUELA: «Hoy va lento.»", "Agujas"],
+      [1.0, "Medio, perro", "Un perro saca la cabeza por la ventana, feliz.", "—", "Ladrido"],
+      [1.4, "Primer plano, Katie", "Katie colgada del tubo, con la cara aplastada por el viento.", "KATIE: «¿Esto es legal?»", "Viento"],
+      [1.0, "POV, velocímetro", "La aguja pasa de 120 a 180.", "—", "Pitido del tablero"]
+    ]},
+    {"nombre": "El botón", "planos": [
+      [1.0, "Medio, Katie", "Katie ve su edificio por la ventana.", "KATIE: «¡Mi parada!»", "—"],
+      [0.8, "Detalle, dedo", "El dedo de Katie presiona el botón rojo.", "—", "Clic"],
+      [0.8, "Detalle, letrero", "Se enciende «PARADA SOLICITADA».", "—", "Ding"],
+      [1.2, "POV, celular en el tablero", "Suena el celular: «Amor ❤️» con la foto de la esposa.", "—", "Tono de llamada"],
+      [1.2, "POV, mano", "Tu mano contesta en altavoz.", "ESPOSA: «¿Dónde estás?»", "—"]
+    ]},
+    {"nombre": "La llamada", "planos": [
+      [1.2, "POV, celular", "Foto de la esposa en pantalla.", "ESPOSA: «Los niños quieren hablarte.»", "—"],
+      [1.0, "Medio, Katie", "Katie señala la parada que se acerca.", "KATIE: «¡Señor, ahí!»", "—"],
+      [1.2, "POV, celular", "Dos niños aparecen en videollamada.", "HIJOS: «¡Papiii!»", "Niños gritando"],
+      [1.0, "Detalle, letrero", "La luz de parada parpadea más rápido.", "—", "Ding, ding"],
+      [1.2, "POV, celular", "La esposa sigue.", "ESPOSA: «¿Pollo o pasta? Decide ya.»", "—"],
+      [1.4, "Primer plano, Katie", "Cara «furiosa», a punto de explotar.", "KATIE: «¡SEÑOR, MI PARADA!»", "Ding, ding, ding"]
+    ]},
+    {"nombre": "La parada perdida y el choque", "planos": [
+      [1.0, "General exterior", "El bus pasa la parada como un rayo.", "—", "Doppler"],
+      [1.0, "Medio, ventana trasera", "Katie pegada a la ventana ve su edificio alejarse.", "KATIE: «¡Noooo!»", "—"],
+      [0.8, "POV, celular", "Los hijos gritan al tiempo.", "HIJOS: «¡Pizza! ¡Pizza!»", "—"],
+      [0.8, "POV, parabrisas", "Un carro familiar cruza enfrente.", "—", "Bocina"],
+      [1.0, "General, cruce", "El bus le arranca la puerta al carro.", "—", "Golpe metálico"],
+      [1.2, "Medio, carro", "La familia sigue comiendo helado, sin puerta.", "NIÑO: «Rico.»", "Lengüetazo"],
+      [1.2, "POV, espejo retrovisor", "Katie despeinada; la puerta del carro cuelga del bus.", "KATIE: «¿¡NO VIO ESO!?»", "—"]
+    ]},
+    {"nombre": "Frenazo y vuelo", "planos": [
+      [1.0, "POV, celular", "La esposa, molesta.", "ESPOSA: «¿Por qué nunca frenas?»", "—"],
+      [0.6, "Detalle, pie en el freno", "El pie frena en seco.", "—", "Chirrido"],
+      [1.6, "Lateral, cámara lenta", "Katie vuela por todo el pasillo, girando.", "KATIE (lento): «Nooooo…»", "Música épica"],
+      [0.8, "Medio, abuela", "La abuela atrapa una aguja sin mirar.", "—", "—"],
+      [0.8, "Medio, perro", "El perro la mira pasar volando.", "—", "—"],
+      [1.2, "Primer plano, Katie", "Katie estampada contra el parabrisas, cara aplastada.", "—", "Golpe seco"]
+    ]},
+    {"nombre": "El colegio", "planos": [
+      [1.0, "Exterior", "El bus no termina de frenar y atraviesa la pared de un colegio.", "—", "Ladrillos"],
+      [1.0, "General, salón", "El bus entra al salón entre polvo de bloques.", "—", "Campana escolar"],
+      [1.0, "Medio, dos niños", "Dos niños cubiertos de polvo siguen con la tarea.", "—", "Lápiz"],
+      [1.2, "Primer plano, niña", "La niña levanta la mirada, aburrida.", "NIÑA: «¿Hay recreo?»", "—"],
+      [0.8, "Detalle, pizarra", "La pizarra dice «Hoy: seguridad vial».", "—", "—"]
+    ]},
+    {"nombre": "La pelea", "planos": [
+      [0.8, "POV, de frente", "Katie se despega del vidrio y te mira.", "—", "Ventosa"],
+      [1.8, "Primer plano, Katie", "Cara «gritando», roja.", "KATIE: «¡Usted es un [PIII] [PIII]! ¡Solo quería BAJARME!»", "Pitidos"],
+      [1.0, "POV, celular", "La esposa escuchó todo.", "ESPOSA: «¿Quién es esa mujer?»", "—"],
+      [1.2, "Medio, muchacho", "Un pasajero lo graba todo con el celular.", "MUCHACHO: «Esto se hace viral.»", "Bip de grabar"],
+      [1.2, "General, salón", "Katie se baja por el hueco de la pared, despeinada.", "KATIE: «Me voy a pie.»", "Pasos en escombros"]
+    ]},
+    {"nombre": "Viral", "planos": [
+      [1.4, "Noticiero", "Presentadora con el video de Katie detrás.", "PRESENTADORA: «Mujer insulta a humilde conductor.»", "Cortina de noticias"],
+      [1.0, "Pantalla de celular", "Reel con 12 M de vistas.", "Texto: «qué grosera», «pobre señor»", "Notificaciones"],
+      [1.0, "Pantalla de celular", "Un TikTok baila con el grito de Katie como audio.", "—", "Remix del grito"],
+      [1.2, "Supermercado", "Todos voltean a mirar a Katie con un café nuevo.", "SEÑORA: «¡Es ella!»", "Silencio"],
+      [1.2, "Noticiero", "Entrevista al conductor (tú), de espaldas y con gafas.", "CONDUCTOR: «Yo solo hago mi trabajo.»", "—"],
+      [1.2, "Primer plano, Katie", "Katie en su sofá mira el noticiero; el ojo le tiembla.", "—", "Ojo que tiembla"]
+    ]},
+    {"nombre": "Moraleja y bucle", "planos": [
+      [2.8, "General, parada", "A la mañana siguiente, el mismo bus aparece a lo lejos.", "Texto: «Moraleja: no presiones el botón. El botón te presiona a ti.»", "Motor lejano"],
+      [0.8, "Primer plano, Katie", "Cara «asustada»; aprieta el café.", "—", "—"],
+      [0.8, "General, calle", "Katie corre detrás del bus; empalma con el plano 1.", "KATIE: «¡Espere!»", "Pasos, motor"]
+    ]}
+  ]
+}

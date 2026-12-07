@@ -41,9 +41,9 @@ Cada movimiento es una función que pone claves en un rango de cuadros, para reu
 
 ## 5. Planos y montaje
 
-- Un corte cada 1,5–2,5 s. Ningún plano dura más de 3,5 s, salvo la cámara lenta.
+- Un corte cada 0,6–1,8 s (1,1 s de promedio). Solo la cámara lenta y los textos para leer duran más, hasta 3 s.
 - Alternar los tipos de plano: no poner dos generales seguidos.
-- Primer plano de Katie en cada línea suya importante; POV como máximo uno de cada siete planos.
+- Primer plano de Katie en cada línea suya importante; POV hasta uno de cada cuatro planos.
 - Cortar en la acción: el movimiento empieza en un plano y termina en el siguiente.
 - Una sola cámara lenta por video, en el clímax.
 
