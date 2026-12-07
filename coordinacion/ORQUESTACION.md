@@ -40,6 +40,11 @@ Reglas:
 3. Lee solo el archivo de `-o` (la respuesta final) o `tail -20` de la salida.
 4. Cada llamada a Codex gasta créditos: la prueba de comunicación más simple usó unos 30.000 tokens. Agrupa los encargos y no lo llames para preguntas que puedes resolver leyendo el repositorio.
 5. Después de cada llamada revisa `git status` y `git log` en su rama: el resultado se comprueba en git, no por lo que diga el texto.
+6. **Lo que el sandbox de Codex no permite** (`workspace-write`, probado el 2026-12-07): no tiene red y no puede escribir en `.git`. Por eso:
+   - Antes del encargo, Claude Code prepara la copia de Codex: `git -C <copia de Codex> fetch origin <rama>:refs/remotes/origin/<rama>` (esa copia solo descarga `main` por defecto) y crea la rama `codex/...`.
+   - Codex trabaja y deja los archivos sin commit.
+   - Claude Code revisa el trabajo (pruebas y resultado visual), hace el commit en la copia de Codex indicando en el mensaje que el trabajo es de Codex, y hace push.
+   - Para Python, Codex usa el entorno de Claude Code: `/Users/RAFA/video-making/.venv/bin/python`, que tiene Pillow y pytest.
 
 ## Cómo usa Claude Code a ElevenLabs
 
