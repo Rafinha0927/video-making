@@ -11,6 +11,7 @@ R = Path(__file__).resolve().parents[1]
 SFX = R / "audio/sfx_v4"
 TMP = R / "out/corte_v4_tmp"
 VOZ_LUFS = -24.0
+BAJAR_EFECTOS_DB = -7.0  # Rafael: "suenan mucho los sonidos" (2026-12-06)
 # volumen integrado medido de cada archivo (LUFS)
 MEDIDO = {"radio_transistor": -38.2, "lluvia_tropical": -13.0, "campanas_iglesia": -35.8, "hielo_glaciar": -30.0,
           "apagon": -37.4, "papel": -37.0, "amanecer": -55.8, "volcan_lejano": -24.0, "radio_estatica": -36.9,
@@ -45,7 +46,7 @@ for i, (n, t, d, rel, fi, fo, loop) in enumerate(CUES):
                f"volume={gain:.1f}dB,afade=t=in:d={fi},afade=t=out:st={max(0, d - fo):.2f}:d={fo},"
                f"adelay={int(t*1000)}|{int(t*1000)}[s{i}]")
 fil.append("".join(f"[s{i}]" for i in range(len(CUES))) + f"amix=inputs={len(CUES)}:normalize=0,"
-           f"alimiter=limit=0.5,atrim=0:{DUR}[sfx]")
+           f"volume={BAJAR_EFECTOS_DB}dB,alimiter=limit=0.5,atrim=0:{DUR}[sfx]")
 sfx = TMP / "sfx_eleven.wav"
 subprocess.run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fil), "-map", "[sfx]", "-ar", "48000", str(sfx)],
                check=True, capture_output=True)
