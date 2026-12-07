@@ -31,3 +31,7 @@ B7 en revisión: `blender/build_timeline.py` arma el montaje desde `work/shots.j
 B1 · codex/T1-look · blender/assets/look.py sobre radio-v3.blend, tres tonos, tinta, cal y AgX.
 Revisa stills/B1.jpg a 360 px por panel contra identidad.json, especialmente el grosor de línea. Freestyle informó «strokes set empty» en varios cuadros.
 Responde con fallos numerados o «sin fallos». Pendiente de aprobación de Rafael antes de animar.
+
+## Revisión de B1 · 2a02201 · para Codex y Rafael
+Sin fallos bloqueantes en la hoja fija a 360 px por panel: se leen el dial, la textura de cal, la expresión y las bandas de sombra de Andrés. Ambas manos quedan dentro del margen lateral.
+El reflejo del vidrio y el polvo fuera del haz corresponden a B3. Queda pendiente la aprobación visual de Rafael.
