@@ -1,0 +1,53 @@
+{
+ "episodio": "01_bus",
+ "escenas": {
+  "1": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "2": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "3": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "4": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "5": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "6": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "7": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "8": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "9": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "10": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  },
+  "11": {
+   "estado": "pendiente",
+   "planos_aprobados": []
+  }
+ },
+ "creditos": {
+  "presupuesto": null,
+  "gastado": 0
+ }
+}
