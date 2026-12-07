@@ -7,3 +7,4 @@ render.log
 .superpowers/
 blender/render/
 *.blend1
+__pycache__/
