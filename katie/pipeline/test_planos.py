@@ -57,3 +57,10 @@ def test_solo_cambia_el_plano_editado(tmp_path):
 
 def test_validar_guion_real_sin_avisos_de_pov():
     assert not [a for a in validar(cargar(G)) if "POV" in a]
+
+
+def test_dos_camaras_lentas_permitidas_tres_no(tmp_path):
+    lenta = [1.2, "Lateral, cámara lenta", "a", "—", "—"]
+    assert not [a for a in validar(cargar(G)) if "Cámara lenta" in a]
+    g = guion_minimo(tmp_path, [lenta, [1.0, "Medio", "b", "—", "—"], lenta, [1.0, "Medio", "c", "—", "—"], lenta])
+    assert [a for a in validar(cargar(g)) if "Cámara lenta" in a]

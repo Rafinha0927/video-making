@@ -45,7 +45,7 @@ Cada movimiento es una función que pone claves en un rango de cuadros, para reu
 - Alternar los tipos de plano: no poner dos generales seguidos.
 - Primer plano de Katie en cada línea suya importante; POV uno de cada siete u ocho planos, solo donde el espectador es parte del chiste (el gancho, la llamada, el choque, cuando Katie te mira).
 - Cortar en la acción: el movimiento empieza en un plano y termina en el siguiente.
-- Una sola cámara lenta por video, en el clímax.
+- Hasta dos cámaras lentas por video: una para un golpe temprano (como el café en la historia 01) y otra en el clímax.
 
 ## 6. Flujo de producción
 

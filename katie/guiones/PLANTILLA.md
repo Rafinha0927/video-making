@@ -27,7 +27,7 @@ Una frase que resuma la historia: quién quiere qué, qué se lo impide y cuánt
 2. **Escalada (6–17 s):** el mundo es absurdo y nadie lo nota menos Katie.
 3. **El deseo (17–23 s):** Katie quiere algo simple (bajarse, comer, irse a casa).
 4. **El obstáculo (23–37 s):** tú, sin querer, se lo impides.
-5. **El clímax (37–48 s):** el caos máximo; una sola cámara lenta.
+5. **El clímax (37–48 s):** el caos máximo; aquí va la cámara lenta principal (hasta dos por video).
 6. **La explosión (48–54 s):** Katie pierde el control (insultos con pitido).
 7. **El giro (54–61 s):** las consecuencias caen sobre Katie.
 8. **Moraleja bizarra y bucle (61–65 s):** el último plano empalma con el primero.

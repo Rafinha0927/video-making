@@ -90,8 +90,8 @@ def validar(planos):
     if pov > len(planos) // 7:
         avisos.append(f"POV: {pov} de {len(planos)} planos; el máximo es uno de cada siete")
     lentas = [p["id"] for p in planos if "cámara lenta" in p["tipo"].lower()]
-    if len(lentas) > 1:
-        avisos.append(f"Cámara lenta: hay {len(lentas)} ({', '.join(lentas)}); solo se permite una")
+    if len(lentas) > 2:
+        avisos.append(f"Cámara lenta: hay {len(lentas)} ({', '.join(lentas)}); se permiten hasta dos")
     for a, b in zip(planos, planos[1:]):
         if a["tipo"].startswith("General") and b["tipo"].startswith("General"):
             avisos.append(f"Generales seguidos: {a['id']} y {b['id']}")
