@@ -2,7 +2,7 @@
   "meta": {
     "nombre": "Bloques de día",
     "canal": "Historias de Katie (comedia animada en POV)",
-    "version": 1,
+    "version": 2,
     "fecha": "2026-12-07",
     "prueba": "prueba_bloques_v1.jpg",
     "script_prueba": "../blender/prueba_bloques.py",
@@ -12,8 +12,11 @@
   "formato": {
     "resolucion": "1080 x 1920 vertical",
     "fps": 30,
-    "duracion_objetivo_s": [60, 90],
-    "ritmo": "Un corte cada 1,5 a 2,5 s (unos 45 planos en 90 s). Ningún plano dura más de 3,5 s salvo la cámara lenta.",
+    "duracion_objetivo_s": [
+      60,
+      70
+    ],
+    "ritmo": "Un corte cada 0,6 a 1,8 s (unos 60 planos en 65 s, 1,1 s de promedio). Solo la cámara lenta y los textos que hay que leer (moraleja) duran más, hasta 3 s.",
     "zonas_seguras": "Dejar libre el 18 % inferior y el 14 % derecho (controles de Shorts, Reels y TikTok). Caras y manos fuera de esas zonas."
   },
   "paleta": {
@@ -26,16 +29,37 @@
     "anden": "#D9D4CC",
     "muro_claro": "#CFE0E8",
     "techo": "#4F5D7A",
-    "piel_base": ["#E9B98C", "#C68A5E", "#8D5A3B", "#F2CDA8"],
+    "piel_base": [
+      "#E9B98C",
+      "#C68A5E",
+      "#8D5A3B",
+      "#F2CDA8"
+    ],
     "regla": "Colores vivos y planos, saturación media-alta. El ámbar #F5A400 es el color de Katie: ningún extra lo lleva en el mismo plano. Escenarios en tonos más fríos y claros que los personajes para que ellos resalten."
   },
   "personajes": {
     "construccion": "Bloques rígidos con bisel suave (bevel 0,06 en cuerpo, 0,12 en cabeza). Sin deformación: cada parte gira desde su pivote (hombro, cadera, cuello).",
     "proporciones_adulto": {
-      "cabeza": [1.05, 0.95, 0.95],
-      "torso": [1.0, 0.52, 1.0],
-      "brazo": [0.42, 0.46, 1.04],
-      "pierna": [0.46, 0.5, 0.95],
+      "cabeza": [
+        1.05,
+        0.95,
+        0.95
+      ],
+      "torso": [
+        1.0,
+        0.52,
+        1.0
+      ],
+      "brazo": [
+        0.42,
+        0.46,
+        1.04
+      ],
+      "pierna": [
+        0.46,
+        0.5,
+        0.95
+      ],
       "altura_total": 3.2
     },
     "proporciones_nino": "Cabeza igual, torso y piernas al 70 %. Los niños se distinguen por tamaño, no por la cara.",
@@ -46,7 +70,16 @@
   "caras": {
     "tecnica": "Textura PNG transparente de 1024 px en un plano pegado al frente de la cabeza. Se cambia la imagen para cambiar la emoción; no se anima la geometría.",
     "trazo": "Tinta #211514. Ojos ovalados grandes (ancho 25 % de la cara) con dos brillos blancos. Cejas gruesas (44 px a 1024). Boca de una línea, abierta solo al gritar o hablar.",
-    "banco_minimo": ["neutra", "feliz", "apurada", "asustada", "furiosa", "gritando", "aturdida", "ojo_temblando"],
+    "banco_minimo": [
+      "neutra",
+      "feliz",
+      "apurada",
+      "asustada",
+      "furiosa",
+      "gritando",
+      "aturdida",
+      "ojo_temblando"
+    ],
     "habla": "Dos bocas por emoción (cerrada y abierta) alternadas según el volumen de la voz cada 3 o 4 cuadros.",
     "rubor": "Opcional, solo en emociones calientes (vergüenza, furia)."
   },
@@ -61,7 +94,7 @@
       "primer_plano": "Cara llenando el 40 % del cuadro. Para reacciones y diálogo.",
       "medio": "De la cintura hacia arriba. Para acciones con las manos.",
       "general": "Personaje completo en su escenario. Para ubicar y para el caos.",
-      "pov": "Desde los ojos del espectador: manos, volante, celular, espejo. Máximo uno de cada siete planos.",
+      "pov": "Desde los ojos del espectador: manos, pie, volante, celular, espejo. Hasta uno de cada cuatro planos.",
       "detalle": "Botón, letrero, pantalla. Corto, 1 a 1,5 s."
     },
     "lente": "32 mm por defecto; 50 mm en primeros planos; 18 mm en planos de caos.",
