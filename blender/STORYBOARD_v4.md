@@ -28,7 +28,7 @@ Leyenda de "Cómo en Blender":
 | 14 | 62.7–70.0 | "El mapa que lo advertía se había publicado semanas antes. Nadie lo escuchó." | p06 mapa en el lodo | 3D: el mismo mapa del plano 1, medio enterrado, junto a la radio llena de lodo | Empuje lento al mapa; cierre en negro |
 
 ## Notas de material
-- **p08 (escala de la ola) no está en el zip.** Plano 7 se construye por la descripción: frente de lodo que sube hasta igualar un edificio fantasma de 10 pisos, con una personita abajo.
+- p08 (escala de la ola) añadida: el edificio fantasma es la clave del plano; la personita de abajo puede ser Andrés.
 - `referencias/storyboard_v4/clips/c4_lahar.mp4` y `c5_huida.mp4` (Seedance) son **referencia de movimiento** para los planos 6 y 11, no van al montaje.
 - `referencias/storyboard_v4/hoja.jpg`: todas las imágenes en una hoja.
 
