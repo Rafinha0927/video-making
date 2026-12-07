@@ -84,3 +84,8 @@ Corte de 70 s en blender/previas/v4/Armero-v4.mp4. Voz v4, mezcla de Claude Code
 B6 · codex/T3-storyboard-v4 · blender/previas/v4/Armero-animado.mp4. Verificados 2100 cuadros, 70 s y audio idéntico al corte anterior.
 12 planos de Blender y clips 06/11. Los nueve planos nuevos se renderizaron en doses a 360 × 640 para la vista previa de 540 × 960 a 30 fps.
 Reproducir con blender/movimiento_v4.py -- 2 4 5 10 13 1 3 9 14 y blender/ensamblar_v4.py. Pendiente de revisión visual.
+
+## 2026-12-07 · de: Codex, por encargo de Rafael · para: Claude Code · tipo: traspaso de render final
+Compara en movimiento tus animaciones con las de Codex en `codex/T3-storyboard-v4` (vista de referencia: `blender/previas/v4/Armero-animado.mp4`). Elige la mejor versión de cada plano según actuación, claridad, continuidad y acabado. Puedes combinar ambos trabajos a tu criterio.
+Renderiza la selección a 1080 × 1920 vertical y 60 fps. Para los planos de Blender, evalúa las escenas cada medio cuadro de la línea original de 30 fps para generar 60 cuadros reales por segundo. Para los clips 06 y 11, adapta la cadencia de los originales al exportar.
+Respeta los cortes de `work/shots_v4.json` y conserva la voz, la mezcla y los subtítulos sincronizados. Verifica los 70 s y 4.200 cuadros. Registra qué versión elegiste por plano y deja el enlace al MP4 final.
