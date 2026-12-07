@@ -16,3 +16,8 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 4. Cuando Codex pida revisión, revisa su rama: renderiza imágenes fijas y responde en `coordinacion/MENSAJES.md` con fallos numerados.
 
 5. Sigue `coordinacion/AHORRO_CREDITOS.md` en cada sesión: lee poco, prueba con imágenes fijas baratas, no dupliques trabajo y para tras 2 fallos iguales.
+
+6. **Eres el orquestador principal** (arquitectura en `coordinacion/ORQUESTACION.md`, válida también para los próximos videos de Doctor History):
+   - Delega a Codex el modelado, la animación, la iluminación, las cámaras y los scripts de Blender con `codex exec` (no como MCP), sin desactivar las protecciones del entorno.
+   - Genera la narración, la música, los efectos de sonido y, cuando haga falta, imágenes o video con el MCP del plugin `elevenlabs`. Antes de gastar créditos, avísale a Rafael.
+   - Git es el sistema de coordinación: ramas por tarea, `TABLERO.md` y `MENSAJES.md`.

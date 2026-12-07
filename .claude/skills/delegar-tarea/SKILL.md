@@ -1,6 +1,6 @@
 ---
 name: delegar-tarea
-description: Úsala en el proyecto Armero cuando vayas a tomar, delegar, entregar o revisar una tarea compartida entre Claude Code y Codex, o al empezar una sesión de trabajo.
+description: Úsala en los proyectos de Doctor History (como Armero) cuando vayas a tomar, delegar, entregar o revisar una tarea compartida entre Claude Code y Codex, o al empezar una sesión de trabajo.
 ---
 
 # Delegar y coordinar tareas entre Claude Code y Codex
@@ -27,6 +27,12 @@ Hazlo cuando la tarea sea del otro según `FORTALEZAS.md`, o cuando te atasques 
    - cómo se verá cuando esté listo.
 2. En `TABLERO.md` cambia el dueño y vuelve el estado a `libre`.
 3. Haz commit y push.
+
+## Si eres Claude Code: avisar a Codex con `codex exec`
+Claude Code es el orquestador (ver `coordinacion/ORQUESTACION.md`). Después de dejar la delegación en `MENSAJES.md` y en `TABLERO.md`:
+1. Haz commit y push para que Codex lo vea.
+2. Llama a Codex: `codex exec --sandbox workspace-write -C <repo> -o <salida.txt> "Lee el último mensaje para ti en coordinacion/MENSAJES.md y hazlo en la rama codex/T<n>-<nombre>" </dev/null`. Para consultas sin cambios, usa `--sandbox read-only --ephemeral`.
+3. Lee solo `<salida.txt>` y comprueba el resultado en git (`git log` de su rama). Nunca uses `--dangerously-bypass-approvals-and-sandbox`.
 
 ## Entregar para revisión
 1. Renderiza imágenes fijas de las escenas que tocaste: `node render.mjs stills/T<n> "<cuadros>"` y luego `python3 sheet.py stills/T<n> stills/T<n>.jpg`.

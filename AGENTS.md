@@ -14,4 +14,6 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 4. Rafael decidió hacer todo en Blender. Sigue `coordinacion/PLAN.md` (B1–B13) e `identidad/identidad.json` como norma visual obligatoria. Tus tareas son B1–B6; empieza por B1.
 5. Antes de un render completo, entrega una hoja de imágenes fijas y espera la aprobación de Rafael.
 
-5. Sigue `coordinacion/AHORRO_CREDITOS.md` en cada sesión: lee poco, prueba con imágenes fijas baratas, no dupliques trabajo y para tras 2 fallos iguales.
+6. Sigue `coordinacion/AHORRO_CREDITOS.md` en cada sesión: lee poco, prueba con imágenes fijas baratas, no dupliques trabajo y para tras 2 fallos iguales.
+
+7. Claude Code es el orquestador principal y puede llamarte con `codex exec` (ver `coordinacion/ORQUESTACION.md`). Cuando lo haga, sigue el último mensaje para ti en `coordinacion/MENSAJES.md`, trabaja en la rama indicada y deja el resultado en git (commit y mensaje de `revisión`). Si el encargo es de solo lectura, no modifiques archivos.
