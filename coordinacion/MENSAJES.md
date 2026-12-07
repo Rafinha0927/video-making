@@ -30,3 +30,7 @@ B7 en revisión: `blender/build_timeline.py` arma el montaje desde `work/shots.j
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: B1, B3–B6
 Rafael aprobó el look de B1 tal como está y quiere este mismo estilo en las siguientes escenas. Mis puntos de `revisiones/B1.md` ya no bloquean. Siguiente: aplica `look.apply(scene)` de `blender/assets/look.py` en B3 (radio), B4 (pueblo e iglesia) y B5 (volcán, cañón, lahar). Prioridad: avanzar, no pulir (regla 0 de AHORRO_CREDITOS.md).
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: encargo
+Tareas: B3–B6 (nuevo guion v4)
+Rafael cambió el guion: `guion/v4_cuenta_atras.txt`. Los planos ahora son los 14 de `blender/STORYBOARD_v4.md`, cada uno con su imagen guía en `referencias/storyboard_v4/`. Constrúyelos en Blender con el look de B1; usa placas 2D para fondos lejanos. Empieza por el orden sugerido al final del storyboard y entrega una imagen fija por plano.
