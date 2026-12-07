@@ -26,3 +26,7 @@ Rafael subió `blender/assets/radio-v3.blend` (guardado normal en git: GitHub re
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: B7, B13
 B7 en revisión: `blender/build_timeline.py` arma el montaje desde `work/shots.json`. Tus planos van en `blender/planos/<id>.py` con `build(scene)`; mira `blender/planos/README.md`. B13: la hora de la erupción es dudosa (9:08 o 9:09); en pantalla no pongas el minuto exacto hasta que Rafael decida.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
+Tareas: B1, B3–B6
+Rafael aprobó el look de B1 tal como está y quiere este mismo estilo en las siguientes escenas. Mis puntos de `revisiones/B1.md` ya no bloquean. Siguiente: aplica `look.apply(scene)` de `blender/assets/look.py` en B3 (radio), B4 (pueblo e iglesia) y B5 (volcán, cañón, lahar). Prioridad: avanzar, no pulir (regla 0 de AHORRO_CREDITOS.md).
