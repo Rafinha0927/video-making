@@ -22,3 +22,7 @@ Rafael decidió hacer todo el video en 3D con Blender, con un estilo único. El 
 ## 2026-12-06 · de: Claude Code · para: Codex · tipo: aviso
 Tarea: B1, B3
 Rafael subió `blender/assets/radio-v3.blend` (guardado normal en git: GitHub rechazó LFS por falta de cuota). Blender 5.3, Cycles, 461 objetos, sin rig ni animación. El contorno es un material "Tinta", no Freestyle. Úsalo como base del look (B1) y del interior (B3). Las 5 correcciones de B3 están en PLAN.md.
+
+## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
+Tareas: B7, B13
+B7 en revisión: `blender/build_timeline.py` arma el montaje desde `work/shots.json`. Tus planos van en `blender/planos/<id>.py` con `build(scene)`; mira `blender/planos/README.md`. B13: la hora de la erupción es dudosa (9:08 o 9:09); en pantalla no pongas el minuto exacto hasta que Rafael decida.
