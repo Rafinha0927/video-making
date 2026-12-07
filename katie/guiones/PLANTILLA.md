@@ -11,7 +11,7 @@ Una frase que resuma la historia: quién quiere qué, qué se lo impide y cuánt
 | Título de trabajo | POV: … |
 | Estilo | Comedia bizarra / romántica / de oficina / … |
 | Formato | POV con texto en pantalla; cámara de cine con N planos desde tus ojos |
-| Duración | 60–90 s, un corte cada ~2 s |
+| Duración | 60–70 s, unos 60 planos (un corte cada ~1,1 s) |
 | Idioma | Español |
 | Papel de Katie | Desconocida / amiga / novia / compañera / esposa |
 | Tú (espectador) | Quién eres; nunca se te ve la cara |
@@ -23,18 +23,18 @@ Una frase que resuma la historia: quién quiere qué, qué se lo impide y cuánt
 
 ## Estructura (8 tiempos)
 
-1. **Gancho (0–8 s):** Katie entra en la situación; texto POV en pantalla.
-2. **Escalada (8–20 s):** el mundo es absurdo y nadie lo nota menos Katie.
-3. **El deseo (20–30 s):** Katie quiere algo simple (bajarse, comer, irse a casa).
-4. **El obstáculo (30–45 s):** tú, sin querer, se lo impides.
-5. **El clímax (45–58 s):** el caos máximo; una sola cámara lenta.
-6. **La explosión (58–70 s):** Katie pierde el control (insultos con pitido).
-7. **El giro (70–85 s):** las consecuencias caen sobre Katie.
-8. **Moraleja bizarra y bucle (85–90 s):** el último plano empalma con el primero.
+1. **Gancho (0–6 s):** Katie entra en la situación; texto POV en pantalla.
+2. **Escalada (6–17 s):** el mundo es absurdo y nadie lo nota menos Katie.
+3. **El deseo (17–23 s):** Katie quiere algo simple (bajarse, comer, irse a casa).
+4. **El obstáculo (23–37 s):** tú, sin querer, se lo impides.
+5. **El clímax (37–48 s):** el caos máximo; una sola cámara lenta.
+6. **La explosión (48–54 s):** Katie pierde el control (insultos con pitido).
+7. **El giro (54–61 s):** las consecuencias caen sobre Katie.
+8. **Moraleja bizarra y bucle (61–65 s):** el último plano empalma con el primero.
 
 ## Guion plano por plano
 
-Una tabla por escena. «POV» marca los planos vistos desde tus ojos (máximo uno de cada siete).
+Una tabla por escena. «POV» marca los planos vistos desde tus ojos (hasta uno de cada cuatro). Escribe los planos en `NN_nombre_planos.json` y genera las tablas con `python3 katie/guiones/tabla_planos.py`, así los tiempos siempre suman bien.
 
 ### Escena 1 · Nombre (0–8 s)
 

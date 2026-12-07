@@ -17,8 +17,8 @@ Rafael quiere producir los videos del canal de Katie mucho más rápido que Arme
 
 ## 2. Objetivos, no objetivos y antigoles
 **Objetivos**
-- Del guion 01 v1.1 (el bus: 90 s, 8 escenas, 44 planos, 6 POV) a un video final de 1080 × 1920 a 30 fps.
-- Rafael revisa 8 partes, cada una en dos pasos: hoja de imágenes fijas y escena animada.
+- Del guion 01 v2.1 (el bus: 65 s, 11 escenas, 60 planos de 1,1 s de promedio, 8 POV) a un video final de 1080 × 1920 a 30 fps.
+- Rafael revisa 11 partes (una por escena), cada una en dos pasos: hoja de imágenes fijas y escena animada.
 - Si el guion cambia, se rehacen **solo los planos cuyas filas cambiaron**.
 - Lo que se construya para la historia 01 (personajes, movimientos, caras, escenarios y scripts) se reutiliza en las siguientes.
 
@@ -67,15 +67,15 @@ katie/
 ```
 
 ### 5.2 Del guion a la lista de planos (Claude Code)
-1. Un script lee el markdown del guion y escribe `planos.json`. Por cada fila de la tabla guarda:
+1. Desde la v2, los planos ya vienen en `katie/guiones/NN_*_planos.json` (las tablas del markdown se generan con `tabla_planos.py`). Un script lee ese JSON y escribe `planos.json`. Por cada fila de la tabla guarda:
    - `id` con el formato `E<escena>-P<número>`,
    - la escena, el tiempo planeado, el tipo de plano y la acción,
    - los diálogos (personaje y texto), el texto en pantalla y el sonido,
    - un **hash de la fila**.
 2. Cada vez que el guion cambia, se vuelve a correr. El script compara los hashes y reporta qué planos son nuevos, cuáles cambiaron y cuáles se borraron. Solo esos pasan a pendientes; las escenas aprobadas que no cambiaron siguen aprobadas.
 3. Valida las reglas de la identidad:
-   - ningún plano dura más de 3,5 s, salvo la cámara lenta,
-   - como mucho 1 POV de cada 7 planos,
+   - planos de 0,6 a 1,8 s; solo la cámara lenta y los textos para leer llegan hasta 3 s,
+   - POV uno de cada siete u ocho planos,
    - una sola cámara lenta por video,
    - no hay dos planos generales seguidos.
 
@@ -119,7 +119,7 @@ Mientras Rafael revisa una escena, se puede ir preparando la siguiente. No se an
 - Efectos de sonido con ElevenLabs, con presupuesto previo.
 - Música y subtítulos palabra por palabra según la identidad (Montserrat Black, la palabra clave en amarillo).
 - Mezcla y cortes en la acción.
-- El final se renderiza una sola vez, a 1080 × 1920, cuando las 8 escenas estén aprobadas.
+- El final se renderiza una sola vez, a 1080 × 1920, cuando las 11 escenas estén aprobadas.
 
 ### 5.8 Coordinación
 - **Ramas:** `codex/K<n>-<nombre>` y `claude/K<n>-<nombre>`.
@@ -127,8 +127,8 @@ Mientras Rafael revisa una escena, se puede ir preparando la siguiente. No se an
   - K0: librería base,
   - K1: guion a planos,
   - K2: reparto de voces,
-  - K3–K10: escenas 1 a 8,
-  - K11: montaje final.
+  - K3–K13: escenas 1 a 11,
+  - K14: montaje final.
 - **Encargos a Codex:** uno por escena con `codex exec`, para gastar menos.
 - **Pantallas 2D** (celular, reel, TikTok, noticiero): las hace Claude Code como imágenes por código, porque son objetos con texto y datos.
 
@@ -136,7 +136,7 @@ Mientras Rafael revisa una escena, se puede ir preparando la siguiente. No se an
 | Pieza | Créditos aprox. |
 |---|---|
 | 3 pruebas de voz para Katie (una frase) | ~300 |
-| 23 líneas de diálogo y 11 voces (431 caracteres en el guion v1), con segundas tomas de algunas | ~500–1.000 |
+| 28 líneas de diálogo y 11 voces (441 caracteres en el guion v2.1), con segundas tomas de algunas | ~500–1.000 |
 | Unos 30 efectos de sonido | ~600–1.700 |
 | Música (fondo más el tema épico de la cámara lenta) | ~3.300 |
 | **Historia 01 completa** | **~5.000–6.500** |
@@ -154,7 +154,7 @@ Blender no gasta créditos. El costo real está en el tiempo de Codex y en el re
 ## 8. Pendiente para Rafael (no bloquea el arranque)
 - **Elegir la voz de Katie** entre 3 pruebas (unos 300 créditos). Hace falta antes de animar la escena 1, no antes de sus fijas.
 - **Autorizar el presupuesto** de la historia 01: unos 5.000–6.500 créditos.
-- ~~Choque POV~~ **Resuelto (7 de diciembre de 2026):** Rafael aprobó reducir los planos POV de 11 a 6 (guion v1.1), solo en la llamada del celular. Se cumple la regla de la identidad (uno de cada siete) sin cambiar la identidad ni la biblia.
+- ~~Choque POV~~ **Resuelto (7 de diciembre de 2026):** en la v2.1, los planos POV bajan de 15 a 8, solo donde el espectador es parte del chiste. La regla de la identidad, la guía y la plantilla pasan a "uno de cada siete u ocho" (rama `claude/katie-guion-v2-pov`).
 
 ## 9. Lo que queda para quien lo construya
 - La sintaxis exacta del parser y el formato interno de los JSON.
