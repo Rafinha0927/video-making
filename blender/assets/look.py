@@ -30,16 +30,30 @@ def toon(material, color, direction=(-0.85, -0.32, 0.4)):
     dot.operation = "DOT_PRODUCT"
     dot.location = (-640, 300)
     dot.inputs[1].default_value = Vector(direction).normalized()
-    tree.links.new(geometry.outputs["Normal"], dot.inputs[0])
+    # Normal pintada en el plano XZ de los recortes de radio-v3.
+    coords = tree.nodes.new("ShaderNodeTexCoord")
+    origin = tree.nodes.new("ShaderNodeVectorMath")
+    origin.operation = "SUBTRACT"
+    origin.inputs[1].default_value = (0.5, 0.5, 0.5)
+    tree.links.new(coords.outputs["Generated"], origin.inputs[0])
+    relief = tree.nodes.new("ShaderNodeVectorMath")
+    relief.operation = "MULTIPLY"
+    relief.inputs[1].default_value = (1.5, 0.0, 1.0)
+    tree.links.new(origin.outputs[0], relief.inputs[0])
+    normal = tree.nodes.new("ShaderNodeVectorMath")
+    normal.operation = "ADD"
+    tree.links.new(geometry.outputs["Normal"], normal.inputs[0])
+    tree.links.new(relief.outputs[0], normal.inputs[1])
+    tree.links.new(normal.outputs[0], dot.inputs[0])
     ramp = tree.nodes.new("ShaderNodeValToRGB")
     ramp.name = "B1 tonos"
     ramp.location = (-420, 300)
     ramp.color_ramp.interpolation = "CONSTANT"
     stops = ramp.color_ramp.elements
-    stops[0].color = (*Vector(color).lerp(Vector(PALETTE["sombra"]), 0.58), 1)
+    stops[0].color = (*Vector(color).lerp(Vector(PALETTE["sombra"]), 0.79), 1)
     stops[1].position = 0.28
     stops[1].color = (*color, 1)
-    stops.new(0.12).color = (*Vector(color).lerp(Vector(PALETTE["sombra"]), 0.28), 1)
+    stops.new(0.12).color = (*Vector(color).lerp(Vector(PALETTE["sombra"]), 0.47), 1)
     tree.links.new(dot.outputs["Value"], ramp.inputs[0])
     tree.links.new(ramp.outputs[0], shader.inputs["Base Color"])
 
@@ -53,6 +67,9 @@ def outline(scene, role, objects):
     for obj in objects:
         if obj.name not in group.objects:
             group.objects.link(obj)
+    settings = scene.view_layers[0].freestyle_settings
+    if not scene.render.use_freestyle and settings.linesets.get("LineSet"):
+        settings.linesets["LineSet"].show_render = False
     scene.render.use_freestyle = True
     scene.render.line_thickness_mode = "ABSOLUTE"
     scene.render.line_thickness = scene.render.resolution_x / 1080
@@ -85,8 +102,18 @@ def apply(scene):
             face.active_material.name = "B1 piel"
         toon(face.active_material, Color((1, 0.65, 0.36)))
     if "Cal" in materials:
-        plaster = materials["Cal"].node_tree.nodes["Principled BSDF"]
-        plaster.inputs["Base Color"].default_value = (*linear("#BDB3A3"), 1)
+        tree = materials["Cal"].node_tree
+        plaster = tree.nodes["Principled BSDF"]
+        if not tree.nodes.get("B1 cal"):
+            pigment = tree.nodes.new("ShaderNodeValToRGB")
+            pigment.name = "B1 cal"
+            pigment.location = (-260, 320)
+            for stop, position, color in zip(pigment.color_ramp.elements,
+                                             (0.23, 0.77), ("#869B9F", "#CFDADF")):
+                stop.position = position
+                stop.color = (*linear(color), 1)
+            tree.links.new(tree.nodes["Noise Texture"].outputs[0], pigment.inputs[0])
+            tree.links.new(pigment.outputs[0], plaster.inputs["Base Color"])
     for role, names in {
         "objeto": ["Nogal.034"],
         "arquitectura": ["Nogal.018", "Nogal.025", "Nogal.026", "Nogal.027"],
@@ -108,9 +135,9 @@ def proofs(scene):
     camera = scene.camera
     camera.data.dof.use_dof = False
     for label, position, target, lens in [
-        ("01-radio", (0.34, -5.9, 1.55), (0.9, -0.25, 0.83), 60),
+        ("01-radio", (-0.75, -4.55, 1.32), (1.0, -0.3, 0.56), 54),
         ("02-cal", (0.45, 1.45, 2.5), (0.49, 3.9, 2.62), 32),
-        ("03-andres", (-0.83, -5.7, 1.95), (-0.58, 0.85, 1.76), 55),
+        ("03-andres", (-0.64, -6.55, 1.96), (-0.37, 0.85, 1.66), 51),
     ]:
         camera.location = position
         camera.rotation_euler = (Vector(target) - camera.location).to_track_quat("-Z", "Y").to_euler()
