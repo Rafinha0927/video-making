@@ -5,6 +5,7 @@ import bpy
 import bmesh
 
 import look
+from actuacion_v4 import act, rig
 from lahar_v4 import Set, tower, turbulence
 from mapa_radio_v4 import plate, radio, box, aim
 
@@ -51,6 +52,9 @@ class Puppet:
     """Las coordenadas del dibujo se expresan en radios de cabeza."""
     def __init__(self, s, name, base, size, shirt, lean=0, tilt=0, gaze=1,
                  hands=None, seated=False, back=False):
+        s.cast.append(self)
+        self.eyes = []
+        self.arms = []
         self.s = s
         self.root = s.add(name,None,base)
         self.root.scale = (size,)*3
@@ -79,6 +83,7 @@ class Puppet:
                     self.line('Cal fría',[(lean+sign*.49,neck-.09),(lean+sign*.23,neck-.43),
                                           (lean,neck-.12)],.071,-.14)
         for sign in (-1,1):
+            arm_start = len(s.movers)
             hand = hands[(sign+1)//2] if hands else (lean+sign*(width+.29),hip+.1)
             shoulder = (lean+sign*width*.69,neck-.31)
             elbow = ((hand[0]+shoulder[0])*.5+sign*.10,(hand[1]+shoulder[1])*.5-.19)
@@ -88,13 +93,20 @@ class Puppet:
             self.oval('Tinta',*hand,.139,.13,-.215)
             if adult:
                 self.oval(self.skin,*hand,.098,.092,-.27)
+            pivot = (shoulder[0],0,shoulder[1])
+            self.arms.append(rig(s,name+' · brazo',s.movers[arm_start:],pivot,self.root))
         if father:
+            fingers = len(s.movers)
             for dx in (-.145,-.046,.055,.145):
                 tip = (1.11+dx,4.86-abs(dx)*.52)
                 base = (1.11+dx*.55,4.55)
                 self.line('Tinta',[base,tip],.055,-.251)
                 self.line(self.skin,[base,tip],.031,-.30)
+            for finger in s.movers[fingers:]:
+                finger.parent = self.arms[1]
+                finger.location -= self.arms[1].location
         self.parent = s.add(name+' · cabeza',None,(lean,0,neck+.76))
+        self.head = self.parent
         self.parent.parent = self.root
         self.parent.rotation_euler.y = tilt
         if girl:
@@ -152,13 +164,17 @@ class Puppet:
                 ring = [(x+.294*cos(i*pi/10),-.147+.29*sin(i*pi/10)) for i in range(21)]
                 self.line('Tinta',ring,.027,-.54)
             else:
+                start = len(self.s.movers)
                 self.oval('Tinta',x,-.22,.076,.112,-.462,-.08)
                 self.oval('Marfil papel',x-.017,-.179,.018,.022,-.508)
+                self.eyes.extend(self.s.movers[start:])
             self.line('Tinta',[(x-sign*.14,.043),(x,.001),(x+sign*.14,-.012)],.035,-.49)
         if father:
+            start = len(self.s.movers)
             self.oval('Tinta',0,-.55,.28,.193,-.46)
             self.oval('Rosa',0,-.645,.14,.057,-.52)
             self.oval('Marfil papel',0,-.49,.204,.06,-.514)
+            self.lips = self.s.movers[start:]
             for sign in (-1,1):
                 self.oval('Tinta',sign*.156,-.376,.212,.094,-.565,sign*.24)
         else:
@@ -238,8 +254,10 @@ def porch(s):
         x,y = s.rng.uniform(-.44,1.7),s.rng.uniform(-1.64,-.48)
         s.shape('Gris',(x,y,1.81),(.032,.038,.014),'rock')
     s.light((-2.6,1.25,4.7),(-.68,0,3.3),395,'#ffb356',1.8)
+    s.covers = []
     for i in range(2):
         cover = timber(s,(.03,-.54,2.04+i*.036),(1.09,.76,.055),'Rosa' if not i else 'Marfil papel')
+        s.covers.append(cover)
         cover.rotation_euler = (.49,-.13,.09)
     for i in range(6):
         line = timber(s,(0,0,0),(.88,.013,.005),'Pátina')
@@ -252,12 +270,15 @@ def porch(s):
         coil = timber(s,(0,0,0),(.023,.114,.046),'Tronco')
         coil.parent = cover
         coil.location = (-.44+i*.11,.354,.025)
+    ash_start = len(s.movers)
     for i in range(250):
         x,y,z = s.rng.uniform(-3,3),s.rng.uniform(-2.35,2),s.rng.uniform(0,6.5)
         if i<80:
             x,y,z = s.rng.gauss(.05,.32),s.rng.uniform(-1.35,-.85),s.rng.gauss(2.49,.34)
         d = s.rng.uniform(.012,.053)
         s.shape('Ceniza' if i%3 else 'Gris',(x,y,z),(d,d*.5,d*.8),'rock')
+
+    s.ash = s.movers[ash_start:]
 
 
 def family(s):
@@ -292,6 +313,8 @@ def family(s):
 
 def build(scene, number):
     stage = Set(scene, number)
+    stage.cast = []
+    stage.torches = []
     materials(stage)
     if number == 2:
         porch(stage)
@@ -303,6 +326,7 @@ def build(scene, number):
         neighbors(stage)
     elif number == 13:
         morning(stage)
+    act(stage, number)
 
 
 def street(s):
@@ -340,9 +364,12 @@ def street(s):
 
 def rain(s, count, spread):
     r = s.rng
+    first_drop = len(s.movers)
     for i in range(count):
         x,y,z = r.uniform(-5,5),r.uniform(-3,spread),r.uniform(.16,10)
         s.beam('Lluvia',(x,y,z),(x+.074,y,z+r.uniform(.15,.49)),.006)
+
+    s.rain = s.movers[first_drop:]
 
 
 def storm(s):
@@ -352,7 +379,7 @@ def storm(s):
     sky = plate(s.scene,'Resplandor del Ruiz','p07.png',(0,35,15.6),39,38,
                 [(.30,.558),(.705,.558),(.705,.97),(.30,.97)],True)
     shader = sky.data.materials[0].node_tree.nodes['Principled BSDF']
-    shader.inputs['Emission Strength'].default_value = 2.5
+    s.sky_strength = shader.inputs['Emission Strength']
     # El resplandor atraviesa la nube justo por encima del perfil del Ruiz.
     s.mat('Rescoldo','#ff7026',glow=4.2)
     def ridge(u,v):
@@ -360,12 +387,15 @@ def storm(s):
         top = 3.8+2.73*max(0,1-abs(x+.55)/7)+.14*sin(x*2.5)
         return x,31,top*v
     s.grid('Sombra',116,4,ridge)
+    first_ember = len(s.movers)
     for i in range(45):
         x = s.rng.gauss(-.55,.43)
         z = 6.37+s.rng.random()**3*1.72
         d = s.rng.uniform(.018,.097)
         s.shape('Rescoldo',(x,30.7,z),(d,d,d*1.5),'ball')
+    s.embers = s.movers[first_ember:]
     s.light((-1,30.3,6.63),(0,35,8),720,'#ff7220',2)
+    s.flare = s.movers[-1]
     s.light((-2,4,11),(0,2,0),1150,'#72c5df',6)
     s.light((0,24,7),(0,13,0),1200,'#ff8239',4)
     s.light((2,-4,6),(0,2,0),370,'#77b0cc',3)
@@ -391,6 +421,7 @@ def flashlight(s, pt, target):
     data.color = look.linear('#ffcf88')
     lamp = s.add('Linterna',data,start+vec.normalized()*.08)
     aim(lamp,target)
+    s.torches.append(rig(s,"Haz móvil",[handle,lens,lamp],pt))
 
 
 def neighbors(s):
@@ -499,3 +530,4 @@ def morning(s):
     stroke(s,'Tinta',[(-.24,-1.02,.86),(.14,-1.16,.62),(.62,-1.19,.55),(.92,-1.16,.66)],.071)
     stroke(s,'Mostaza Andrés',[(-.24,-1.075,.86),(.14,-1.22,.62),(.59,-1.25,.55),(.79,-1.22,.601)],.043)
     s.shape('Tinta',(.916,-1.17,.643),(.18,.135,.15),'ball')
+    s.hug = rig(s,"Abrazo",s.movers[-3:],(-.24,-1.02,.86))

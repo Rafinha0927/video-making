@@ -9,7 +9,7 @@ Estados: `libre` → `tomada` → `en revisión` → `hecha`. Solo el dueño mue
 | B3 | Radio y mapa v4 | Codex | en revisión | codex/T3-storyboard-v4 | 01, 03, 09, 14 |
 | B4 | Pueblo e iglesia | Codex | en revisión | codex/T3-storyboard-v4 | v4 · 12 |
 | B5 | Volcán, cañón y lahar | Codex | en revisión | codex/T3-storyboard-v4 | v4 · 07 y 08 |
-| B6 | Animación v4 en Blender | Codex | tomada | codex/T3-storyboard-v4 | 07, 08, 12 aprobados para animar. 06 y 11 son clips. |
+| B6 | Animación v4 en Blender | Codex | en revisión | codex/T3-storyboard-v4 | 12 planos en Blender y 2 clips. Armero-animado.mp4 |
 | B7 | Línea de tiempo y cortes | Claude Code | en revisión | claude/B7-linea-de-tiempo |  |
 | B8 | Periódico y mapas | Claude Code | libre | – | Espera B1 |
 | B9 | Tiempos por palabra y subtítulos | Claude Code | libre | – |  |

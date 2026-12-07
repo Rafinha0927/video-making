@@ -196,3 +196,91 @@ def build(scene, number):
     aim(camera, target)
     scene.camera = camera
     look.apply(scene)
+    animate(scene, number, target)
+
+
+def animate_paper(scene, closing_shot):
+    """Ondulación física del papel y aparición progresiva de la zona roja."""
+    from math import sin
+    from actuacion_v4 import keys
+    sheet = scene.objects['Mapa']
+    mesh = bmesh.new()
+    mesh.from_mesh(sheet.data)
+    bmesh.ops.subdivide_edges(mesh,edges=list(mesh.edges),cuts=24,use_grid_fill=True)
+    mesh.to_mesh(sheet.data)
+    mesh.free()
+    sheet.shape_key_add(name='Reposo')
+    corner = sheet.shape_key_add(name='Viento')
+    for point in corner.data:
+        x,_,z = point.co
+        weight = max(0, (x+.18)/.75)**2 * max(0, (.46-z)/1.34)**2
+        point.co.y -= (.18 if closing_shot else .096)*weight
+    last = scene.frame_end
+    keys(corner,'value',[(f,.49+.46*sin(f*.127)) for f in range(1,last+10,9)])
+    if closing_shot:
+        return
+    tree = sheet.active_material.node_tree
+    tex = next(n for n in tree.nodes if n.type=='TEX_IMAGE')
+    channels = tree.nodes.new('ShaderNodeSeparateXYZ')
+    tree.links.new(tex.inputs['Vector'].links[0].from_socket if tex.inputs['Vector'].is_linked
+                   else tree.nodes.new('ShaderNodeTexCoord').outputs['UV'],channels.inputs[0])
+    mask = tree.nodes.new('ShaderNodeMath')
+    mask.operation = 'GREATER_THAN'
+    tree.links.new(channels.outputs['Y'],mask.inputs[0])
+    keys(mask.inputs[1],'default_value',[(1,1.02),(78,1.02),(158,-.02),(last,-.02)])
+    saturation = tree.nodes.new('ShaderNodeHueSaturation')
+    saturation.inputs['Saturation'].default_value = .13
+    tree.links.new(tex.outputs['Color'],saturation.inputs['Color'])
+    blend = tree.nodes.new('ShaderNodeMixRGB')
+    tree.links.new(mask.outputs[0],blend.inputs[0])
+    tree.links.new(saturation.outputs[0],blend.inputs[1])
+    tree.links.new(tex.outputs[0],blend.inputs[2])
+    tree.links.new(blend.outputs[0],tree.nodes['Principled BSDF'].inputs[0])
+
+
+def animate_radio(scene, blackout):
+    from actuacion_v4 import keys, offset
+    pointer = scene.objects['Dial.036']
+    screen = scene.objects['Cristal ahumado'].active_material.node_tree.nodes['Principled BSDF']
+    dial = scene.objects['Dial.035'].active_material.node_tree.nodes['Principled BSDF']
+    lamps = [obj.data for obj in scene.objects if obj.type=='LIGHT']
+    if blackout:
+        # El corte absoluto 1308/30 coincide con la palabra «luz».
+        cut = 1308-SHOTS[8]['a']+1
+        for lamp in lamps:
+            left = lamp.energy>60
+            keys(lamp,'energy',[(1,240 if left else 90),(cut-1,240 if left else 90),(cut,lamp.energy)])
+            warm = look.linear('#ffb453' if left else '#ffe2ba')
+            keys(lamp,'color',[(1,warm),(cut-1,warm),(cut,lamp.color.copy())])
+        keys(dial.inputs['Emission Strength'],'default_value',[(1,5),(cut-1,5),(cut,0)])
+        keys(dial.inputs[0],'default_value',[(1,(1,.32,.035,1)),(cut-1,(1,.32,.035,1)),
+                                            (cut,(.11,.14,.17,1))])
+        offset(pointer,[(1,(0,0,0)),(cut,(0,0,0)),(cut+6,(-.012,0,0)),(cut+14,(-.007,0,0))])
+        keys(screen.inputs['Roughness'],'default_value',[(1,.25),(cut,.34),(52,.21),(81,.38)])
+    else:
+        offset(pointer,[(1,(-.21,0,0)),(19,(-.124,0,0)),(38,(.046,0,0)),
+                        (48,(-.021,0,0)),(55,(0,0,0)),(121,(0,0,0))])
+        keys(dial.inputs['Emission Strength'],'default_value',
+             [(1,2.8),(28,4.1),(39,2.85),(52,5),(68,4.15),(87,5.6),(102,4.62),(121,5)])
+
+
+def animate(scene, number, target):
+    from actuacion_v4 import keys, offset
+    camera = scene.camera
+    end = scene.frame_end
+    start = camera.location.copy()
+    if number in (1,14):
+        animate_paper(scene,number==14)
+        focus = Vector((-.32,0,1.57)) if number==1 else Vector((.37,-1.53,.24))
+        finish = start.lerp(focus,.26 if number==1 else .36)
+        finish.x -= .44 if number==1 else .12
+        for f,k in [(1,0),(round(end*.53),.55),(end,1)]:
+            camera.location = start.lerp(finish,k)
+            aim(camera,Vector(target).lerp(focus,k))
+            camera.keyframe_insert('location',frame=f)
+            camera.keyframe_insert('rotation_euler',frame=f)
+    else:
+        animate_radio(scene,number==9)
+        dx = .12 if number==3 else -.09
+        offset(camera,[(1,(-dx,-.21,.074)),(end,(0,.025,0))])
+        keys(camera.data,'lens',[(1,53),(end,57)])
