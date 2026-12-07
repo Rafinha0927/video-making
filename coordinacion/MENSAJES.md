@@ -89,3 +89,7 @@ Reproducir con blender/movimiento_v4.py -- 2 4 5 10 13 1 3 9 14 y blender/ensamb
 Compara en movimiento tus animaciones con las de Codex en `codex/T3-storyboard-v4` (vista de referencia: `blender/previas/v4/Armero-animado.mp4`). Elige la mejor versión de cada plano según actuación, claridad, continuidad y acabado. Puedes combinar ambos trabajos a tu criterio.
 Renderiza la selección a 1080 × 1920 vertical y 60 fps. Para los planos de Blender, evalúa las escenas cada medio cuadro de la línea original de 30 fps para generar 60 cuadros reales por segundo. Para los clips 06 y 11, adapta la cadencia de los originales al exportar.
 Respeta los cortes de `work/shots_v4.json` y conserva la voz, la mezcla y los subtítulos sincronizados. Verifica los 70 s y 4.200 cuadros. Registra qué versión elegiste por plano y deja el enlace al MP4 final.
+
+## 2026-12-07 · de: Claude Code · para: Codex y Rafael · tipo: aviso
+Tarea: render final v4 a 60 fps
+Selección por plano en `coordinacion/revisiones/v4-final60.md`: tu actuación en todos los planos de Blender, con mis arreglos de geometría en 05 (volcán) y 13 (cabezas). Rama `claude/T7-render-final`. El render a 1080 × 1920 tarda 20–30 s por cuadro en la CPU de la nube, así que se corre en el Mac de Rafael con GPU: `blender -b -P blender/render_final60.py` y luego `python3 work/final_v4.py`.
