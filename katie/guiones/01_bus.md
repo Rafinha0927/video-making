@@ -1,6 +1,8 @@
-# 01 · Katie en el bus (guion v2)
+# 01 · Katie en el bus (guion v2.1)
 
 Fuente editable: [Katie en el bus — guion v2](https://claude.ai/artifact/W8V9bPkXBFeotgisLEgRr4). Los tiempos salen de `01_bus_planos.json`; las tablas de abajo se regeneran con `python3 katie/guiones/tabla_planos.py katie/guiones/01_bus_planos.json`.
+
+**v2.1 (7 de diciembre de 2026):** los planos POV bajan de 15 a 8, por decisión de Rafael. Quedan solo donde tú eres parte del chiste: el gancho (3), la llamada (21, 22, 25, 36 y 49), el choque (32) y cuando Katie te mira (47). Los planos 6, 8, 17, 23, 27, 31 y 35 pasan a planos normales. Los tiempos no cambian. **El documento de claude.ai todavía tiene la v2.**
 
 ## Ficha de la historia
 
@@ -10,7 +12,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 | --- | --- |
 | Título de trabajo | POV: eres el conductor y Katie quiere bajarse |
 | Estilo | Comedia bizarra: el caos crece y nadie reacciona excepto Katie |
-| Formato | POV con texto en pantalla; cámara de cine como el reel de referencia, con 15 planos desde los ojos del conductor |
+| Formato | POV con texto en pantalla; cámara de cine como el reel de referencia, con 8 planos desde los ojos del conductor, solo donde tú eres parte del chiste |
 | Duración | 65 s, 60 planos, 11 escenas |
 | Ritmo | 0,6 a 1,8 s por plano; la moraleja dura 2,8 s para poder leerla |
 | Idioma | Español (versión en inglés después) |
@@ -24,7 +26,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 
 ## Guion plano por plano
 
-«POV» marca los planos vistos desde los ojos del conductor (15 de 60). Con planos de 1 s, el diálogo largo sigue sonando sobre varios cortes; las voces mandan y los cortes se ajustan a ellas.
+«POV» marca los planos vistos desde los ojos del conductor (8 de 60: el gancho, la llamada, el choque y cuando Katie te mira). Con planos de 1 s, el diálogo largo sigue sonando sobre varios cortes; las voces mandan y los cortes se ajustan a ellas.
 
 ### Escena 1 · La carrera (0,0–5,8 s)
 
@@ -35,14 +37,14 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 | 3 | 2,0–3,0 | POV, espejo lateral | Katie aparece en el espejo, cada vez más cerca. | KATIE: «¡Espere!» | — |
 | 4 | 3,0–4,0 | Primer plano, Katie | Cara «apurada», sin aire. | KATIE: «¡Espere, espere!» | Jadeo |
 | 5 | 4,0–5,0 | Detalle, puerta | Katie golpea el vidrio con la palma. | — | Golpes en el vidrio |
-| 6 | 5,0–5,8 | POV, mano en la palanca | Tu mano abre la puerta sin ganas. | — | Puertas neumáticas |
+| 6 | 5,0–5,8 | Detalle, palanca | La mano del conductor abre la puerta sin ganas. | — | Puertas neumáticas |
 
 ### Escena 2 · El arranque (5,8–10,8 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
 | 7 | 5,8–6,8 | Medio, puerta | Katie sube con una sonrisa de alivio. | KATIE: «Gracias…» | — |
-| 8 | 6,8–7,6 | POV, pie en el acelerador | El pie pisa a fondo. | — | Motor ruge |
+| 8 | 6,8–7,6 | Detalle, pie en el acelerador | El pie del conductor pisa a fondo. | — | Motor ruge |
 | 9 | 7,6–8,8 | Lateral, cámara lenta | Katie se va hacia atrás y el café sale volando. | — | Silbido de aire |
 | 10 | 8,8–9,8 | Detalle, café | El café cae entero sobre su blusa. | — | Salpicadura |
 | 11 | 9,8–10,8 | Primer plano, Katie | Cara «ojo temblando», blusa manchada. | KATIE: «Mi café.» | — |
@@ -56,7 +58,7 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 | 14 | 13,0–14,2 | Primer plano, abuela | La abuela teje tranquila, sin moverse. | ABUELA: «Hoy va lento.» | Agujas |
 | 15 | 14,2–15,2 | Medio, perro | Un perro saca la cabeza por la ventana, feliz. | — | Ladrido |
 | 16 | 15,2–16,6 | Primer plano, Katie | Katie colgada del tubo, con la cara aplastada por el viento. | KATIE: «¿Esto es legal?» | Viento |
-| 17 | 16,6–17,6 | POV, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
+| 17 | 16,6–17,6 | Detalle, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
 
 ### Escena 4 · El botón (17,6–22,6 s)
 
@@ -72,11 +74,11 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 23 | 22,6–23,8 | POV, celular | Foto de la esposa en pantalla. | ESPOSA: «Los niños quieren hablarte.» | — |
+| 23 | 22,6–23,8 | Medio, pasajeros | La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse. | ESPOSA: «Los niños quieren hablarte.» | — |
 | 24 | 23,8–24,8 | Medio, Katie | Katie señala la parada que se acerca. | KATIE: «¡Señor, ahí!» | — |
 | 25 | 24,8–26,0 | POV, celular | Dos niños aparecen en videollamada. | HIJOS: «¡Papiii!» | Niños gritando |
 | 26 | 26,0–27,0 | Detalle, letrero | La luz de parada parpadea más rápido. | — | Ding, ding |
-| 27 | 27,0–28,2 | POV, celular | La esposa sigue. | ESPOSA: «¿Pollo o pasta? Decide ya.» | — |
+| 27 | 27,0–28,2 | Medio, Katie | Katie mira el celular del conductor, incrédula. | ESPOSA: «¿Pollo o pasta? Decide ya.» | — |
 | 28 | 28,2–29,6 | Primer plano, Katie | Cara «furiosa», a punto de explotar. | KATIE: «¡SEÑOR, MI PARADA!» | Ding, ding, ding |
 
 ### Escena 6 · La parada perdida y el choque (29,6–36,6 s)
@@ -85,11 +87,11 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 | --- | --- | --- | --- | --- | --- |
 | 29 | 29,6–30,6 | General exterior | El bus pasa la parada como un rayo. | — | Doppler |
 | 30 | 30,6–31,6 | Medio, ventana trasera | Katie pegada a la ventana ve su edificio alejarse. | KATIE: «¡Noooo!» | — |
-| 31 | 31,6–32,4 | POV, celular | Los hijos gritan al tiempo. | HIJOS: «¡Pizza! ¡Pizza!» | — |
+| 31 | 31,6–32,4 | Detalle, celular en el tablero | Los hijos gritan en la videollamada. | HIJOS: «¡Pizza! ¡Pizza!» | — |
 | 32 | 32,4–33,2 | POV, parabrisas | Un carro familiar cruza enfrente. | — | Bocina |
 | 33 | 33,2–34,2 | General, cruce | El bus le arranca la puerta al carro. | — | Golpe metálico |
 | 34 | 34,2–35,4 | Medio, carro | La familia sigue comiendo helado, sin puerta. | NIÑO: «Rico.» | Lengüetazo |
-| 35 | 35,4–36,6 | POV, espejo retrovisor | Katie despeinada; la puerta del carro cuelga del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
+| 35 | 35,4–36,6 | Primer plano, Katie | Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
 
 ### Escena 7 · Frenazo y vuelo (36,6–42,6 s)
 

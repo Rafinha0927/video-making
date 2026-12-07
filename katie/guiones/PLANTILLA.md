@@ -34,7 +34,7 @@ Una frase que resuma la historia: quién quiere qué, qué se lo impide y cuánt
 
 ## Guion plano por plano
 
-Una tabla por escena. «POV» marca los planos vistos desde tus ojos (hasta uno de cada cuatro). Escribe los planos en `NN_nombre_planos.json` y genera las tablas con `python3 katie/guiones/tabla_planos.py`, así los tiempos siempre suman bien.
+Una tabla por escena. «POV» marca los planos vistos desde tus ojos (uno de cada siete u ocho, solo donde el espectador es parte del chiste). Escribe los planos en `NN_nombre_planos.json` y genera las tablas con `python3 katie/guiones/tabla_planos.py`, así los tiempos siempre suman bien.
 
 ### Escena 1 · Nombre (0–8 s)
 

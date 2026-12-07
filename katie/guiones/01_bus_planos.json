@@ -1,5 +1,5 @@
 {
-  "titulo": "01 · Katie en el bus (guion v2)",
+  "titulo": "01 · Katie en el bus (guion v2.1)",
   "duracion_objetivo_s": 65,
   "fps": 30,
   "nota": "Fuente de los tiempos. La tabla de 01_bus.md se genera con katie/guiones/tabla_planos.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido.",
@@ -10,11 +10,11 @@
       [1.0, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "KATIE: «¡Espere!»", "—"],
       [1.0, "Primer plano, Katie", "Cara «apurada», sin aire.", "KATIE: «¡Espere, espere!»", "Jadeo"],
       [1.0, "Detalle, puerta", "Katie golpea el vidrio con la palma.", "—", "Golpes en el vidrio"],
-      [0.8, "POV, mano en la palanca", "Tu mano abre la puerta sin ganas.", "—", "Puertas neumáticas"]
+      [0.8, "Detalle, palanca", "La mano del conductor abre la puerta sin ganas.", "—", "Puertas neumáticas"]
     ]},
     {"nombre": "El arranque", "planos": [
       [1.0, "Medio, puerta", "Katie sube con una sonrisa de alivio.", "KATIE: «Gracias…»", "—"],
-      [0.8, "POV, pie en el acelerador", "El pie pisa a fondo.", "—", "Motor ruge"],
+      [0.8, "Detalle, pie en el acelerador", "El pie del conductor pisa a fondo.", "—", "Motor ruge"],
       [1.2, "Lateral, cámara lenta", "Katie se va hacia atrás y el café sale volando.", "—", "Silbido de aire"],
       [1.0, "Detalle, café", "El café cae entero sobre su blusa.", "—", "Salpicadura"],
       [1.0, "Primer plano, Katie", "Cara «ojo temblando», blusa manchada.", "KATIE: «Mi café.»", "—"]
@@ -25,7 +25,7 @@
       [1.2, "Primer plano, abuela", "La abuela teje tranquila, sin moverse.", "ABUELA: «Hoy va lento.»", "Agujas"],
       [1.0, "Medio, perro", "Un perro saca la cabeza por la ventana, feliz.", "—", "Ladrido"],
       [1.4, "Primer plano, Katie", "Katie colgada del tubo, con la cara aplastada por el viento.", "KATIE: «¿Esto es legal?»", "Viento"],
-      [1.0, "POV, velocímetro", "La aguja pasa de 120 a 180.", "—", "Pitido del tablero"]
+      [1.0, "Detalle, velocímetro", "La aguja pasa de 120 a 180.", "—", "Pitido del tablero"]
     ]},
     {"nombre": "El botón", "planos": [
       [1.0, "Medio, Katie", "Katie ve su edificio por la ventana.", "KATIE: «¡Mi parada!»", "—"],
@@ -35,21 +35,21 @@
       [1.2, "POV, mano", "Tu mano contesta en altavoz.", "ESPOSA: «¿Dónde estás?»", "—"]
     ]},
     {"nombre": "La llamada", "planos": [
-      [1.2, "POV, celular", "Foto de la esposa en pantalla.", "ESPOSA: «Los niños quieren hablarte.»", "—"],
+      [1.2, "Medio, pasajeros", "La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse.", "ESPOSA: «Los niños quieren hablarte.»", "—"],
       [1.0, "Medio, Katie", "Katie señala la parada que se acerca.", "KATIE: «¡Señor, ahí!»", "—"],
       [1.2, "POV, celular", "Dos niños aparecen en videollamada.", "HIJOS: «¡Papiii!»", "Niños gritando"],
       [1.0, "Detalle, letrero", "La luz de parada parpadea más rápido.", "—", "Ding, ding"],
-      [1.2, "POV, celular", "La esposa sigue.", "ESPOSA: «¿Pollo o pasta? Decide ya.»", "—"],
+      [1.2, "Medio, Katie", "Katie mira el celular del conductor, incrédula.", "ESPOSA: «¿Pollo o pasta? Decide ya.»", "—"],
       [1.4, "Primer plano, Katie", "Cara «furiosa», a punto de explotar.", "KATIE: «¡SEÑOR, MI PARADA!»", "Ding, ding, ding"]
     ]},
     {"nombre": "La parada perdida y el choque", "planos": [
       [1.0, "General exterior", "El bus pasa la parada como un rayo.", "—", "Doppler"],
       [1.0, "Medio, ventana trasera", "Katie pegada a la ventana ve su edificio alejarse.", "KATIE: «¡Noooo!»", "—"],
-      [0.8, "POV, celular", "Los hijos gritan al tiempo.", "HIJOS: «¡Pizza! ¡Pizza!»", "—"],
+      [0.8, "Detalle, celular en el tablero", "Los hijos gritan en la videollamada.", "HIJOS: «¡Pizza! ¡Pizza!»", "—"],
       [0.8, "POV, parabrisas", "Un carro familiar cruza enfrente.", "—", "Bocina"],
       [1.0, "General, cruce", "El bus le arranca la puerta al carro.", "—", "Golpe metálico"],
       [1.2, "Medio, carro", "La familia sigue comiendo helado, sin puerta.", "NIÑO: «Rico.»", "Lengüetazo"],
-      [1.2, "POV, espejo retrovisor", "Katie despeinada; la puerta del carro cuelga del bus.", "KATIE: «¿¡NO VIO ESO!?»", "—"]
+      [1.2, "Primer plano, Katie", "Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus.", "KATIE: «¿¡NO VIO ESO!?»", "—"]
     ]},
     {"nombre": "Frenazo y vuelo", "planos": [
       [1.0, "POV, celular", "La esposa, molesta.", "ESPOSA: «¿Por qué nunca frenas?»", "—"],

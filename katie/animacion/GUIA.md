@@ -43,7 +43,7 @@ Cada movimiento es una función que pone claves en un rango de cuadros, para reu
 
 - Un corte cada 0,6–1,8 s (1,1 s de promedio). Solo la cámara lenta y los textos para leer duran más, hasta 3 s.
 - Alternar los tipos de plano: no poner dos generales seguidos.
-- Primer plano de Katie en cada línea suya importante; POV hasta uno de cada cuatro planos.
+- Primer plano de Katie en cada línea suya importante; POV uno de cada siete u ocho planos, solo donde el espectador es parte del chiste (el gancho, la llamada, el choque, cuando Katie te mira).
 - Cortar en la acción: el movimiento empieza en un plano y termina en el siguiente.
 - Una sola cámara lenta por video, en el clímax.
 
