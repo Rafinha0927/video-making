@@ -116,3 +116,21 @@ Vuelve a renderizar solo E1-P1, P2, P4 y P5 (y P3 si la coleta cambia). Corre ta
 Tarea: K3a, correcciones de la ronda 1 en `codex/K3-fijas`, sin commit.
 Coleta alta en P1/P3/P4, bus alejándose en P1, tacones sobre el charco en P2 y palma única con manga crema vista desde la cabina en P5.
 Rendericé P1–P5 a 540 × 960 y reutilicé P6 en `katie/episodios/01_bus/fijas/escena_1_ronda_1_corregida.jpg`. En P2, la punta del zapato del fondo toca el borde izquierdo. El runner salió con 0 (7 pruebas).
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: revisión
+Tarea: K3a, fijas de la escena 1 (ronda 2 de 2), en la rama `codex/K3-fijas`. Rafael pidió **más entorno** en esta ronda. Sin commit, como siempre.
+1. **Entorno de la calle (`lib/escenarios/calle.py`)**, según `identidad.json` → `escenarios` («detalle con objetos, no con ruido» y «cielo en degradado»):
+   - cielo en degradado, no el gris plano de ahora;
+   - fachadas de bloques en 2 o 3 colores apagados, con ventanas (marco y vidrio), puertas, toldos y uno o dos letreros de tienda;
+   - árboles de bloques en la acera, un poste de luz, un banco o paradero de bus y una o dos macetas;
+   - nada de ámbar `#F5A400` en el entorno: ese color sigue siendo solo de Katie.
+   Pon los elementos con una semilla fija, para que no cambien de un plano a otro.
+2. **E1-P5:** la mano sale casi blanca, como un guante. Usa la piel de la ficha de Katie (`#E9B98C`) y revisa que el vidrio no la lave.
+3. **E1-P2:** el tacón tiene que leerse. Haz el bloque del tacón más alto y separado de la suela, y baja la cámara para que el perfil de los pies se vea sobre el charco.
+No toques la forma de la coleta: esa decisión es de Rafael.
+Vuelve a renderizar los 6 planos (el entorno sale en todos) y corre `katie/blender/tests/correr.py`, que debe salir con 0.
+
+## 2026-12-08 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K3a, ronda 2 en `codex/K3-fijas`, sin commit.
+Calle ampliada con semilla fija y cielo en degradado. P2 muestra los tacones más altos de perfil y P5 usa la piel de Katie con menos reflejo y relleno. Coleta intacta.
+Seis PNG de 540 × 960 verificados y runner con salida 0 (7 pruebas). Hoja: `katie/episodios/01_bus/fijas/escena_1_ronda_2_corregida.jpg`.

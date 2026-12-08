@@ -12,7 +12,8 @@ def construir(ctx):
     calle()
     bus_exterior(vidrio_transparente=True)
     ficha = leer_ficha("katie")
-    piel = material("Piel de Katie", ficha["colores"]["piel"])
+    piel = material("Piel de Katie", ficha["colores"]["piel"], 0.78)
+    piel.node_tree.nodes["Principled BSDF"].inputs["Specular IOR Level"].default_value = 0.22
     crema = material("Manga de Katie", ficha["colores"]["torso"])
     ambar = material("Puño de Katie", ficha["colores"]["detalle"])
     x, y, _ = PUERTA_BUS

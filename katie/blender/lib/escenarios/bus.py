@@ -14,7 +14,7 @@ PUESTO = (-3.35, 2.52, 0.78)
 def iluminar_vidrio_desde_cabina():
     x, y, _ = PUERTA_BUS
     datos = bpy.data.lights.new("Rebote de luz en la cabina", "AREA")
-    datos.energy = 115
+    datos.energy = 32
     datos.size = 0.8
     relleno = bpy.data.objects.new(datos.name, datos)
     bpy.context.collection.objects.link(relleno)
@@ -80,7 +80,7 @@ def bus_exterior(*, vidrio_transparente=False):
         nodos = vidrio.node_tree
         transparente = nodos.nodes.new("ShaderNodeBsdfTransparent")
         mezcla = nodos.nodes.new("ShaderNodeMixShader")
-        mezcla.inputs[0].default_value = 0.08
+        mezcla.inputs[0].default_value = 0.03
         nodos.links.new(transparente.outputs[0], mezcla.inputs[1])
         nodos.links.new(nodos.nodes["Principled BSDF"].outputs[0], mezcla.inputs[2])
         nodos.links.new(mezcla.outputs[0], nodos.nodes["Material Output"].inputs["Surface"])

@@ -18,4 +18,4 @@ def construir(ctx):
                                    (ctx["cuadros"], -0.5, 0)):
         katie.location = (x + avance, y, altura)
         claves(katie, "location", cuadro)
-    camara("detalle", (x + 0.09, y, 0.35), desde=(x + 0.28, y - 2.5, 0.52))
+    camara("detalle", (x + 0.07, y, 0.34), desde=(x + 0.44, y - 3.1, 0.25))

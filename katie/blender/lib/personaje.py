@@ -50,8 +50,8 @@ def crear_personaje(ficha, nombre):
         pieza(f"zapato_{lado}", (px + 0.02, py + 0.08, suela),
               (0, -0.03, -pz - suela / 2), "zapatos", cadera)
         if tacon:
-            pieza(f"tacon_{lado}", (0.16, 0.15, tacon),
-                  (0, 0.16, -pz - suela - tacon / 2), "zapatos", cadera, 0.02)
+            pieza(f"tacon_{lado}", (0.19, 0.13, tacon),
+                  (0, 0.18, -pz - suela - tacon / 2), "zapatos", cadera, 0.02)
         hombro = pivote(f"{nombre}.hombro_{lado}",
                         (signo * (tx + ax) / 2, 0, coronilla_torso - 0.08), raiz)
         hombros[lado] = hombro
