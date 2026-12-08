@@ -1,0 +1,8 @@
+{
+  "proporciones": "adulto",
+  "colores": {"piel": "#C68A5E", "pelo": "#211514", "torso": "#4F5D7A", "detalle": "#CFE0E8", "pantalon": "#293548"},
+  "pelo": "corto",
+  "accesorios": ["gafas"],
+  "ropa": {"zapatos": "#211514"},
+  "sin_cara": true
+}

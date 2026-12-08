@@ -1,0 +1,7 @@
+{
+  "proporciones": "adulto",
+  "colores": {"piel": "#E9B98C", "pelo": "#493126", "torso": "#FFE3B6", "detalle": "#F5A400", "pantalon": "#4F5D7A"},
+  "pelo": "coleta",
+  "accesorios": ["cafe", "bolso"],
+  "ropa": {"zapatos": "#211514"}
+}
