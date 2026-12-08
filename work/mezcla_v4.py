@@ -36,7 +36,7 @@ CUES = [
 DUR = json.loads((R / "work/shots_v4.json").read_text())[-1]["b"] / 30
 
 ap = argparse.ArgumentParser(); ap.add_argument("--out", default=str(R / "out/corte_v4.mp4"))
-ap.add_argument("--voz", default=str(a.voz), help="pista de voz (p. ej. la versión en inglés)")
+ap.add_argument("--voz", default=str(R / "voice/voz_v4.mp3"), help="pista de voz (p. ej. la versión en inglés)")
 ap.add_argument("--srt", default=str(R / "work/subtitulos_v4.srt"))
 ap.add_argument("--pista", help="además, guarda la mezcla sola (voz + efectos) en este archivo .m4a")
 ap.add_argument("--sin-video", action="store_true", help="solo la pista de audio, sin montar el video")
