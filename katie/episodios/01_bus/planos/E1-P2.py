@@ -1,5 +1,7 @@
 from math import radians
 
+import bpy
+
 from lib.camara import camara
 from lib.escenarios.calle import calle
 from lib.movimientos import claves, pivote_de
@@ -8,6 +10,11 @@ from lib.personaje import crear_katie
 
 def construir(ctx):
     x, y, _ = calle(charco=True)["charco"]
+    agua = bpy.data.objects["Charco"]
+    agua.scale = (1.25, 1.48, .65)
+    superficie = agua.active_material.node_tree.nodes["Principled BSDF"]
+    superficie.inputs["Roughness"].default_value = .12
+    superficie.inputs["Coat Weight"].default_value = .75
     katie = crear_katie()
     katie.rotation_euler.z = radians(-90)
     for lado, angulo in (("L", -12), ("R", 16)):
@@ -18,4 +25,4 @@ def construir(ctx):
                                    (ctx["cuadros"], -0.5, 0)):
         katie.location = (x + avance, y, altura)
         claves(katie, "location", cuadro)
-    camara("detalle", (x + 0.07, y, 0.34), desde=(x + 0.44, y - 3.1, 0.25))
+    camara("detalle", (x + .02, y, .29), desde=(x + 1.15, y - 3.45, .30))

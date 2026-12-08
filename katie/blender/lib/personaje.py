@@ -47,11 +47,19 @@ def crear_personaje(ficha, nombre):
     for lado, signo in (("L", -1), ("R", 1)):
         cadera = pivote(f"{nombre}.cadera_{lado}", (signo * px * 0.52, 0, cintura), raiz)
         pieza(f"pierna_{lado}", (px, py, pz), (0, 0, -pz / 2), "pantalon", cadera)
-        pieza(f"zapato_{lado}", (px + 0.02, py + 0.08, suela),
-              (0, -0.03, -pz - suela / 2), "zapatos", cadera)
         if tacon:
-            pieza(f"tacon_{lado}", (0.19, 0.13, tacon),
-                  (0, 0.18, -pz - suela - tacon / 2), "zapatos", cadera, 0.02)
+            piso = -pz-suela-tacon
+            pieza(f"zapato_{lado}", (px*.85,.28,.095), (0,-.21,piso+.07),
+                  "zapatos", cadera, .031)
+            pieza(f"empeine_{lado}", (px*.78,.42,.108), (0,-.015,piso+.18),
+                  "zapatos", cadera, .025, (radians(31),0,0))
+            pieza(f"talon_{lado}", (px*.78,.19,.13), (0,.17,piso+.285),
+                  "zapatos", cadera, .033)
+            pieza(f"tacon_{lado}", (.086,.081,.29), (0,.203,piso+.145),
+                  "zapatos", cadera, .016)
+        else:
+            pieza(f"zapato_{lado}", (px + 0.02, py + 0.08, suela),
+                  (0, -0.03, -pz - suela / 2), "zapatos", cadera)
         hombro = pivote(f"{nombre}.hombro_{lado}",
                         (signo * (tx + ax) / 2, 0, coronilla_torso - 0.08), raiz)
         hombros[lado] = hombro
@@ -66,11 +74,13 @@ def crear_personaje(ficha, nombre):
     pieza("mechon", (0.38, 0.27, 0.24), (-0.26, -0.37, cz - 0.09),
           "pelo", cuello, rot=(0, radians(19), radians(-12)))
     if ficha["pelo"] == "coleta":
-        pieza("liga", (0.31, 0.27, 0.18), (0.10, 0.30, cz + 0.13), "detalle", cuello)
-        pieza("coleta", (0.39, 0.40, 0.57), (0.12, 0.45, cz + 0.31),
-              "pelo", cuello, rot=(radians(-38), 0, 0))
-        pieza("punta_coleta", (0.30, 0.40, 0.34), (0.14, 0.73, cz + 0.39),
-              "pelo", cuello, rot=(radians(-68), 0, 0))
+        pieza("recogido", (.66,.32,.43), (.06,.33,cz+.02), "pelo", cuello, .12)
+        pieza("liga", (.34,.18,.21), (.20,.51,cz+.17), "detalle", cuello, .06)
+        pieza("coleta", (.39,.53,.40), (.32,.70,cz+.31),
+              "pelo", cuello, .11, (radians(-29), radians(12), radians(-15)))
+        pieza("punta_coleta", (.32,.50,.68), (.66,.91,cz+.04),
+              "pelo", cuello, .10, (radians(35), radians(-30), radians(-22)))
+
 
     if not ficha.get("sin_cara"):
         _crear_cara(nombre, cuello, (0, -cy / 2 - 0.006, cz * 0.47))

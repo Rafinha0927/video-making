@@ -27,8 +27,8 @@ def copia_con_cambio(tmp_path, guion, escena, plano, accion):
 def test_ids_tiempos_y_cuadros():
     p = cargar(G)
     assert len(p) == 60 and p[0]["id"] == "E1-P1" and p[5]["id"] == "E1-P6" and p[6]["id"] == "E2-P1"
-    assert [x["cuadros"] for x in p[:6]] == [36, 24, 30, 30, 30, 24]
-    assert p[5]["t1"] == 5.8 and sum(x["pov"] for x in p) == 8
+    assert [x["cuadros"] for x in p[:6]] == [54, 24, 30, 30, 30, 24]
+    assert p[5]["t1"] == 6.4 and sum(x["pov"] for x in p) == 9
 
 
 def test_texto_en_pantalla_no_es_voz():
@@ -55,8 +55,8 @@ def test_solo_cambia_el_plano_editado(tmp_path):
     assert actualizar(g2, str(out)) == {"nuevos": [], "cambiados": ["E1-P3"], "borrados": []}
 
 
-def test_validar_guion_real_sin_avisos_de_pov():
-    assert not [a for a in validar(cargar(G)) if "POV" in a]
+def test_validar_guion_real_con_apertura_pov_adicional():
+    assert [a for a in validar(cargar(G)) if "POV" in a] == ["POV: 9 de 60 planos; el máximo es uno de cada siete"]
 
 
 def test_dos_camaras_lentas_permitidas_tres_no(tmp_path):

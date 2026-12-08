@@ -6,7 +6,7 @@ Fuente editable: [Katie en el bus — guion v2](https://claude.ai/artifact/W8V9b
 
 ## Ficha de la historia
 
-Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de comedia bizarra en 11 escenas y 60 planos, un corte cada 1,1 s en promedio.
+Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65,6 segundos de comedia bizarra en 11 escenas y 60 planos, un corte cada 1,1 s en promedio.
 
 | Campo | Valor |
 | --- | --- |
@@ -26,122 +26,122 @@ Katie quiere bajarse del bus y tú, el conductor, no la dejas: 65 segundos de co
 
 ## Guion plano por plano
 
-«POV» marca los planos vistos desde los ojos del conductor (8 de 60: el gancho, la llamada, el choque y cuando Katie te mira). Con planos de 1 s, el diálogo largo sigue sonando sobre varios cortes; las voces mandan y los cortes se ajustan a ellas.
+«POV» marca los planos vistos desde los ojos del conductor (9 de 60, incluida la apertura frontal: el gancho, la llamada, el choque y cuando Katie te mira). Con planos de 1 s, el diálogo largo sigue sonando sobre varios cortes; las voces mandan y los cortes se ajustan a ellas.
 
-### Escena 1 · La carrera (0,0–5,8 s)
-
-| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
-| --- | --- | --- | --- | --- | --- |
-| 1 | 0,0–1,2 | General, calle | Katie corre detrás del bus con un café y el bolso rebotando. | Texto: «POV: eres el conductor y Katie quiere bajarse» | Pasos, motor |
-| 2 | 1,2–2,0 | Detalle, tacones | Sus pies saltan un charco. | — | Chapoteo |
-| 3 | 2,0–3,0 | POV, espejo lateral | Katie aparece en el espejo, cada vez más cerca. | KATIE: «¡Espere!» | — |
-| 4 | 3,0–4,0 | Primer plano, Katie | Cara «apurada», sin aire. | KATIE: «¡Espere, espere!» | Jadeo |
-| 5 | 4,0–5,0 | Detalle, puerta | Katie golpea el vidrio con la palma. | — | Golpes en el vidrio |
-| 6 | 5,0–5,8 | Detalle, palanca | La mano del conductor abre la puerta sin ganas. | — | Puertas neumáticas |
-
-### Escena 2 · El arranque (5,8–10,8 s)
+### Escena 1 · La carrera (0,0–6,4 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 7 | 5,8–6,8 | Medio, puerta | Katie sube con una sonrisa de alivio. | KATIE: «Gracias…» | — |
-| 8 | 6,8–7,6 | Detalle, pie en el acelerador | El pie del conductor pisa a fondo. | — | Motor ruge |
-| 9 | 7,6–8,8 | Lateral, cámara lenta | Katie se va hacia atrás y el café sale volando. | — | Silbido de aire |
-| 10 | 8,8–9,8 | Detalle, café | El café cae entero sobre su blusa. | — | Salpicadura |
-| 11 | 9,8–10,8 | Primer plano, Katie | Cara «ojo temblando», blusa manchada. | KATIE: «Mi café.» | — |
+| 1 | 0,0–1,8 | POV frontal y general, calle | 0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso. | Texto: «POV: eres el conductor y Katie quiere bajarse» | Pasos, motor |
+| 2 | 1,8–2,6 | Detalle, tacones | Sus pies saltan un charco. | — | Chapoteo |
+| 3 | 2,6–3,6 | POV, espejo lateral | Katie aparece en el espejo, cada vez más cerca. | KATIE: «¡Espere!» | — |
+| 4 | 3,6–4,6 | Primer plano, Katie | Cara «apurada», sin aire. | KATIE: «¡Espere, espere!» | Jadeo |
+| 5 | 4,6–5,6 | Detalle, puerta | Katie golpea el vidrio con la palma. | — | Golpes en el vidrio |
+| 6 | 5,6–6,4 | Detalle, palanca | La mano del conductor abre la puerta sin ganas. | — | Puertas neumáticas |
 
-### Escena 3 · Velocidad extrema (10,8–17,6 s)
-
-| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
-| --- | --- | --- | --- | --- | --- |
-| 12 | 10,8–12,0 | General exterior | El bus pasa a toda velocidad; vuelan hojas y un sombrero. | — | Viento, Doppler |
-| 13 | 12,0–13,0 | Medio, pasillo | Tres pasajeros pegados a las ventanas por la fuerza. | — | Vidrio que cruje |
-| 14 | 13,0–14,2 | Primer plano, abuela | La abuela teje tranquila, sin moverse. | ABUELA: «Hoy va lento.» | Agujas |
-| 15 | 14,2–15,2 | Medio, perro | Un perro saca la cabeza por la ventana, feliz. | — | Ladrido |
-| 16 | 15,2–16,6 | Primer plano, Katie | Katie colgada del tubo, con la cara aplastada por el viento. | KATIE: «¿Esto es legal?» | Viento |
-| 17 | 16,6–17,6 | Detalle, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
-
-### Escena 4 · El botón (17,6–22,6 s)
+### Escena 2 · El arranque (6,4–11,4 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 18 | 17,6–18,6 | Medio, Katie | Katie ve su edificio por la ventana. | KATIE: «¡Mi parada!» | — |
-| 19 | 18,6–19,4 | Detalle, dedo | El dedo de Katie presiona el botón rojo. | — | Clic |
-| 20 | 19,4–20,2 | Detalle, letrero | Se enciende «PARADA SOLICITADA». | — | Ding |
-| 21 | 20,2–21,4 | POV, celular en el tablero | Suena el celular: «Amor ❤️» con la foto de la esposa. | — | Tono de llamada |
-| 22 | 21,4–22,6 | POV, mano | Tu mano contesta en altavoz. | ESPOSA: «¿Dónde estás?» | — |
+| 7 | 6,4–7,4 | Medio, puerta | Katie sube con una sonrisa de alivio. | KATIE: «Gracias…» | — |
+| 8 | 7,4–8,2 | Detalle, pie en el acelerador | El pie del conductor pisa a fondo. | — | Motor ruge |
+| 9 | 8,2–9,4 | Lateral, cámara lenta | Katie se va hacia atrás y el café sale volando. | — | Silbido de aire |
+| 10 | 9,4–10,4 | Detalle, café | El café cae entero sobre su blusa. | — | Salpicadura |
+| 11 | 10,4–11,4 | Primer plano, Katie | Cara «ojo temblando», blusa manchada. | KATIE: «Mi café.» | — |
 
-### Escena 5 · La llamada (22,6–29,6 s)
-
-| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
-| --- | --- | --- | --- | --- | --- |
-| 23 | 22,6–23,8 | Medio, pasajeros | La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse. | ESPOSA: «Los niños quieren hablarte.» | — |
-| 24 | 23,8–24,8 | Medio, Katie | Katie señala la parada que se acerca. | KATIE: «¡Señor, ahí!» | — |
-| 25 | 24,8–26,0 | POV, celular | Dos niños aparecen en videollamada. | HIJOS: «¡Papiii!» | Niños gritando |
-| 26 | 26,0–27,0 | Detalle, letrero | La luz de parada parpadea más rápido. | — | Ding, ding |
-| 27 | 27,0–28,2 | Medio, Katie | Katie mira el celular del conductor, incrédula. | ESPOSA: «¿Pollo o pasta? Decide ya.» | — |
-| 28 | 28,2–29,6 | Primer plano, Katie | Cara «furiosa», a punto de explotar. | KATIE: «¡SEÑOR, MI PARADA!» | Ding, ding, ding |
-
-### Escena 6 · La parada perdida y el choque (29,6–36,6 s)
+### Escena 3 · Velocidad extrema (11,4–18,2 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 29 | 29,6–30,6 | General exterior | El bus pasa la parada como un rayo. | — | Doppler |
-| 30 | 30,6–31,6 | Medio, ventana trasera | Katie pegada a la ventana ve su edificio alejarse. | KATIE: «¡Noooo!» | — |
-| 31 | 31,6–32,4 | Detalle, celular en el tablero | Los hijos gritan en la videollamada. | HIJOS: «¡Pizza! ¡Pizza!» | — |
-| 32 | 32,4–33,2 | POV, parabrisas | Un carro familiar cruza enfrente. | — | Bocina |
-| 33 | 33,2–34,2 | General, cruce | El bus le arranca la puerta al carro. | — | Golpe metálico |
-| 34 | 34,2–35,4 | Medio, carro | La familia sigue comiendo helado, sin puerta. | NIÑO: «Rico.» | Lengüetazo |
-| 35 | 35,4–36,6 | Primer plano, Katie | Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
+| 12 | 11,4–12,6 | General exterior | El bus pasa a toda velocidad; vuelan hojas y un sombrero. | — | Viento, Doppler |
+| 13 | 12,6–13,6 | Medio, pasillo | Tres pasajeros pegados a las ventanas por la fuerza. | — | Vidrio que cruje |
+| 14 | 13,6–14,8 | Primer plano, abuela | La abuela teje tranquila, sin moverse. | ABUELA: «Hoy va lento.» | Agujas |
+| 15 | 14,8–15,8 | Medio, perro | Un perro saca la cabeza por la ventana, feliz. | — | Ladrido |
+| 16 | 15,8–17,2 | Primer plano, Katie | Katie colgada del tubo, con la cara aplastada por el viento. | KATIE: «¿Esto es legal?» | Viento |
+| 17 | 17,2–18,2 | Detalle, velocímetro | La aguja pasa de 120 a 180. | — | Pitido del tablero |
 
-### Escena 7 · Frenazo y vuelo (36,6–42,6 s)
-
-| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
-| --- | --- | --- | --- | --- | --- |
-| 36 | 36,6–37,6 | POV, celular | La esposa, molesta. | ESPOSA: «¿Por qué nunca frenas?» | — |
-| 37 | 37,6–38,2 | Detalle, pie en el freno | El pie frena en seco. | — | Chirrido |
-| 38 | 38,2–39,8 | Lateral, cámara lenta | Katie vuela por todo el pasillo, girando. | KATIE (lento): «Nooooo…» | Música épica |
-| 39 | 39,8–40,6 | Medio, abuela | La abuela atrapa una aguja sin mirar. | — | — |
-| 40 | 40,6–41,4 | Medio, perro | El perro la mira pasar volando. | — | — |
-| 41 | 41,4–42,6 | Primer plano, Katie | Katie estampada contra el parabrisas, cara aplastada. | — | Golpe seco |
-
-### Escena 8 · El colegio (42,6–47,6 s)
+### Escena 4 · El botón (18,2–23,2 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 42 | 42,6–43,6 | Exterior | El bus no termina de frenar y atraviesa la pared de un colegio. | — | Ladrillos |
-| 43 | 43,6–44,6 | General, salón | El bus entra al salón entre polvo de bloques. | — | Campana escolar |
-| 44 | 44,6–45,6 | Medio, dos niños | Dos niños cubiertos de polvo siguen con la tarea. | — | Lápiz |
-| 45 | 45,6–46,8 | Primer plano, niña | La niña levanta la mirada, aburrida. | NIÑA: «¿Hay recreo?» | — |
-| 46 | 46,8–47,6 | Detalle, pizarra | La pizarra dice «Hoy: seguridad vial». | — | — |
+| 18 | 18,2–19,2 | Medio, Katie | Katie ve su edificio por la ventana. | KATIE: «¡Mi parada!» | — |
+| 19 | 19,2–20,0 | Detalle, dedo | El dedo de Katie presiona el botón rojo. | — | Clic |
+| 20 | 20,0–20,8 | Detalle, letrero | Se enciende «PARADA SOLICITADA». | — | Ding |
+| 21 | 20,8–22,0 | POV, celular en el tablero | Suena el celular: «Amor ❤️» con la foto de la esposa. | — | Tono de llamada |
+| 22 | 22,0–23,2 | POV, mano | Tu mano contesta en altavoz. | ESPOSA: «¿Dónde estás?» | — |
 
-### Escena 9 · La pelea (47,6–53,6 s)
-
-| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
-| --- | --- | --- | --- | --- | --- |
-| 47 | 47,6–48,4 | POV, de frente | Katie se despega del vidrio y te mira. | — | Ventosa |
-| 48 | 48,4–50,2 | Primer plano, Katie | Cara «gritando», roja. | KATIE: «¡Usted es un [PIII] [PIII]! ¡Solo quería BAJARME!» | Pitidos |
-| 49 | 50,2–51,2 | POV, celular | La esposa escuchó todo. | ESPOSA: «¿Quién es esa mujer?» | — |
-| 50 | 51,2–52,4 | Medio, muchacho | Un pasajero lo graba todo con el celular. | MUCHACHO: «Esto se hace viral.» | Bip de grabar |
-| 51 | 52,4–53,6 | General, salón | Katie se baja por el hueco de la pared, despeinada. | KATIE: «Me voy a pie.» | Pasos en escombros |
-
-### Escena 10 · Viral (53,6–60,6 s)
+### Escena 5 · La llamada (23,2–30,2 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 52 | 53,6–55,0 | Noticiero | Presentadora con el video de Katie detrás. | PRESENTADORA: «Mujer insulta a humilde conductor.» | Cortina de noticias |
-| 53 | 55,0–56,0 | Pantalla de celular | Reel con 12 M de vistas. | Texto: «qué grosera», «pobre señor» | Notificaciones |
-| 54 | 56,0–57,0 | Pantalla de celular | Un TikTok baila con el grito de Katie como audio. | — | Remix del grito |
-| 55 | 57,0–58,2 | Supermercado | Todos voltean a mirar a Katie con un café nuevo. | SEÑORA: «¡Es ella!» | Silencio |
-| 56 | 58,2–59,4 | Noticiero | Entrevista al conductor (tú), de espaldas y con gafas. | CONDUCTOR: «Yo solo hago mi trabajo.» | — |
-| 57 | 59,4–60,6 | Primer plano, Katie | Katie en su sofá mira el noticiero; el ojo le tiembla. | — | Ojo que tiembla |
+| 23 | 23,2–24,4 | Medio, pasajeros | La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse. | ESPOSA: «Los niños quieren hablarte.» | — |
+| 24 | 24,4–25,4 | Medio, Katie | Katie señala la parada que se acerca. | KATIE: «¡Señor, ahí!» | — |
+| 25 | 25,4–26,6 | POV, celular | Dos niños aparecen en videollamada. | HIJOS: «¡Papiii!» | Niños gritando |
+| 26 | 26,6–27,6 | Detalle, letrero | La luz de parada parpadea más rápido. | — | Ding, ding |
+| 27 | 27,6–28,8 | Medio, Katie | Katie mira el celular del conductor, incrédula. | ESPOSA: «¿Pollo o pasta? Decide ya.» | — |
+| 28 | 28,8–30,2 | Primer plano, Katie | Cara «furiosa», a punto de explotar. | KATIE: «¡SEÑOR, MI PARADA!» | Ding, ding, ding |
 
-### Escena 11 · Moraleja y bucle (60,6–65,0 s)
+### Escena 6 · La parada perdida y el choque (30,2–37,2 s)
 
 | # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
 | --- | --- | --- | --- | --- | --- |
-| 58 | 60,6–63,4 | General, parada | A la mañana siguiente, el mismo bus aparece a lo lejos. | Texto: «Moraleja: no presiones el botón. El botón te presiona a ti.» | Motor lejano |
-| 59 | 63,4–64,2 | Primer plano, Katie | Cara «asustada»; aprieta el café. | — | — |
-| 60 | 64,2–65,0 | General, calle | Katie corre detrás del bus; empalma con el plano 1. | KATIE: «¡Espere!» | Pasos, motor |
+| 29 | 30,2–31,2 | General exterior | El bus pasa la parada como un rayo. | — | Doppler |
+| 30 | 31,2–32,2 | Medio, ventana trasera | Katie pegada a la ventana ve su edificio alejarse. | KATIE: «¡Noooo!» | — |
+| 31 | 32,2–33,0 | Detalle, celular en el tablero | Los hijos gritan en la videollamada. | HIJOS: «¡Pizza! ¡Pizza!» | — |
+| 32 | 33,0–33,8 | POV, parabrisas | Un carro familiar cruza enfrente. | — | Bocina |
+| 33 | 33,8–34,8 | General, cruce | El bus le arranca la puerta al carro. | — | Golpe metálico |
+| 34 | 34,8–36,0 | Medio, carro | La familia sigue comiendo helado, sin puerta. | NIÑO: «Rico.» | Lengüetazo |
+| 35 | 36,0–37,2 | Primer plano, Katie | Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus. | KATIE: «¿¡NO VIO ESO!?» | — |
+
+### Escena 7 · Frenazo y vuelo (37,2–43,2 s)
+
+| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
+| --- | --- | --- | --- | --- | --- |
+| 36 | 37,2–38,2 | POV, celular | La esposa, molesta. | ESPOSA: «¿Por qué nunca frenas?» | — |
+| 37 | 38,2–38,8 | Detalle, pie en el freno | El pie frena en seco. | — | Chirrido |
+| 38 | 38,8–40,4 | Lateral, cámara lenta | Katie vuela por todo el pasillo, girando. | KATIE (lento): «Nooooo…» | Música épica |
+| 39 | 40,4–41,2 | Medio, abuela | La abuela atrapa una aguja sin mirar. | — | — |
+| 40 | 41,2–42,0 | Medio, perro | El perro la mira pasar volando. | — | — |
+| 41 | 42,0–43,2 | Primer plano, Katie | Katie estampada contra el parabrisas, cara aplastada. | — | Golpe seco |
+
+### Escena 8 · El colegio (43,2–48,2 s)
+
+| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
+| --- | --- | --- | --- | --- | --- |
+| 42 | 43,2–44,2 | Exterior | El bus no termina de frenar y atraviesa la pared de un colegio. | — | Ladrillos |
+| 43 | 44,2–45,2 | General, salón | El bus entra al salón entre polvo de bloques. | — | Campana escolar |
+| 44 | 45,2–46,2 | Medio, dos niños | Dos niños cubiertos de polvo siguen con la tarea. | — | Lápiz |
+| 45 | 46,2–47,4 | Primer plano, niña | La niña levanta la mirada, aburrida. | NIÑA: «¿Hay recreo?» | — |
+| 46 | 47,4–48,2 | Detalle, pizarra | La pizarra dice «Hoy: seguridad vial». | — | — |
+
+### Escena 9 · La pelea (48,2–54,2 s)
+
+| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
+| --- | --- | --- | --- | --- | --- |
+| 47 | 48,2–49,0 | POV, de frente | Katie se despega del vidrio y te mira. | — | Ventosa |
+| 48 | 49,0–50,8 | Primer plano, Katie | Cara «gritando», roja. | KATIE: «¡Usted es un [PIII] [PIII]! ¡Solo quería BAJARME!» | Pitidos |
+| 49 | 50,8–51,8 | POV, celular | La esposa escuchó todo. | ESPOSA: «¿Quién es esa mujer?» | — |
+| 50 | 51,8–53,0 | Medio, muchacho | Un pasajero lo graba todo con el celular. | MUCHACHO: «Esto se hace viral.» | Bip de grabar |
+| 51 | 53,0–54,2 | General, salón | Katie se baja por el hueco de la pared, despeinada. | KATIE: «Me voy a pie.» | Pasos en escombros |
+
+### Escena 10 · Viral (54,2–61,2 s)
+
+| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
+| --- | --- | --- | --- | --- | --- |
+| 52 | 54,2–55,6 | Noticiero | Presentadora con el video de Katie detrás. | PRESENTADORA: «Mujer insulta a humilde conductor.» | Cortina de noticias |
+| 53 | 55,6–56,6 | Pantalla de celular | Reel con 12 M de vistas. | Texto: «qué grosera», «pobre señor» | Notificaciones |
+| 54 | 56,6–57,6 | Pantalla de celular | Un TikTok baila con el grito de Katie como audio. | — | Remix del grito |
+| 55 | 57,6–58,8 | Supermercado | Todos voltean a mirar a Katie con un café nuevo. | SEÑORA: «¡Es ella!» | Silencio |
+| 56 | 58,8–60,0 | Noticiero | Entrevista al conductor (tú), de espaldas y con gafas. | CONDUCTOR: «Yo solo hago mi trabajo.» | — |
+| 57 | 60,0–61,2 | Primer plano, Katie | Katie en su sofá mira el noticiero; el ojo le tiembla. | — | Ojo que tiembla |
+
+### Escena 11 · Moraleja y bucle (61,2–65,6 s)
+
+| # | Tiempo | Plano | Acción | Diálogo / texto | Sonido |
+| --- | --- | --- | --- | --- | --- |
+| 58 | 61,2–64,0 | General, parada | A la mañana siguiente, el mismo bus aparece a lo lejos. | Texto: «Moraleja: no presiones el botón. El botón te presiona a ti.» | Motor lejano |
+| 59 | 64,0–64,8 | Primer plano, Katie | Cara «asustada»; aprieta el café. | — | — |
+| 60 | 64,8–65,6 | General, calle | Katie corre detrás del bus; empalma con la carrera exterior dentro del plano 1. | KATIE: «¡Espere!» | Pasos, motor |
 
 ## Notas de producción
 

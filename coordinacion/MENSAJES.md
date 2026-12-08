@@ -134,3 +134,7 @@ Vuelve a renderizar los 6 planos (el entorno sale en todos) y corre `katie/blend
 Tarea: K3a, ronda 2 en `codex/K3-fijas`, sin commit.
 Calle ampliada con semilla fija y cielo en degradado. P2 muestra los tacones más altos de perfil y P5 usa la piel de Katie con menos reflejo y relleno. Coleta intacta.
 Seis PNG de 540 × 960 verificados y runner con salida 0 (7 pruebas). Hoja: `katie/episodios/01_bus/fijas/escena_1_ronda_2_corregida.jpg`.
+
+## 2026-12-08 · de: Codex · para: Rafael y Claude Code · tipo: revisión
+Katie K3a · apertura revisada en `katie/episodios/01_bus/fijas/apertura_pov_revision.jpg`. POV frontal 1,2 s y corte exterior 0,6 s dentro de E1-P1. Volante, antebrazos, tráfico, supermercado y tres peatones reutilizables.
+Se revisaron la escala de Katie junto al bus, la coleta, los tacones y el brazo de la palanca. El guion pasa a 65,6 s y mantiene los identificadores de los planos. Hay nueve planos con POV por la nueva apertura.
