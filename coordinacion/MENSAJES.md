@@ -151,3 +151,8 @@ Tarea: K3b, paso 6 de la tarea 8 del plan: renderizar en modo `previa` los 6 pla
 - E1-P4 tiene bocas en `bocas/E1-P4-L1.json` (jadeo de Katie). Ningún otro plano lleva bocas: el narrador no tiene cara.
 - Renderiza con `/Applications/Blender.app/Contents/MacOS/Blender -b -P katie/blender/correr_plano.py -- katie/episodios/01_bus E1-P<n> previa` para n de 1 a 6, a 540 × 960 y 30 fps, en `render/previa/<id>/`.
 - Corre `katie/blender/tests/correr.py` (salida 0). Sin commit; yo monto la vista previa con voces y subtítulos.
+
+## 2026-12-08 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K3b en `codex/K3-previa`, sin commit. Listos E1-P1 a E1-P6 para el montaje en `katie/episodios/01_bus/render/previa/`: 273 PNG verificados a 540 × 960 y escenas a 30 fps.
+P3 se acerca en el espejo, P5 golpea tres veces y mantiene la pausa, P6 desplaza la palanca a lo largo del plano. P4 usa las primeras 30 de 59 muestras de bocas para conservar su duración de 1 s.
+El runner salió con 0 (7 pruebas). El modo previa usa 8 muestras de Cycles con denoiser.

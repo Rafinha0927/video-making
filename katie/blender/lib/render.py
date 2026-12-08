@@ -12,7 +12,7 @@ def render(modo, salida, frame=None):
     escena = bpy.context.scene
     escena.render.engine = "CYCLES"
     escena.cycles.device = "CPU"
-    escena.cycles.samples = 32
+    escena.cycles.samples = 32 if modo == "fija" else 8
     escena.cycles.use_denoising = True
     escena.render.resolution_x = 540
     escena.render.resolution_y = 960
@@ -32,5 +32,6 @@ def render(modo, salida, frame=None):
         bpy.ops.render.render(write_still=True)
     else:
         salida.mkdir(parents=True, exist_ok=True)
+        escena.render.use_persistent_data = True
         escena.render.filepath = str(salida / "####")
         bpy.ops.render.render(animation=True)

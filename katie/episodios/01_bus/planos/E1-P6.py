@@ -28,5 +28,5 @@ def construir(ctx):
            piel, 0.025, (0, 0, radians(-25)), palanca)
     manga = material("Manga conductor", "#526783")
     barra("Antebrazo desde el asiento", (.39,.38,.36), (.015,-.15,.53), .19, manga, palanca)
-    puesto["mover_palanca"](4, ctx["cuadros"] - 3)
+    puesto["mover_palanca"](1, ctx["cuadros"])
     camara("detalle", (-3.13, 2.03, 1.55), desde=(-2.22, 0.76, 2.38))

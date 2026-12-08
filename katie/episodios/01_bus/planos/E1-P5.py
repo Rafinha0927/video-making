@@ -29,7 +29,11 @@ def construir(ctx):
     bloque("Manga", (0.32, 0.30, 0.58), (0, -0.19, -0.56),
            crema, 0.06, (radians(-18), 0, 0), mano)
 
-    for inicio, contacto, retiro in ((1, 5, 10), (11, 15, 20), (21, 25, 30)):
+    intervalo = ctx["cuadros"] // 6
+    for golpe in range(3):
+        inicio = 1 + golpe * intervalo
+        contacto = inicio + intervalo // 2
+        retiro = inicio + intervalo - 1
         for cuadro, retroceso in ((inicio, 0.24), (contacto, 0), (retiro, 0.19)):
             mano.location.y = y - 0.14 - retroceso
             claves(mano, "location", cuadro)

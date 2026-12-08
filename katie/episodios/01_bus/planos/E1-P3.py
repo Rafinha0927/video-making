@@ -27,6 +27,6 @@ def construir(ctx):
     katie = crear_katie(abierta=True)
     katie.rotation_euler.z = atan2(-reflejo.x, reflejo.y)
     pivote_de(katie, "cuello").rotation_euler.x = radians(18)
-    lejos = Vector((punto.x + reflejo.x, punto.y + reflejo.y, 0.13))
+    lejos = Vector((punto.x + 1.4 * reflejo.x, punto.y + 1.4 * reflejo.y, 0.13))
     cerca = Vector((punto.x - reflejo.x, punto.y - reflejo.y, 0.13))
     correr(katie, 1, ctx["cuadros"], lejos, cerca)
