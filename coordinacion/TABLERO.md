@@ -5,7 +5,7 @@ Plan: `docs/superpowers/plans/2026-12-07-katie-historia01-fase1.md`. Diseño: `d
 
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
-| K0 | Librería de Blender (caras, personajes, movimientos, escenarios) | Codex | tomada | codex/K0-caras | K0a (caras) ahora; K0b–K0d cuando termine el render de Armero |
+| K0 | Librería de Blender (caras, personajes, movimientos, escenarios) | Codex | tomada | codex/K0-lib | K0a hecha (codex/K0-caras); K0b–K0d en curso |
 | K1 | Guion a planos.json | Claude Code | tomada | claude/katie-fase1 | Tarea 1 del plan |
 | K2 | Reparto de voces y bocas | Claude Code | tomada | claude/katie-fase1 | Bocas ahora; voces con aprobación de gasto |
 | K3 | Escena 1: fijas y vista previa | Codex + Claude Code | libre | – | Espera K0, K1 y K2, y el fin del render de Armero |
@@ -16,7 +16,7 @@ Plan: `docs/superpowers/plans/2026-12-07-katie-historia01-fase1.md`. Diseño: `d
 
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
-| A1 | Render maestro de Armero (1080 × 1920, 60 fps) | Rafael y Claude Code | libre | claude/T7-render-final | En el Mac de Rafael con GPU; ver `episodes/armero/README.md` |
+| A1 | Render maestro de Armero (1080 × 1920, 60 fps) | Rafael y Claude Code | hecha | claude/T7-render-final | En el Mac de Rafael con GPU; ver `episodes/armero/README.md` |
 | A2 | QA final, verificación histórica y licencias de Armero | Claude Code | libre | – | Espera A1 |
 | DH1 | Integrar el kit (`pipeline/`, `brand/`, `episodes/`) y la orquestación | Claude Code | en revisión | claude/orquestacion |  |
 | DH2 | Tiempos por palabra y generación de SRT (fase 2) | Claude Code | libre | – | Espera DH1 |
