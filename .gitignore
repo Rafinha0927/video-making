@@ -12,3 +12,7 @@ __pycache__/
 # Propuestas de marca con parecido a una persona real: solo locales hasta resolver derechos (ver brand/README.md)
 brand/propuestas/*.png
 .venv/
+
+# Katie: secuencias y vistas previas pesadas (fuera de git)
+katie/episodios/*/render/previa/
+katie/episodios/*/previa/

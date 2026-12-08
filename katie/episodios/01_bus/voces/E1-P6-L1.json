@@ -12,5 +12,22 @@
  "linea": "E1-P6-L1",
  "texto": "Le abres. Lentamente.",
  "desfase_s": 0.05,
- "duracion_s": 1.78
+ "duracion_s": 1.78,
+ "palabras": [
+  [
+   "Le",
+   0.081,
+   0.141
+  ],
+  [
+   "abres.",
+   0.2,
+   0.793
+  ],
+  [
+   "Lentamente.",
+   1.03,
+   1.78
+  ]
+ ]
 }

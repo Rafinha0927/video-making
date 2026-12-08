@@ -12,5 +12,27 @@
  "linea": "E1-P5-L1",
  "texto": "Golpea el vidrio. Suspiras.",
  "desfase_s": 0.1,
- "duracion_s": 1.92
+ "duracion_s": 1.92,
+ "palabras": [
+  [
+   "Golpea",
+   0.089,
+   0.385
+  ],
+  [
+   "el",
+   0.415,
+   0.444
+  ],
+  [
+   "vidrio.",
+   0.504,
+   0.919
+  ],
+  [
+   "Suspiras",
+   1.274,
+   1.92
+  ]
+ ]
 }

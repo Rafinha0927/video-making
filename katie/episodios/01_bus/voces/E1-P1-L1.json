@@ -12,5 +12,27 @@
  "linea": "E1-P1-L1",
  "texto": "Vas tarde. Como siempre.",
  "desfase_s": 0.3,
- "duracion_s": 1.97
+ "duracion_s": 1.97,
+ "palabras": [
+  [
+   "Vas",
+   0.0,
+   0.237
+  ],
+  [
+   "tarde.",
+   0.326,
+   0.8
+  ],
+  [
+   "Como",
+   1.007,
+   1.126
+  ],
+  [
+   "siempre",
+   1.185,
+   1.97
+  ]
+ ]
 }
