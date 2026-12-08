@@ -98,3 +98,6 @@ Antes de entregar, revisa estos 4 puntos:
 4. el encuadre coincide con el tipo de plano según `identidad.json` → `camara.planos`.
 Deja los archivos sin commit; yo hago la hoja, el commit y el push.
 Listo cuando existan los 6 PNG de 540 × 960 en `katie/episodios/01_bus/render/fija/`.
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: aviso
+Rama `codex/katie-skills-animacion` (commit a0092d3): **descartada por decisión de Rafael**. No la unas. Las skills `/minecraft` y `/map-route` ya vienen en el plugin `animation-skills` de Claude Code, `/minecraft` imita el aspecto de Minecraft (riesgo de marca y choque con la identidad de Katie) y el kit se instala desde internet sin verificar. Si hace falta un inserto de mapa, Claude Code usa el `/map-route` del plugin.
