@@ -27,13 +27,14 @@ def copia_con_cambio(tmp_path, guion, escena, plano, accion):
 def test_ids_tiempos_y_cuadros():
     p = cargar(G)
     assert len(p) == 60 and p[0]["id"] == "E1-P1" and p[5]["id"] == "E1-P6" and p[6]["id"] == "E2-P1"
-    assert [x["cuadros"] for x in p[:6]] == [54, 24, 30, 30, 30, 24]
-    assert p[5]["t1"] == 6.4 and sum(x["pov"] for x in p) == 9
+    assert [x["cuadros"] for x in p[:6]] == [54, 24, 51, 30, 60, 54]
+    assert p[5]["t1"] == 9.1 and sum(x["pov"] for x in p) == 9
 
 
 def test_texto_en_pantalla_no_es_voz():
     p = cargar(G)
-    assert p[0]["lineas"] == [] and p[0]["textos_pantalla"] == ["POV: eres el conductor y Katie quiere bajarse"]
+    assert [l["personaje"] for l in p[0]["lineas"]] == ["NARRADOR"]
+    assert p[0]["textos_pantalla"] == ["POV: eres el conductor y Katie quiere bajarse"]
 
 
 def test_acotacion_y_pitidos(tmp_path):
@@ -64,3 +65,11 @@ def test_dos_camaras_lentas_permitidas_tres_no(tmp_path):
     assert not [a for a in validar(cargar(G)) if "Cámara lenta" in a]
     g = guion_minimo(tmp_path, [lenta, [1.0, "Medio", "b", "—", "—"], lenta, [1.0, "Medio", "c", "—", "—"], lenta])
     assert [a for a in validar(cargar(g)) if "Cámara lenta" in a]
+
+
+def test_celda_con_texto_y_voz_separados_por_barra():
+    from planos import _lineas_y_textos
+    lineas, textos = _lineas_y_textos("Texto: «POV: eres el conductor» | NARRADOR (en off): «Vas tarde.»", "E1-P1")
+    assert textos == ["POV: eres el conductor"]
+    assert lineas == [{"id": "E1-P1-L1", "personaje": "NARRADOR", "acotacion": "en off",
+                       "texto_voz": "Vas tarde.", "pitidos": []}]

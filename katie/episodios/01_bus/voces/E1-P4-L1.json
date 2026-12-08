@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-08",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Natalia - Versatile (provisional, falta que Rafael elija)",
+ "voice_id": "zJtOCbdQjTZt7YZtkRDP",
+ "flow_id": "RQ8yjQPRZSN2m19Qo1rx",
+ "generation_id": "5udqc99c53r2ZnMskD4B",
+ "creditos_toma": 59,
+ "toma": "voces/fuente/katie_jadeo_natalia.mp3",
+ "proceso": "corte 1,90–3,86 s",
+ "linea": "E1-P4-L1",
+ "texto": "[jadeando] ¡Hah… hah… hah!",
+ "desfase_s": 0.0,
+ "duracion_s": 1.96
+}

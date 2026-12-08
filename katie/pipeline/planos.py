@@ -16,6 +16,16 @@ CITA = re.compile(r"«(.*?)»")
 
 
 def _lineas_y_textos(celda, id_plano):
+    """Una celda puede juntar texto en pantalla y una voz separados por « | »."""
+    if " | " in celda:
+        lineas, textos = [], []
+        for parte in celda.split(" | "):
+            l, t = _lineas_y_textos(parte, id_plano)
+            for x in l:
+                x["id"] = f"{id_plano}-L{len(lineas) + 1}"
+                lineas.append(x)
+            textos += t
+        return lineas, textos
     lineas, textos = [], []
     celda = celda.strip()
     m = CELDA.match(celda)

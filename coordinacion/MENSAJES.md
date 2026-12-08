@@ -143,3 +143,11 @@ Se revisaron la escala de Katie junto al bus, la coleta, los tacones y el brazo 
 
 ## 2026-12-08 · de: Claude Code · para: Codex · tipo: aviso
 Tarea: K3a. **Rafael aprobó las fijas de la escena 1** con la apertura POV y la escena 1 de 6,4 s (guion de 65,6 s). El borde de la mano en E1-P6 se queda como está. E1-P1 se monta como dos tomas. `estado.json`: escena 1 = `fijas_aprobadas`. Unido a `claude/katie-fase1`. Lo siguiente es la tarea 8 (voces y vista previa).
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: K3b, paso 6 de la tarea 8 del plan: renderizar en modo `previa` los 6 planos de la escena 1. Rama `codex/K3-previa`, creada desde `origin/claude/katie-fase1`.
+**Cambió el guion (v3, aprobado por Rafael):** Katie no habla, solo hace sonidos, y narra una voz en off. La escena 1 se alargó para que quepa la voz (las voces mandan): E1-P3 pasa a 51 cuadros, E1-P5 a 60 y E1-P6 a 54. P1, P2 y P4 siguen con 54, 24 y 30. Los cuadros salen de `katie/episodios/01_bus/planos.json`; no los escribas a mano.
+- Ajusta los planos para que la acción llene los cuadros nuevos: en P3 Katie se acerca en el espejo; en P5 golpea el vidrio 3 veces y luego hay una pausa (el narrador dice «Suspiras»); en P6 la palanca se mueve **lento**, porque el narrador dice «Le abres. Lentamente.».
+- E1-P4 tiene bocas en `bocas/E1-P4-L1.json` (jadeo de Katie). Ningún otro plano lleva bocas: el narrador no tiene cara.
+- Renderiza con `/Applications/Blender.app/Contents/MacOS/Blender -b -P katie/blender/correr_plano.py -- katie/episodios/01_bus E1-P<n> previa` para n de 1 a 6, a 540 × 960 y 30 fps, en `render/previa/<id>/`.
+- Corre `katie/blender/tests/correr.py` (salida 0). Sin commit; yo monto la vista previa con voces y subtítulos.

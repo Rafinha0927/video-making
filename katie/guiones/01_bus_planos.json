@@ -1,16 +1,16 @@
 {
   "titulo": "01 · Katie en el bus (guion v3)",
-  "duracion_objetivo_s": 65.6,
+  "duracion_objetivo_s": 68.3,
   "fps": 30,
   "nota": "Fuente de los tiempos. La tabla de 01_bus.md se genera con katie/guiones/tabla_planos.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido. v3: Katie solo hace sonidos; un narrador en off (Adam «3_fuerte») te habla en segunda persona, dicta tus acciones y tú obedeces ignorando a Katie.",
   "escenas": [
     {"nombre": "La carrera", "planos": [
-      [1.8, "POV frontal y general, calle", "0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso.", "Texto: «POV: eres el conductor y Katie quiere bajarse»", "Pasos, motor"],
-      [0.8, "Detalle, tacones", "Sus pies saltan un charco.", "NARRADOR (en off): «Vas tarde. Como siempre.»", "Chapoteo"],
-      [1.0, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "NARRADOR (en off): «Por el espejo, alguien corre.»", "—"],
+      [1.8, "POV frontal y general, calle", "0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso.", "Texto: «POV: eres el conductor y Katie quiere bajarse» | NARRADOR (en off): «Vas tarde. Como siempre.»", "Pasos, motor"],
+      [0.8, "Detalle, tacones", "Sus pies saltan un charco.", "—", "Chapoteo"],
+      [1.7, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "NARRADOR (en off): «Por el espejo, alguien corre.»", "—"],
       [1.0, "Primer plano, Katie", "Cara «apurada», sin aire.", "KATIE (sonido): «[jadeando] ¡Hah… hah… hah!»", "Jadeo"],
-      [1.0, "Detalle, puerta", "Katie golpea el vidrio con la palma.", "NARRADOR (en off): «Golpea el vidrio. Suspiras.»", "Golpes en el vidrio"],
-      [0.8, "Detalle, palanca", "La mano del conductor abre la puerta sin ganas.", "NARRADOR (en off): «Le abres. Lentamente.»", "Puertas neumáticas"]
+      [2.0, "Detalle, puerta", "Katie golpea el vidrio con la palma.", "NARRADOR (en off): «Golpea el vidrio. Suspiras.»", "Golpes en el vidrio"],
+      [1.8, "Detalle, palanca", "La mano del conductor abre la puerta sin ganas.", "NARRADOR (en off): «Le abres. Lentamente.»", "Puertas neumáticas"]
     ]},
     {"nombre": "El arranque", "planos": [
       [1.0, "Medio, puerta", "Katie sube con una sonrisa de alivio.", "KATIE (sonido): «[suspiro de alivio] Haaah…»", "—"],

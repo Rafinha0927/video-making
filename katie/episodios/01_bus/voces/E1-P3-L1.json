@@ -1,0 +1,16 @@
+{
+ "fecha": "2026-12-08",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Adam - Compelling",
+ "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+ "flow_id": "HtYQVXagWCQxQxzPOHHi",
+ "generation_id": "89JlvMYHF19O8mSwWeGI",
+ "creditos_toma": 110,
+ "toma": "voces/fuente/narrador_E1.mp3 (4 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por silencios",
+ "linea": "E1-P3-L1",
+ "texto": "Por el espejo, alguien corre.",
+ "desfase_s": 0.05,
+ "duracion_s": 1.68
+}
