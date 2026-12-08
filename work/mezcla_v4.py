@@ -35,7 +35,12 @@ CUES = [
 ]
 DUR = json.loads((R / "work/shots_v4.json").read_text())[-1]["b"] / 30
 
-ap = argparse.ArgumentParser(); ap.add_argument("--out", default=str(R / "out/corte_v4.mp4")); a = ap.parse_args()
+ap = argparse.ArgumentParser(); ap.add_argument("--out", default=str(R / "out/corte_v4.mp4"))
+ap.add_argument("--voz", default=str(a.voz), help="pista de voz (p. ej. la versión en inglés)")
+ap.add_argument("--srt", default=str(R / "work/subtitulos_v4.srt"))
+ap.add_argument("--pista", help="además, guarda la mezcla sola (voz + efectos) en este archivo .m4a")
+ap.add_argument("--sin-video", action="store_true", help="solo la pista de audio, sin montar el video")
+a = ap.parse_args()
 ins, fil = [], []
 for i, (n, t, d, rel, fi, fo, loop) in enumerate(CUES):
     if loop:
@@ -51,13 +56,21 @@ sfx = TMP / "sfx_eleven.wav"
 subprocess.run(["ffmpeg", "-y", *ins, "-filter_complex", ";".join(fil), "-map", "[sfx]", "-ar", "48000", str(sfx)],
                check=True, capture_output=True)
 
-srt = R / "work/subtitulos_v4.srt"
+srt = Path(a.srt)
 estilo = ("FontName=Inter Display,Bold=1,FontSize=13,PrimaryColour=&H00B6E3FF,OutlineColour=&H00141521,"
           "BorderStyle=1,Outline=1.6,Shadow=0,Alignment=2,MarginV=70")
-subprocess.run(["ffmpeg", "-y", "-i", str(TMP / "mudo.mp4"), "-i", str(R / "voice/voz_v4.mp3"), "-i", str(sfx),
+if not a.sin_video:
+  subprocess.run(["ffmpeg", "-y", "-i", str(TMP / "mudo.mp4"), "-i", str(a.voz), "-i", str(sfx),
                 "-filter_complex", "[1]aformat=sample_rates=48000:channel_layouts=stereo,apad[v];"
                 "[v][2]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5[a]",
                 "-map", "0:v", "-map", "[a]", "-vf", f"subtitles={srt}:force_style='{estilo}'",
                 "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-c:a", "aac", "-b:a", "160k",
                 "-t", f"{DUR:.3f}", a.out], check=True, capture_output=True)
-print("OK", a.out)
+if a.pista:
+    subprocess.run(["ffmpeg", "-y", "-i", str(a.voz), "-i", str(sfx), "-filter_complex",
+                    "[0]aformat=sample_rates=48000:channel_layouts=stereo,apad[v];"
+                    "[v][1]amix=inputs=2:normalize=0:duration=longest,loudnorm=I=-14:TP=-1.5[a]",
+                    "-map", "[a]", "-c:a", "aac", "-b:a", "192k", "-t", f"{DUR:.3f}", a.pista],
+                   check=True, capture_output=True)
+    print("OK", a.pista)
+print("OK", "solo pista" if a.sin_video else a.out)
