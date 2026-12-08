@@ -115,7 +115,14 @@
       "voice_id": "QAmlwgbPtjxpk7u98Qs9",
       "modelo": "eleven_v4",
       "proceso": "ffmpeg -af asetrate=44100*1.35,aresample=44100 (variante «3_fuerte»: +5 semitonos y 35 % más rápida)",
-      "aprobada": "2026-12-08"
+      "aprobada": "2026-12-08",
+      "entrega": "Rápida, sin pausas y en tono de comedia, nunca solemne: sin puntos suspensivos en el texto, etiquetas de v4 de tono juguetón y silencios internos recortados a 0,1 s como máximo."
+    },
+    "katie": {
+      "voz": "Renata - Playful and Sassy",
+      "voice_id": "IupJPZ6wOjAQMFANPnsX",
+      "modelo": "eleven_v4",
+      "uso": "Solo sonidos (gritos, jadeos, sorpresa, enojo). Elegida por Rafael el 2026-12-08."
     }
   },
   "reglas_de_contenido": [
