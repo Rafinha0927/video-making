@@ -1,9 +1,22 @@
 """Personajes articulados mediante pivotes y bloques rígidos."""
+import json
 from math import radians
 
 import bpy
 
 from . import IDENTIDAD, KATIE, bloque, material, pivote
+
+
+def leer_ficha(nombre):
+    return json.loads((KATIE / "personajes" / f"{nombre}.json").read_text())
+
+
+def crear_katie(emocion="apurada", abierta=False):
+    from .caras import aplicar_bocas
+
+    raiz = crear_personaje(leer_ficha("katie"), "katie")
+    aplicar_bocas(raiz, emocion, [abierta], 1)
+    return raiz
 
 
 def crear_personaje(ficha, nombre):
@@ -24,7 +37,8 @@ def crear_personaje(ficha, nombre):
         return bloque(f"{nombre}.{etiqueta}", tam, pos, mats[color], bevel, rot, padre)
 
     suela = 0.16
-    cintura = pz + suela
+    tacon = ficha.get("altura_tacon", 0)
+    cintura = pz + suela + tacon
     coronilla_torso = cintura + tz
     pieza("torso", (tx, ty, tz), (0, 0, cintura + tz / 2), "torso")
     pieza("franja", (tx + 0.01, ty + 0.01, 0.14),
@@ -35,6 +49,9 @@ def crear_personaje(ficha, nombre):
         pieza(f"pierna_{lado}", (px, py, pz), (0, 0, -pz / 2), "pantalon", cadera)
         pieza(f"zapato_{lado}", (px + 0.02, py + 0.08, suela),
               (0, -0.03, -pz - suela / 2), "zapatos", cadera)
+        if tacon:
+            pieza(f"tacon_{lado}", (0.16, 0.15, tacon),
+                  (0, 0.16, -pz - suela - tacon / 2), "zapatos", cadera, 0.02)
         hombro = pivote(f"{nombre}.hombro_{lado}",
                         (signo * (tx + ax) / 2, 0, coronilla_torso - 0.08), raiz)
         hombros[lado] = hombro
@@ -49,9 +66,11 @@ def crear_personaje(ficha, nombre):
     pieza("mechon", (0.38, 0.27, 0.24), (-0.26, -0.37, cz - 0.09),
           "pelo", cuello, rot=(0, radians(19), radians(-12)))
     if ficha["pelo"] == "coleta":
-        pieza("coleta", (0.43, 0.48, 0.74), (0, 0.54, cz - 0.18),
-              "pelo", cuello, rot=(radians(19), 0, 0))
-        pieza("liga", (0.31, 0.21, 0.19), (0, 0.46, cz + 0.12), "detalle", cuello)
+        pieza("liga", (0.31, 0.27, 0.18), (0.10, 0.30, cz + 0.13), "detalle", cuello)
+        pieza("coleta", (0.39, 0.40, 0.57), (0.12, 0.45, cz + 0.31),
+              "pelo", cuello, rot=(radians(-38), 0, 0))
+        pieza("punta_coleta", (0.30, 0.40, 0.34), (0.14, 0.73, cz + 0.39),
+              "pelo", cuello, rot=(radians(-68), 0, 0))
 
     if not ficha.get("sin_cara"):
         _crear_cara(nombre, cuello, (0, -cy / 2 - 0.006, cz * 0.47))

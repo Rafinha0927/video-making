@@ -9,7 +9,7 @@ LENTE_GENERAL, LENTE_PRIMER, LENTE_CAOS = (
 )
 
 
-def camara(tipo, objetivo, distancia=None):
+def camara(tipo, objetivo, distancia=None, *, desde=None):
     # Cada par fija la distancia de trabajo y la dirección desde el objetivo.
     encuadres = {
         "primer_plano": (9.7, (0, -1, 0.04)),
@@ -30,6 +30,8 @@ def camara(tipo, objetivo, distancia=None):
     obj.location = punto + Vector(direccion).normalized() * (
         distancia_base if distancia is None else distancia
     )
+    if desde is not None:
+        obj.location = desde
     obj.rotation_euler = (punto - obj.location).to_track_quat("-Z", "Y").to_euler()
     bpy.context.scene.camera = obj
     return obj
