@@ -19,6 +19,10 @@ Una frase que resuma la historia: quién quiere qué, qué se lo impide y cuánt
 
 **Personajes:** Katie, tú y los extras, con una línea cada uno: qué hacen y si reaccionan o no al caos.
 
+**Voces:** Katie no dice palabras, solo sonidos: `KATIE (sonido): «[furiosa] ¡Grrr!»`. La voz principal es el narrador en off, en segunda persona: `NARRADOR (en off): «Le abres. Lentamente.»`. Dicta tus acciones (tú obedeces) y comenta lo que pasa, sin narrar todo lo de Katie. El chiste es que ignoras o malinterpretas a Katie. Los extras hablan normal. Tú no tienes voz propia.
+
+**Comedia:** escribe y revisa con la skill `comedy-writing`: la palabra graciosa al final, la regla de tres en los malentendidos, callbacks entre el principio y el final, y ni una palabra de más. El narrador va a 1,35×, unas 2,6 palabras por segundo; si pasa de unas 120 palabras en 65 s, recorta.
+
 **Regla del humor:** qué tipo de golpe o chiste se permite en esta historia.
 
 ## Estructura (8 tiempos)

@@ -10,7 +10,7 @@ Katie es la protagonista de todas las historias del canal. Cambia de papel en ca
 | Color | Ámbar `#F5A400` en alguna prenda o accesorio; ningún otro personaje lo lleva en el mismo plano |
 | Pelo | Coleta alta de bloques, castaño oscuro, con un mechón que se suelta cuando pierde el control |
 | Accesorio fijo | Un café para llevar (o algo que lo reemplace según la historia) |
-| Voz | Una sola voz de ElevenLabs para todo el canal; rápida, expresiva, sube de tono cuando explota |
+| Voz | **No dice palabras.** Solo sonidos de ElevenLabs: gritos, jadeos, sorpresa, risas, gruñidos de enojo (los insultos se insinúan con pitidos). La voz principal del canal es el narrador en off (ver `identidad.json` → `sonido.narrador`) |
 | Personalidad | Dramática, impaciente, con muy buena intención y muy mala suerte |
 | Papel cómico | Es la única persona normal en un mundo absurdo: todos aceptan el caos menos ella |
 | Muletilla | "¿Es en serio?", una vez por video como máximo |
@@ -39,5 +39,5 @@ Neutra, feliz, apurada, asustada, furiosa, gritando, aturdida, ojo temblando. Ca
 
 ## Pendiente de definir
 
-- La voz exacta de ElevenLabs (elegir entre 3 pruebas con la misma frase).
+- La voz de ElevenLabs para los sonidos de Katie (gritos y jadeos).
 - El modelo 3D de Katie: hoy solo existe el personaje masculino de prueba (`katie/identidad/prueba_bloques_v1.jpg`).

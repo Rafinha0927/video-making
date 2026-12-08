@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "comedy-writing": {
+      "commit": "3a686ac9fec63ef5d390c9035dca85fcdbabb991",
+      "computedHash": "36754b9e3e42593f4fbbbcb1f29be29a942c1ea5da0326757fa8d71eee8e4525",
+      "skillPath": "plugins/domain-expertise/comedy-writing/skills/comedy-writing/SKILL.md",
+      "source": "fabioc-aloha/Alex_Skill_Mall",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

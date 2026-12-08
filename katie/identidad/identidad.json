@@ -106,13 +106,24 @@
     "texto_en_pantalla": "Título POV en los primeros 2 s, arriba al 15 % de la altura, en caja blanca con texto tinta."
   },
   "sonido": {
-    "voces": "ElevenLabs. Katie tiene una voz fija en todas las historias. Los extras usan voces distintas entre sí.",
+    "voces": "ElevenLabs. Katie no dice palabras: solo sonidos (gritos, jadeos, sorpresa, enojo), con una voz fija en todas las historias. Los extras hablan con voces distintas entre sí. El POV (tú) no tiene voz propia.",
     "censura": "Todo insulto se tapa con pitido de 1 kHz; nunca se oye la palabra.",
-    "efectos": "Exagerados y de caricatura: golpes, chirridos, ding, cámara lenta con música épica."
+    "efectos": "Exagerados y de caricatura: golpes, chirridos, ding, cámara lenta con música épica.",
+    "narrador": {
+      "rol": "Voz en off en segunda persona («tú»). Dicta las acciones del POV, que las ejecuta, y comenta lo que pasa alrededor; no narra todo lo que hacen Katie ni los demás. El humor nace de que el POV ignora o malinterpreta a Katie.",
+      "voz": "Adam - Compelling",
+      "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+      "modelo": "eleven_v4",
+      "proceso": "ffmpeg -af asetrate=44100*1.35,aresample=44100 (variante «3_fuerte»: +5 semitonos y 35 % más rápida)",
+      "aprobada": "2026-12-08"
+    }
   },
   "reglas_de_contenido": [
     "Toda violencia es de caricatura: nadie sangra ni queda herido; quedan despeinados, con polvo o con la ropa al revés.",
     "Nada sexual. La relación con Katie (novia, esposa) se muestra con humor cotidiano.",
     "El canal se publica como 'no hecho para niños'."
-  ]
+  ],
+  "guion": {
+    "comedia": "Los guiones se escriben y revisan con la skill comedy-writing (.claude/skills/comedy-writing): remate al final de la frase, regla de tres, callbacks y economía de palabras."
+  }
 }

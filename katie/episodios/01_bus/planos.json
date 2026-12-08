@@ -32,9 +32,17 @@
    "pov": false,
    "accion": "Sus pies saltan un charco.",
    "sonido": "Chapoteo",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E1-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Vas tarde. Como siempre.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "f6b508f1528228e567e421a70be18cd28114dde711ab3c1e2b2b5fef9c167005"
+   "hash": "d2dc82c5384ae805824320144d239d188066c83bcf326d168dd9c7ca4ce035bf"
   },
   {
    "id": "E1-P3",
@@ -51,14 +59,14 @@
    "lineas": [
     {
      "id": "E1-P3-L1",
-     "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Espere!",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Por el espejo, alguien corre.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "790b84515dae68de6ca25713b09a38a0b76a3ee868bf65278e988b50a3a57999"
+   "hash": "8eda113108db3f850122faee334ea71d57947e9e66b5363483ddcc777aadd0e9"
   },
   {
    "id": "E1-P4",
@@ -76,13 +84,13 @@
     {
      "id": "E1-P4-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Espere, espere!",
+     "acotacion": "sonido",
+     "texto_voz": "[jadeando] ¡Hah… hah… hah!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d0c854eec80334230d8c370a90982562ab38e37913999a285340a4a1b6504b64"
+   "hash": "d40dcd6c0054069324d5bed2bdd4d32f7b02c5f57f33c48edbf8794fa7b2ded5"
   },
   {
    "id": "E1-P5",
@@ -96,9 +104,17 @@
    "pov": false,
    "accion": "Katie golpea el vidrio con la palma.",
    "sonido": "Golpes en el vidrio",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E1-P5-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Golpea el vidrio. Suspiras.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "a5177be149be863e269d163a4f8f23e0bcab423e377a4e00c77ebba960acc313"
+   "hash": "7ffd54fcd44eab017848ce45d9336d19f1ba67c8b08dae6cc27761c4cc48d3f6"
   },
   {
    "id": "E1-P6",
@@ -112,9 +128,17 @@
    "pov": false,
    "accion": "La mano del conductor abre la puerta sin ganas.",
    "sonido": "Puertas neumáticas",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E1-P6-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Le abres. Lentamente.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "ea6370f105e23a6c742fdcb5e6de3bc56bcee192782460869a57405d4d1697a5"
+   "hash": "f3e7119e588bbfab0a34ddc1d3265616a367e115be8e48d1467e0ab722f89263"
   },
   {
    "id": "E2-P1",
@@ -132,13 +156,13 @@
     {
      "id": "E2-P1-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "Gracias…",
+     "acotacion": "sonido",
+     "texto_voz": "[suspiro de alivio] Haaah…",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "2f0276200f6ff11530fddafb5b8083335e4c734066cc3b0e67a44ed13344fcfd"
+   "hash": "602231af1d34bfd4e6ce5415a9b53c210acf6cf91a512be7ce2889b1f94e25b8"
   },
   {
    "id": "E2-P2",
@@ -152,9 +176,17 @@
    "pov": false,
    "accion": "El pie del conductor pisa a fondo.",
    "sonido": "Motor ruge",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E2-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Pisas a fondo.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "19cb1185a93a0b439aaa86920a78ffa94620807cea5ff0f0ee572444be926db0"
+   "hash": "fd180b42a57a7deadd109d753cccd5d66fa4c4ae57458c4d13fae03982514bdc"
   },
   {
    "id": "E2-P3",
@@ -184,9 +216,17 @@
    "pov": false,
    "accion": "El café cae entero sobre su blusa.",
    "sonido": "Salpicadura",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E2-P4-L1",
+     "personaje": "KATIE",
+     "acotacion": "sonido",
+     "texto_voz": "[grito ahogado] ¡Ah!",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "dbc53d130581328556204dbbb2290ba63295ab7a8e9cdc65cda5f895fd6c986b"
+   "hash": "13b361b91f28c54285c95a5dafac10c72932274dac15549859f4eb119f924aae"
   },
   {
    "id": "E2-P5",
@@ -203,14 +243,14 @@
    "lineas": [
     {
      "id": "E2-P5-L1",
-     "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "Mi café.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Huele a café. Se te antoja uno.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "794329308b2fda39bd8c0155249c57f2962ef4840ca1dbc97fb29de3ba63e6d1"
+   "hash": "701ce859b03baaadf023d7ce95ded69fb6e89542e16c7b7b77eb396033745f2d"
   },
   {
    "id": "E3-P1",
@@ -224,9 +264,17 @@
    "pov": false,
    "accion": "El bus pasa a toda velocidad; vuelan hojas y un sombrero.",
    "sonido": "Viento, Doppler",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E3-P1-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Vas a ciento veinte. Te sientes vivo.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "e3703072a47789cc6696a5de87d61a1d794cb0e7c37ef71ddb3646900e79da57"
+   "hash": "41227d6fa6c8319e450c7da083a07150521a358c4338e7a1f87c02dd13b4c195"
   },
   {
    "id": "E3-P2",
@@ -300,13 +348,13 @@
     {
      "id": "E3-P5-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¿Esto es legal?",
+     "acotacion": "sonido",
+     "texto_voz": "[gritando contra el viento] ¡Aaaaah!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d1fb7a0f154bf9f6d386da23d847ad12d904e8410d955491e2b70147d3b93cc5"
+   "hash": "a4dc7fec1bacac5c220551d1ff1c0253c124a3c1592536b441387d368613b9d8"
   },
   {
    "id": "E3-P6",
@@ -318,11 +366,19 @@
    "cuadros": 30,
    "tipo": "Detalle, velocímetro",
    "pov": false,
-   "accion": "La aguja pasa de 120 a 180.",
-   "sonido": "Pitido del tablero",
-   "lineas": [],
+   "accion": "La aguja pasa de 120 a 180; tu mano sube el volumen de la radio.",
+   "sonido": "Pitido del tablero, música a todo volumen",
+   "lineas": [
+    {
+     "id": "E3-P6-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Ciento ochenta. Pones tu canción favorita.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "043333fa67847fe6a60dde5032efb5b8c313be6944f0ef3ebf32a3af202d3202"
+   "hash": "ccf7d96e9c2e0f04eef123e74247a1cbd88d0f78aef8e29914a380158ed239b1"
   },
   {
    "id": "E4-P1",
@@ -340,13 +396,13 @@
     {
      "id": "E4-P1-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Mi parada!",
+     "acotacion": "sonido",
+     "texto_voz": "[emocionada] ¡Ah!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d99b994951a728fbbb88cdabd5beecbe2f2538b94582d8af72a0241593d7a28e"
+   "hash": "569fc3295fd8f9e01bb24dd5aeb00b8fe13842de59ec343c2b223bef550a7d4e"
   },
   {
    "id": "E4-P2",
@@ -376,9 +432,17 @@
    "pov": false,
    "accion": "Se enciende «PARADA SOLICITADA».",
    "sonido": "Ding",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E4-P3-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Suena un ding. Qué canción tan rara.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "050b9888f458cafda75d6c57b1e76040886c69cd7340c9b396fc6190cc022eb6"
+   "hash": "919c17e081167f39b78eb33162bb2c68013871e5481f83577af32741ae659407"
   },
   {
    "id": "E4-P4",
@@ -392,9 +456,17 @@
    "pov": true,
    "accion": "Suena el celular: «Amor ❤️» con la foto de la esposa.",
    "sonido": "Tono de llamada",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E4-P4-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Te llama tu esposa. Contestas, claro.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "8e145fcf201ad47d162d92c5344c3be887eb7f1e87e5e4fc6fad4889bf503c03"
+   "hash": "f09eb8ca100eea0ed51096c538ca27c071dd20f77703fe8bd909d1937e77c144"
   },
   {
    "id": "E4-P5",
@@ -460,13 +532,13 @@
     {
      "id": "E5-P2-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Señor, ahí!",
+     "acotacion": "sonido",
+     "texto_voz": "[carraspea] ¡Ejem! ¡EJEM!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "56623fa1818b755c075e5963dfed92aa2b717f131f54bc80071657361daf8dd4"
+   "hash": "8ea71560d8d7688b5711aa45417d0a576b089bde42080f8e0fe2affbd022c86d"
   },
   {
    "id": "E5-P3",
@@ -500,13 +572,21 @@
    "t0": 26.6,
    "t1": 27.6,
    "cuadros": 30,
-   "tipo": "Detalle, letrero",
+   "tipo": "Detalle, radio y letrero",
    "pov": false,
-   "accion": "La luz de parada parpadea más rápido.",
-   "sonido": "Ding, ding",
-   "lineas": [],
+   "accion": "Tu mano cambia la emisora mientras la luz de parada parpadea más rápido.",
+   "sonido": "Cambio de emisora, ding, ding",
+   "lineas": [
+    {
+     "id": "E5-P4-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Le cambias la música, por si es eso.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "ebdc61d4628ed0d53a4e96047e8a75d5a0c9c110c7ecd5b9ffd7b32379274bbf"
+   "hash": "4a63056d8c9b043fee994ab56a43525b53970df64dc0bff7b76efd0d648a6808"
   },
   {
    "id": "E5-P5",
@@ -548,13 +628,13 @@
     {
      "id": "E5-P6-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡SEÑOR, MI PARADA!",
+     "acotacion": "sonido",
+     "texto_voz": "[furiosa] ¡Grrrr… AAAH!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "a604b53bd46862bea01aae1c2bc0369f21cee404c238900c85b9c0675caf8b31"
+   "hash": "56bfe888277c7a16729e32670c91a6d68c910904a3ddd31d77fca2db965d7ede"
   },
   {
    "id": "E6-P1",
@@ -566,11 +646,19 @@
    "cuadros": 30,
    "tipo": "General exterior",
    "pov": false,
-   "accion": "El bus pasa la parada como un rayo.",
-   "sonido": "Doppler",
-   "lineas": [],
+   "accion": "El bus pasa la parada como un rayo, con todas las ventanas abriéndose de golpe.",
+   "sonido": "Doppler, ventanas",
+   "lineas": [
+    {
+     "id": "E6-P1-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Abres las ventanas. Le ofreces un chicle a la abuela.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "d5d8ad722440f52642401e8f3ceffa5705ea233b3d1b150eaa89247312eaa2b4"
+   "hash": "d52d394fd92461f15b1994fb80f2c3ec7a2429cdc113f8b7826d530b125d1622"
   },
   {
    "id": "E6-P2",
@@ -588,13 +676,13 @@
     {
      "id": "E6-P2-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Noooo!",
+     "acotacion": "sonido",
+     "texto_voz": "[lamento] ¡Aaaaay!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "cbe23c097034005421aaef5dd635d5d4a4ee85790cbd0148ad9d573b6d259f83"
+   "hash": "d3896e3a10d638a41133fc4818819849ba1101a61d47f57b66774a20f411f218"
   },
   {
    "id": "E6-P3",
@@ -632,9 +720,17 @@
    "pov": true,
    "accion": "Un carro familiar cruza enfrente.",
    "sonido": "Bocina",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E6-P4-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Un carro. Tú tienes vía.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "ea7e3be9aabd5d71bcd218ae9add34e772533ad48f78b101793d93138af778e7"
+   "hash": "0c9af3f59f2b209364ca6a6b8ff39226f5dee86be138a39a3e75576a9e947187"
   },
   {
    "id": "E6-P5",
@@ -692,13 +788,13 @@
     {
      "id": "E6-P7-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¿¡NO VIO ESO!?",
+     "acotacion": "sonido",
+     "texto_voz": "[incrédula] ¿¡Eeeh!?",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "daa50cf0f3d960af78438d15a6465d97559402d818e33890f9a0fa147e29e8cd"
+   "hash": "b1768c4cda4c026601defa3344ac07e9296a5f42893359d8647d40d04f5e960b"
   },
   {
    "id": "E7-P1",
@@ -736,9 +832,17 @@
    "pov": false,
    "accion": "El pie frena en seco.",
    "sonido": "Chirrido",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E7-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Frenas.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "04414d282a4e92be9b7729d8eb9816834acc034503b288db6ac823e037429b47"
+   "hash": "728adf33f0f7a52b929096c450dcbbd53a54756e49045b1e29b6898c6044c8d9"
   },
   {
    "id": "E7-P3",
@@ -756,13 +860,13 @@
     {
      "id": "E7-P3-L1",
      "personaje": "KATIE",
-     "acotacion": "lento",
-     "texto_voz": "Nooooo…",
+     "acotacion": "sonido lento",
+     "texto_voz": "Aaaaaah…",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "976fb817ec5309aa85eacd73d8bc43789c5fc828804f572a20eae96ad4e1c0f3"
+   "hash": "b03cad11d18c6b6824da7a5c9b24f7e9543f07028e3a5eb668c241aa6e1437d7"
   },
   {
    "id": "E7-P4",
@@ -806,11 +910,19 @@
    "cuadros": 36,
    "tipo": "Primer plano, Katie",
    "pov": false,
-   "accion": "Katie estampada contra el parabrisas, cara aplastada.",
-   "sonido": "Golpe seco",
-   "lineas": [],
+   "accion": "Katie estampada contra el parabrisas, cara aplastada; tus limpiaparabrisas le pasan por encima.",
+   "sonido": "Golpe seco, limpiaparabrisas",
+   "lineas": [
+    {
+     "id": "E7-P6-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Algo golpea el vidrio. Prendes los limpiaparabrisas.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "60b9b9f0b06cf4c8be17633c7092e25bfaa380e90a1b5c9c8ed66b2c9e122f7c"
+   "hash": "6b9e503f8dec6a51944ce6dee43d2fc848078569835ca858289a4f3db6c72a3c"
   },
   {
    "id": "E8-P1",
@@ -824,9 +936,17 @@
    "pov": false,
    "accion": "El bus no termina de frenar y atraviesa la pared de un colegio.",
    "sonido": "Ladrillos",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E8-P1-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Frenas… más o menos.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "8379f3114d296ec5a953591a92e69d1cdce52d2f4ae65c9f5bcf87b17fceee02"
+   "hash": "c9e5061d7e070799ddbc0b34e8da930b200ab25c1b75661fe0f2d49cae215c53"
   },
   {
    "id": "E8-P2",
@@ -912,9 +1032,17 @@
    "pov": true,
    "accion": "Katie se despega del vidrio y te mira.",
    "sonido": "Ventosa",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E9-P1-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Una mujer te mira. Le sonríes.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "c14d4e8e6de94e40f0c94a36be1f06b989d07bb911d186c8b208b8e7b6ecb690"
+   "hash": "5bd79075e2fec541a5b4a54a7d0bd879400eda93b1b6d91f21f90852485ebcdd"
   },
   {
    "id": "E9-P2",
@@ -932,22 +1060,22 @@
     {
      "id": "E9-P2-L1",
      "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Usted es un … …! ¡Solo quería BAJARME!",
+     "acotacion": "sonido",
+     "texto_voz": "[gritando, furiosa] ¡… …! ¡AAAARGH!",
      "pitidos": [
       [
-       13,
-       14
+       21,
+       22
       ],
       [
-       15,
-       16
+       23,
+       24
       ]
      ]
     }
    ],
    "textos_pantalla": [],
-   "hash": "fc27e00667e7e0fdbd8369d7e028abe3916911126b238a10ea2903941007a6c0"
+   "hash": "5bdedf3fcf38eaf244d1547da737385222591831f379b5a7aa29462acdede3f2"
   },
   {
    "id": "E9-P3",
@@ -1012,14 +1140,14 @@
    "lineas": [
     {
      "id": "E9-P5-L1",
-     "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "Me voy a pie.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Alguien se baja. Seguro era la abuela.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "999afbaeef95cba5b699f386d089fa3f97bc6d2f750a768fcedab751aef47877"
+   "hash": "4833a53aa22e9ed2ca06f4b60a0acdfbee838ceb1f44fea484b1056492bc691e"
   },
   {
    "id": "E10-P1",
@@ -1119,14 +1247,14 @@
    "lineas": [
     {
      "id": "E10-P5-L1",
-     "personaje": "CONDUCTOR",
-     "acotacion": null,
-     "texto_voz": "Yo solo hago mi trabajo.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Te entrevistan. Eres un héroe.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "0f8b02760e19cf402367067b86c3bdaadd7ae6b8330ff5c119df5626a019e1f3"
+   "hash": "637a0f26562480e1775c639b1d1ec12e3da99e5f0a9ef2133662e756ff0bc857"
   },
   {
    "id": "E10-P6",
@@ -1174,9 +1302,17 @@
    "pov": false,
    "accion": "Cara «asustada»; aprieta el café.",
    "sonido": "—",
-   "lineas": [],
+   "lineas": [
+    {
+     "id": "E11-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Se te antoja un café.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "7fd07720f0b3470afb82173348ba7cb52b08229a7d3a7598c13131a549f4ae8b"
+   "hash": "f7e31e59564001799a77fa11452f58e51412fa77fd9d04b928f41f1282399059"
   },
   {
    "id": "E11-P3",
@@ -1193,14 +1329,14 @@
    "lineas": [
     {
      "id": "E11-P3-L1",
-     "personaje": "KATIE",
-     "acotacion": null,
-     "texto_voz": "¡Espere!",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Vas tarde. Como siempre.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "2fe33c895c25150ced98fa5f0ab60043c5c42eccab79fbe404b7814bfe0bd2f4"
+   "hash": "90f73061cdf2bd32c50368bb6cce64bee23a040e043f73ab2d5d385eac1fb4ae"
   }
  ]
 }
