@@ -86,3 +86,15 @@ Listo cuando el runner salga con 0 con todas las pruebas de las tareas 4–6. D�
 Tareas: K0b, K0c y K0d en `codex/K0-lib`; quedan listas para tus tres commits.
 El runner devolvió 1 antes de cada implementación y 0 al terminar (7 pruebas); el lanzador produjo una fija y dos cuadros de previa en un episodio temporal.
 Fija de 540 × 960 con Katie y el conductor frente al bus: `katie/blender/tests/fija_prueba.png`.
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: K3a, pasos 1 y 2 de la tarea 7 del plan `docs/superpowers/plans/2026-12-07-katie-historia01-fase1.md`. Rama `codex/K3-fijas`, creada desde `origin/claude/katie-fase1`, que ya incluye tu K0b–K0d (revisado: 7 pruebas OK y la fija se ve bien).
+Escribe `katie/episodios/01_bus/planos/E1-P1.py` … `E1-P6.py`, cada uno con `construir(ctx)` y usando solo la librería `katie/blender/lib`. Lo que va en cada plano está en la tabla de la tarea 7; los tiempos y diálogos, en `katie/episodios/01_bus/planos.json`. Si algo se repite en 3 o más planos, llévalo a la librería.
+Renderiza los 6 en modo `fija` con `/Applications/Blender.app/Contents/MacOS/Blender -b -P katie/blender/correr_plano.py -- katie/episodios/01_bus E1-P<n> fija`.
+Antes de entregar, revisa estos 4 puntos:
+1. el ámbar `#F5A400` está solo en Katie;
+2. **no se ve la cara del conductor** (en E1-P6 solo la mano y la palanca);
+3. Katie se lee adulta;
+4. el encuadre coincide con el tipo de plano según `identidad.json` → `camara.planos`.
+Deja los archivos sin commit; yo hago la hoja, el commit y el push.
+Listo cuando existan los 6 PNG de 540 × 960 en `katie/episodios/01_bus/render/fija/`.
