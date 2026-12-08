@@ -22,7 +22,7 @@
   - Imágenes fijas: 540 × 960 y 32 muestras.
   - Vista previa: 540 × 960 a 30 fps.
   - El render final no entra en esta fase.
-- Cuadros de un plano = `round(segundos × 30)`. La escena 1 son 6 planos con 36, 24, 30, 30, 30 y 24 cuadros (174 en total).
+- Cuadros de un plano = `round(segundos × 30)`. La escena 1 son 6 planos con 54, 24, 30, 30, 30 y 24 cuadros (192 en total, 6,4 s). E1-P1 lleva un corte interno (POV frontal 0–1,2 s y exterior 1,2–1,8 s): en el montaje se trata como dos tomas (decisión de Rafael, 2026-12-08).
 - Colores, medidas, caras, cámara y subtítulos: **solo** de `katie/identidad/identidad.json`. No se inventan valores.
 - Katie: ámbar `#F5A400` en alguna prenda; ningún otro personaje lo lleva en el mismo plano. Coleta alta de bloques castaño oscuro, café para llevar, adulta (unos 25 años).
 - Bloques rígidos: nada se deforma; todo el movimiento sale de girar pivotes y cambiar la cara.
@@ -72,7 +72,7 @@ def test_ids_tiempos_y_cuadros():
     p = cargar(G)
     assert len(p) == 60 and p[0]["id"] == "E1-P1" and p[5]["id"] == "E1-P6" and p[6]["id"] == "E2-P1"
     assert [x["cuadros"] for x in p[:6]] == [36, 24, 30, 30, 30, 24]
-    assert p[5]["t1"] == 5.8 and sum(x["pov"] for x in p) == 8
+    assert p[5]["t1"] == 6.4 and sum(x["pov"] for x in p) == 9
 def test_texto_en_pantalla_no_es_voz():
     p = cargar(G)
     assert p[0]["lineas"] == [] and p[0]["textos_pantalla"] == ["POV: eres el conductor y Katie quiere bajarse"]
@@ -292,7 +292,7 @@ class T(unittest.TestCase):
   - Luego, `.venv/bin/python katie/pipeline/bocas.py` para cada línea.
 - [ ] **Paso 4: escribir las pruebas (que deben fallar):**
 ```python
-def test_duracion_escena_1(): assert abs(montar(EP, 1, out) - 5.8) < 0.04
+def test_duracion_escena_1(): assert abs(montar(EP, 1, out) - 6.4) < 0.04
 def test_voz_larga_no_se_recorta(tmp_path):  # una voz de 1,5 s en un plano de 0,8 s sigue sonando en el plano siguiente
     assert rms_entre(out, 0.9, 1.4) > -40
 ```

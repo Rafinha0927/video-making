@@ -17,12 +17,16 @@ def main():
     parser.add_argument("episodio", type=Path)
     parser.add_argument("id_plano")
     parser.add_argument("modo", choices=("fija", "previa"))
+    parser.add_argument("--cuadro", type=int, help="Cuadro local para la fija")
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     episodio = args.episodio.resolve()
     planos = json.loads((episodio / "planos.json").read_text())["planos"]
     plano = next((p for p in planos if p["id"] == args.id_plano), None)
     if plano is None:
         parser.error(f"Plano ausente en planos.json: {args.id_plano}")
+
+    if args.cuadro is not None and (args.modo != "fija" or not 1 <= args.cuadro <= plano["cuadros"]):
+        parser.error("--cuadro debe estar dentro del plano y solo se admite en modo fija")
 
     fps = IDENTIDAD["formato"]["fps"]
     bocas = {}
@@ -42,7 +46,7 @@ def main():
     spec.loader.exec_module(modulo)
     modulo.construir(ctx)
     salida = episodio / "render" / args.modo / args.id_plano
-    render(args.modo, salida / "fija.png" if args.modo == "fija" else salida)
+    render(args.modo, salida / "fija.png" if args.modo == "fija" else salida, frame=args.cuadro)
 
 
 if __name__ == "__main__":

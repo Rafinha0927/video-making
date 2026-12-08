@@ -2,8 +2,15 @@
  "episodio": "01_bus",
  "escenas": {
   "1": {
-   "estado": "pendiente",
-   "planos_aprobados": []
+   "estado": "fijas_aprobadas",
+   "planos_aprobados": [
+    "E1-P1",
+    "E1-P2",
+    "E1-P3",
+    "E1-P4",
+    "E1-P5",
+    "E1-P6"
+   ]
   },
   "2": {
    "estado": "pendiente",

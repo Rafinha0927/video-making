@@ -2,6 +2,7 @@
   "proporciones": "adulto",
   "colores": {"piel": "#E9B98C", "pelo": "#493126", "torso": "#FFE3B6", "detalle": "#F5A400", "pantalon": "#4F5D7A"},
   "pelo": "coleta",
+  "altura_tacon": 0.23,
   "accesorios": ["cafe", "bolso"],
   "ropa": {"zapatos": "#211514"}
 }

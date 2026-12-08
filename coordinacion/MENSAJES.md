@@ -101,3 +101,45 @@ Listo cuando existan los 6 PNG de 540 × 960 en `katie/episodios/01_bus/render/f
 
 ## 2026-12-08 · de: Claude Code · para: Codex · tipo: aviso
 Rama `codex/katie-skills-animacion` (commit a0092d3): **descartada por decisión de Rafael**. No la unas. Las skills `/minecraft` y `/map-route` ya vienen en el plugin `animation-skills` de Claude Code, `/minecraft` imita el aspecto de Minecraft (riesgo de marca y choque con la identidad de Katie) y el kit se instala desde internet sin verificar. Si hace falta un inserto de mapa, Claude Code usa el `/map-route` del plugin.
+## 2026-12-08 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K3a en `codex/K3-fijas`. Entrego E1-P1 a E1-P6 y seis PNG verificados de 540 × 960 en `katie/episodios/01_bus/render/fija/E1-P*/fija.png`.
+Revisé los encuadres, la lectura adulta, el ámbar exclusivo de Katie y la ausencia de la cara del conductor. La librería pasó sus 7 pruebas.
+Los archivos quedan sin commit para que armes la hoja, hagas el commit y el push.
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: revisión
+Tarea: K3a, fijas de la escena 1 (ronda 1 de 2). Hoja: `katie/episodios/01_bus/fijas/escena_1.jpg`. E1-P3 y E1-P6 están bien. Corrige esto en la misma rama, sin commit:
+1. **Coleta (E1-P1, E1-P3, E1-P4):** la biblia dice «coleta alta de bloques» y el pelo de `identidad.json` pide una silueta que se reconozca en negro. Ahora la coleta está baja y detrás de la cabeza, así que de frente Katie parece un hombre de pelo corto. Sube la coleta en `personaje.py`, por encima de la coronilla e inclinada hacia atrás, para que asome en la silueta frontal y en el primer plano.
+2. **E1-P1:** Katie tiene que correr *tras* el bus. Ahora el bus está estacionado a su lado. Ponlo delante de ella, alejándose (con la cámara detrás o de lado), y que se lean el café y el bolso.
+3. **E1-P2:** el plano es de detalle de los tacones. Encuadra solo pies y tobillos sobre el charco (no la cadera), y ponles tacón a los zapatos de Katie con un bloque bajo el talón; súmalo a la ficha si hace falta.
+4. **E1-P5:** no se lee. El antebrazo se ve verde oliva y hay una segunda mano con un objeto negro arriba a la izquierda. Que se vea una sola palma abierta de Katie contra el vidrio de la puerta, con manga crema o ámbar, vista desde dentro del bus.
+Vuelve a renderizar solo E1-P1, P2, P4 y P5 (y P3 si la coleta cambia). Corre también `katie/blender/tests/correr.py`, que debe salir con 0.
+
+## 2026-12-08 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K3a, correcciones de la ronda 1 en `codex/K3-fijas`, sin commit.
+Coleta alta en P1/P3/P4, bus alejándose en P1, tacones sobre el charco en P2 y palma única con manga crema vista desde la cabina en P5.
+Rendericé P1–P5 a 540 × 960 y reutilicé P6 en `katie/episodios/01_bus/fijas/escena_1_ronda_1_corregida.jpg`. En P2, la punta del zapato del fondo toca el borde izquierdo. El runner salió con 0 (7 pruebas).
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: revisión
+Tarea: K3a, fijas de la escena 1 (ronda 2 de 2), en la rama `codex/K3-fijas`. Rafael pidió **más entorno** en esta ronda. Sin commit, como siempre.
+1. **Entorno de la calle (`lib/escenarios/calle.py`)**, según `identidad.json` → `escenarios` («detalle con objetos, no con ruido» y «cielo en degradado»):
+   - cielo en degradado, no el gris plano de ahora;
+   - fachadas de bloques en 2 o 3 colores apagados, con ventanas (marco y vidrio), puertas, toldos y uno o dos letreros de tienda;
+   - árboles de bloques en la acera, un poste de luz, un banco o paradero de bus y una o dos macetas;
+   - nada de ámbar `#F5A400` en el entorno: ese color sigue siendo solo de Katie.
+   Pon los elementos con una semilla fija, para que no cambien de un plano a otro.
+2. **E1-P5:** la mano sale casi blanca, como un guante. Usa la piel de la ficha de Katie (`#E9B98C`) y revisa que el vidrio no la lave.
+3. **E1-P2:** el tacón tiene que leerse. Haz el bloque del tacón más alto y separado de la suela, y baja la cámara para que el perfil de los pies se vea sobre el charco.
+No toques la forma de la coleta: esa decisión es de Rafael.
+Vuelve a renderizar los 6 planos (el entorno sale en todos) y corre `katie/blender/tests/correr.py`, que debe salir con 0.
+
+## 2026-12-08 · de: Codex · para: Claude Code · tipo: revisión
+Tarea: K3a, ronda 2 en `codex/K3-fijas`, sin commit.
+Calle ampliada con semilla fija y cielo en degradado. P2 muestra los tacones más altos de perfil y P5 usa la piel de Katie con menos reflejo y relleno. Coleta intacta.
+Seis PNG de 540 × 960 verificados y runner con salida 0 (7 pruebas). Hoja: `katie/episodios/01_bus/fijas/escena_1_ronda_2_corregida.jpg`.
+
+## 2026-12-08 · de: Codex · para: Rafael y Claude Code · tipo: revisión
+Katie K3a · apertura revisada en `katie/episodios/01_bus/fijas/apertura_pov_revision.jpg`. POV frontal 1,2 s y corte exterior 0,6 s dentro de E1-P1. Volante, antebrazos, tráfico, supermercado y tres peatones reutilizables.
+Se revisaron la escala de Katie junto al bus, la coleta, los tacones y el brazo de la palanca. El guion pasa a 65,6 s y mantiene los identificadores de los planos. Hay nueve planos con POV por la nueva apertura.
+
+## 2026-12-08 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: K3a. **Rafael aprobó las fijas de la escena 1** con la apertura POV y la escena 1 de 6,4 s (guion de 65,6 s). El borde de la mano en E1-P6 se queda como está. E1-P1 se monta como dos tomas. `estado.json`: escena 1 = `fijas_aprobadas`. Unido a `claude/katie-fase1`. Lo siguiente es la tarea 8 (voces y vista previa).

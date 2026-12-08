@@ -1,11 +1,11 @@
 {
   "titulo": "01 · Katie en el bus (guion v2.1)",
-  "duracion_objetivo_s": 65,
+  "duracion_objetivo_s": 65.6,
   "fps": 30,
   "nota": "Fuente de los tiempos. La tabla de 01_bus.md se genera con katie/guiones/tabla_planos.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido.",
   "escenas": [
     {"nombre": "La carrera", "planos": [
-      [1.2, "General, calle", "Katie corre detrás del bus con un café y el bolso rebotando.", "Texto: «POV: eres el conductor y Katie quiere bajarse»", "Pasos, motor"],
+      [1.8, "POV frontal y general, calle", "0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso.", "Texto: «POV: eres el conductor y Katie quiere bajarse»", "Pasos, motor"],
       [0.8, "Detalle, tacones", "Sus pies saltan un charco.", "—", "Chapoteo"],
       [1.0, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "KATIE: «¡Espere!»", "—"],
       [1.0, "Primer plano, Katie", "Cara «apurada», sin aire.", "KATIE: «¡Espere, espere!»", "Jadeo"],
@@ -84,7 +84,7 @@
     {"nombre": "Moraleja y bucle", "planos": [
       [2.8, "General, parada", "A la mañana siguiente, el mismo bus aparece a lo lejos.", "Texto: «Moraleja: no presiones el botón. El botón te presiona a ti.»", "Motor lejano"],
       [0.8, "Primer plano, Katie", "Cara «asustada»; aprieta el café.", "—", "—"],
-      [0.8, "General, calle", "Katie corre detrás del bus; empalma con el plano 1.", "KATIE: «¡Espere!»", "Pasos, motor"]
+      [0.8, "General, calle", "Katie corre detrás del bus; empalma con la carrera exterior dentro del plano 1.", "KATIE: «¡Espere!»", "Pasos, motor"]
     ]}
   ]
 }
