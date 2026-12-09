@@ -55,8 +55,8 @@
  },
  "creditos": {
   "presupuesto": null,
-  "gastado": 0
+  "gastado": 1576
  },
  "guion": "V4 (katie/guiones/01_bus_v4.md), 73,7 s",
- "voces": "pendientes: la escena 1 cambió de texto en el V4; hay que regenerarlas con la autorización de Rafael"
+ "voces": "V4 generadas (flow BtteZltSQ0le7IlC3xku, 1.576 créditos). Falta bajarlas y cortarlas en el Mac: bash katie/pipeline/bajar_voces_v4.sh"
 }
