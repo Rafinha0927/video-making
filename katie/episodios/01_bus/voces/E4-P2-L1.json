@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Ernesto - Mischievous and Witty",
+ "voice_id": "MS8Qo3Hvu9TAfl6zv8lS",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "DfTN22kHVliZ1EBdHM92",
+ "creditos_toma": 270,
+ "toma": "voces/fuente/conductor_V4.mp3 (7 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + atempo 1.25",
+ "linea": "E4-P2-L1",
+ "texto": "¡Qué calor!",
+ "desfase_s": 0.074,
+ "duracion_s": 0.992,
+ "palabras": [
+  [
+   "¡Qué",
+   0.032,
+   0.224
+  ],
+  [
+   "calor!",
+   0.288,
+   0.896
+  ]
+ ]
+}

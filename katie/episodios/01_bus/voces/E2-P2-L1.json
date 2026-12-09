@@ -1,0 +1,38 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Ernesto - Mischievous and Witty",
+ "voice_id": "MS8Qo3Hvu9TAfl6zv8lS",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "DfTN22kHVliZ1EBdHM92",
+ "creditos_toma": 270,
+ "toma": "voces/fuente/conductor_V4.mp3 (7 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo",
+ "linea": "E2-P2-L1",
+ "texto": "¡Buenos días, mi amor!",
+ "desfase_s": 0.05,
+ "duracion_s": 1.44,
+ "palabras": [
+  [
+   "¡Buenos",
+   0.04,
+   0.36
+  ],
+  [
+   "días,",
+   0.4,
+   0.72
+  ],
+  [
+   "mi",
+   0.76,
+   0.84
+  ],
+  [
+   "amor!",
+   0.92,
+   1.32
+  ]
+ ]
+}

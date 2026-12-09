@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Bobby - Funny, Cute & High-Pitched",
+ "voice_id": "AMBVcbDUrtlxvHXHb36e",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "qoGZ4QNlVwjO65T10JCL",
+ "creditos_toma": 44,
+ "toma": "voces/fuente/hijo_V4.mp3 (1 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + atempo 1.25 + filtro teléfono 300–3400 Hz",
+ "linea": "E8-P1-L1",
+ "texto": "¡Papá, llego tarde!",
+ "desfase_s": 0.038,
+ "duracion_s": 1.632,
+ "palabras": [
+  [
+   "¡Papá,",
+   0.032,
+   0.544
+  ],
+  [
+   "llego",
+   0.672,
+   0.928
+  ],
+  [
+   "tarde!",
+   0.992,
+   1.632
+  ]
+ ]
+}

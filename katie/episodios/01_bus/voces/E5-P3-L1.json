@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Ernesto - Mischievous and Witty",
+ "voice_id": "MS8Qo3Hvu9TAfl6zv8lS",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "DfTN22kHVliZ1EBdHM92",
+ "creditos_toma": 270,
+ "toma": "voces/fuente/conductor_V4.mp3 (7 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo",
+ "linea": "E5-P3-L1",
+ "texto": "¿Quieres un chicle?",
+ "desfase_s": 0.1,
+ "duracion_s": 0.92,
+ "palabras": [
+  [
+   "¿Quieres",
+   0.04,
+   0.28
+  ],
+  [
+   "un",
+   0.32,
+   0.36
+  ],
+  [
+   "chicle?",
+   0.44,
+   0.8
+  ]
+ ]
+}

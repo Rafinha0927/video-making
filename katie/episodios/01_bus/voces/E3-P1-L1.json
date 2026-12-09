@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Adam - Compelling",
+ "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
+ "linea": "E3-P1-L1",
+ "texto": "Ves tu parada.",
+ "desfase_s": 0.1,
+ "duracion_s": 0.883,
+ "palabras": [
+  [
+   "Ves",
+   0.04,
+   0.17
+  ],
+  [
+   "tu",
+   0.2,
+   0.23
+  ],
+  [
+   "parada.",
+   0.289,
+   0.763
+  ]
+ ]
+}

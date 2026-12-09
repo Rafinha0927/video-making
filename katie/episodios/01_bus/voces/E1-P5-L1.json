@@ -1,38 +1,43 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "modelo": "eleven_v4",
  "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
  "voz": "Adam - Compelling",
  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
- "flow_id": "HtYQVXagWCQxQxzPOHHi",
- "generation_id": "89JlvMYHF19O8mSwWeGI",
- "creditos_toma": 110,
- "toma": "voces/fuente/narrador_E1.mp3 (4 líneas en una sola llamada)",
- "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por silencios",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E1-P5-L1",
- "texto": "Golpea el vidrio. Suspiras.",
+ "texto": "Le pides amablemente que pare.",
  "desfase_s": 0.1,
- "duracion_s": 1.92,
+ "duracion_s": 1.641,
  "palabras": [
   [
-   "Golpea",
-   0.089,
-   0.385
+   "Le",
+   0.04,
+   0.099
   ],
   [
-   "el",
-   0.415,
-   0.444
+   "pides",
+   0.159,
+   0.396
   ],
   [
-   "vidrio.",
-   0.504,
-   0.919
+   "amablemente",
+   0.455,
+   1.107
   ],
   [
-   "Suspiras",
-   1.274,
-   1.92
+   "que",
+   1.136,
+   1.166
+  ],
+  [
+   "pare.",
+   1.225,
+   1.521
   ]
  ]
 }

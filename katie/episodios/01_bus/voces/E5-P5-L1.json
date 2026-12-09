@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Adam - Compelling",
+ "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
+ "linea": "E5-P5-L1",
+ "texto": "Pero encuentras ayuda.",
+ "desfase_s": 0.022,
+ "duracion_s": 1.268,
+ "palabras": [
+  [
+   "Pero",
+   0.04,
+   0.111
+  ],
+  [
+   "encuentras",
+   0.17,
+   0.585
+  ],
+  [
+   "ayuda.",
+   0.644,
+   1.148
+  ]
+ ]
+}

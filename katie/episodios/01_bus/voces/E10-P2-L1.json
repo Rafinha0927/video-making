@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "JosePlan - Warm, Clear",
+ "voice_id": "U7gtAPRc1sw2h98tq3fp",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "LXShGmJnkj8E8FdNrgZf",
+ "creditos_toma": 116,
+ "toma": "voces/fuente/presentador_V4.mp3 (2 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + atempo 1.25",
+ "linea": "E10-P2-L1",
+ "texto": "Pasajera agrede a conductor.",
+ "desfase_s": 0.1,
+ "duracion_s": 1.76,
+ "palabras": [
+  [
+   "anchor,",
+   0.026,
+   0.038
+  ],
+  [
+   "Pasajera",
+   0.064,
+   0.576
+  ],
+  [
+   "agrede",
+   0.64,
+   0.96
+  ],
+  [
+   "a",
+   0.992,
+   1.024
+  ],
+  [
+   "conductor.",
+   1.088,
+   1.664
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Luisa - Warm and Chatty",
+ "voice_id": "POJBxjPicK4yyU5Yv2Vu",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "VJ1XsPJwSwSrY8ybMcV8",
+ "creditos_toma": 24,
+ "toma": "voces/fuente/esposa_V4.mp3 (1 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + atempo 1.2 + filtro teléfono 300–3400 Hz",
+ "linea": "E2-P3-L1",
+ "texto": "Hola, gordito.",
+ "desfase_s": 0.037,
+ "duracion_s": 1.433,
+ "palabras": [
+  [
+   "Hola,",
+   0.033,
+   0.4
+  ],
+  [
+   "gordito.",
+   0.433,
+   1.433
+  ]
+ ]
+}

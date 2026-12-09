@@ -1,0 +1,38 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Renata - Playful and Sassy",
+ "voice_id": "IupJPZ6wOjAQMFANPnsX",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "vraI559RdUkagkasyx7T",
+ "creditos_toma": 245,
+ "toma": "voces/fuente/katie_V4.mp3 (7 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + pitido 1 kHz",
+ "linea": "E9-P4-L1",
+ "texto": "¡… …! ¡AAAH!",
+ "desfase_s": 0.083,
+ "duracion_s": 2.707,
+ "palabras": [
+  [
+   "¡Grrr,",
+   0.04,
+   0.627
+  ],
+  [
+   "bah,",
+   0.707,
+   1.147
+  ],
+  [
+   "bah!",
+   1.187,
+   1.787
+  ],
+  [
+   "¡AAAH!",
+   1.987,
+   2.587
+  ]
+ ]
+}

@@ -1,33 +1,28 @@
 {
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "modelo": "eleven_v4",
  "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
  "voz": "Adam - Compelling",
  "voice_id": "QAmlwgbPtjxpk7u98Qs9",
- "flow_id": "HtYQVXagWCQxQxzPOHHi",
- "generation_id": "89JlvMYHF19O8mSwWeGI",
- "creditos_toma": 110,
- "toma": "voces/fuente/narrador_E1.mp3 (4 líneas en una sola llamada)",
- "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por silencios",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E1-P6-L1",
- "texto": "Le abres. Lentamente.",
- "desfase_s": 0.05,
- "duracion_s": 1.78,
+ "texto": "Servicio exprés.",
+ "desfase_s": 0.1,
+ "duracion_s": 0.99,
  "palabras": [
   [
-   "Le",
-   0.081,
-   0.141
+   "Servicio",
+   0.04,
+   0.336
   ],
   [
-   "abres.",
-   0.2,
-   0.793
-  ],
-  [
-   "Lentamente.",
-   1.03,
-   1.78
+   "exprés.",
+   0.425,
+   0.87
   ]
  ]
 }

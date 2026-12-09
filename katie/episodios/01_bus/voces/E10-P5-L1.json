@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "JosePlan - Warm, Clear",
+ "voice_id": "U7gtAPRc1sw2h98tq3fp",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "LXShGmJnkj8E8FdNrgZf",
+ "creditos_toma": 116,
+ "toma": "voces/fuente/presentador_V4.mp3 (2 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo + atempo 1.25",
+ "linea": "E10-P5-L1",
+ "texto": "Por su admirable paciencia.",
+ "desfase_s": 0.029,
+ "duracion_s": 1.741,
+ "palabras": [
+  [
+   "anchor,",
+   0.032,
+   0.045
+  ],
+  [
+   "Por",
+   0.077,
+   0.205
+  ],
+  [
+   "su",
+   0.269,
+   0.333
+  ],
+  [
+   "admirable",
+   0.429,
+   0.909
+  ],
+  [
+   "paciencia.",
+   0.941,
+   1.741
+  ]
+ ]
+}

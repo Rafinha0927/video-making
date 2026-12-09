@@ -1,0 +1,33 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Adam - Compelling",
+ "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
+ "linea": "E10-P1-L1",
+ "texto": "Te vuelves famosa.",
+ "desfase_s": 0.1,
+ "duracion_s": 0.982,
+ "palabras": [
+  [
+   "Te",
+   0.04,
+   0.064
+  ],
+  [
+   "vuelves",
+   0.093,
+   0.36
+  ],
+  [
+   "famosa.",
+   0.39,
+   0.893
+  ]
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Adam - Compelling",
+ "voice_id": "QAmlwgbPtjxpk7u98Qs9",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "AwC1mBtMqOQseiYT5UxP",
+ "creditos_toma": 798,
+ "toma": "voces/fuente/narrador_V4.mp3 (28 líneas en una sola llamada)",
+ "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
+ "linea": "E10-P4-L1",
+ "texto": "Y él recibe un premio.",
+ "desfase_s": 0.1,
+ "duracion_s": 1.344,
+ "palabras": [
+  [
+   "Y",
+   0.04,
+   0.099
+  ],
+  [
+   "él",
+   0.159,
+   0.277
+  ],
+  [
+   "recibe",
+   0.455,
+   0.751
+  ],
+  [
+   "un",
+   0.81,
+   0.87
+  ],
+  [
+   "premio.",
+   0.929,
+   1.403
+  ]
+ ]
+}

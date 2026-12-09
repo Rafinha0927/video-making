@@ -1,0 +1,28 @@
+{
+ "fecha": "2026-12-09",
+ "modelo": "eleven_v4",
+ "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
+ "voz": "Marco - Casual",
+ "voice_id": "A7TuibgLteBabhe9uZ5g",
+ "flow_id": "BtteZltSQ0le7IlC3xku",
+ "generation_id": "Brahsfrjipdcjoj7kQfe",
+ "creditos_toma": 79,
+ "toma": "voces/fuente/supervisor_V4.mp3 (2 líneas en una sola llamada)",
+ "proceso": "corte por marcas de tiempo",
+ "linea": "E8-P7-L1",
+ "texto": "Llegada puntual.",
+ "desfase_s": 0.041,
+ "duracion_s": 1.229,
+ "palabras": [
+  [
+   "Llegada",
+   0.04,
+   0.269
+  ],
+  [
+   "puntual.",
+   0.349,
+   1.229
+  ]
+ ]
+}
