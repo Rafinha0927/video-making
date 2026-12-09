@@ -11,23 +11,23 @@
  "proceso": "corte por marcas de tiempo",
  "linea": "E7-P5-L1",
  "texto": "Dejen su like.",
- "desfase_s": 0.017,
- "duracion_s": 1.173,
+ "desfase_s": 0.0,
+ "duracion_s": 1.233,
  "palabras": [
   [
    "Dejen",
-   0.04,
-   0.36
+   0.1,
+   0.42
   ],
   [
    "su",
-   0.44,
-   0.52
+   0.5,
+   0.58
   ],
   [
    "like.",
-   0.6,
-   1.053
+   0.66,
+   1.113
   ]
  ]
 }

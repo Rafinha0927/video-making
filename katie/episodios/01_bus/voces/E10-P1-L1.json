@@ -12,22 +12,22 @@
  "linea": "E10-P1-L1",
  "texto": "Te vuelves famosa.",
  "desfase_s": 0.1,
- "duracion_s": 0.982,
+ "duracion_s": 1.022,
  "palabras": [
   [
    "Te",
-   0.04,
-   0.064
+   0.08,
+   0.104
   ],
   [
    "vuelves",
-   0.093,
-   0.36
+   0.133,
+   0.4
   ],
   [
    "famosa.",
-   0.39,
-   0.893
+   0.43,
+   0.933
   ]
  ]
 }

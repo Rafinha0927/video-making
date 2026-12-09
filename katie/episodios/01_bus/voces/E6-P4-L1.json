@@ -11,28 +11,28 @@
  "proceso": "corte por marcas de tiempo + atempo 1.25",
  "linea": "E6-P4-L1",
  "texto": "Excelente manejo del tiempo.",
- "desfase_s": 0.1,
- "duracion_s": 1.664,
+ "desfase_s": 0.078,
+ "duracion_s": 1.688,
  "palabras": [
   [
    "Excelente",
-   0.032,
-   0.608
+   0.056,
+   0.632
   ],
   [
    "manejo",
-   0.672,
-   0.992
+   0.696,
+   1.016
   ],
   [
    "del",
-   1.056,
-   1.12
+   1.08,
+   1.144
   ],
   [
    "tiempo.",
-   1.184,
-   1.568
+   1.208,
+   1.592
   ]
  ]
 }

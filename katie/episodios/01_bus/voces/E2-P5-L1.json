@@ -12,22 +12,22 @@
  "linea": "E2-P5-L1",
  "texto": "Te sientas tranquilamente.",
  "desfase_s": 0.0,
- "duracion_s": 1.298,
+ "duracion_s": 1.328,
  "palabras": [
   [
    "Te",
-   0.04,
-   0.052
+   0.07,
+   0.082
   ],
   [
    "sientas",
-   0.111,
-   0.407
+   0.141,
+   0.437
   ],
   [
    "tranquilamente.",
-   0.467,
-   1.178
+   0.497,
+   1.208
   ]
  ]
 }

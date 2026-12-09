@@ -12,22 +12,22 @@
  "linea": "E3-P4-L1",
  "texto": "Pierdes tu parada.",
  "desfase_s": 0.1,
- "duracion_s": 1.061,
+ "duracion_s": 1.091,
  "palabras": [
   [
    "Pierdes",
-   0.04,
-   0.289
+   0.07,
+   0.319
   ],
   [
    "tu",
-   0.348,
-   0.407
+   0.378,
+   0.437
   ],
   [
    "parada.",
-   0.467,
-   0.941
+   0.497,
+   0.971
   ]
  ]
 }

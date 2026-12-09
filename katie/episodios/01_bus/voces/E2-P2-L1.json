@@ -11,28 +11,28 @@
  "proceso": "corte por marcas de tiempo",
  "linea": "E2-P2-L1",
  "texto": "¡Buenos días, mi amor!",
- "desfase_s": 0.05,
- "duracion_s": 1.44,
+ "desfase_s": 0.02,
+ "duracion_s": 1.47,
  "palabras": [
   [
    "¡Buenos",
-   0.04,
-   0.36
+   0.07,
+   0.39
   ],
   [
    "días,",
-   0.4,
-   0.72
+   0.43,
+   0.75
   ],
   [
    "mi",
-   0.76,
-   0.84
+   0.79,
+   0.87
   ],
   [
    "amor!",
-   0.92,
-   1.32
+   0.95,
+   1.35
   ]
  ]
 }

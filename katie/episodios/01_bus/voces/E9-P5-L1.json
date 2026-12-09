@@ -12,17 +12,17 @@
  "linea": "E9-P5-L1",
  "texto": "Muy profesional.",
  "desfase_s": 0.1,
- "duracion_s": 0.976,
+ "duracion_s": 1.056,
  "palabras": [
   [
    "Muy",
-   0.04,
-   0.159
+   0.12,
+   0.239
   ],
   [
    "profesional.",
-   0.218,
-   0.87
+   0.298,
+   0.95
   ]
  ]
 }

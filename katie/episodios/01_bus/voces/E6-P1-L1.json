@@ -12,22 +12,22 @@
  "linea": "E6-P1-L1",
  "texto": "Es el supervisor.",
  "desfase_s": 0.1,
- "duracion_s": 0.924,
+ "duracion_s": 0.994,
  "palabras": [
   [
    "Es",
-   0.04,
-   0.064
+   0.11,
+   0.134
   ],
   [
    "el",
-   0.093,
-   0.123
+   0.163,
+   0.193
   ],
   [
    "supervisor.",
-   0.182,
-   0.804
+   0.252,
+   0.874
   ]
  ]
 }

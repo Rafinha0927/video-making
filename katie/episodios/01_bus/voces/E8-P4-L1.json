@@ -12,27 +12,27 @@
  "linea": "E8-P4-L1",
  "texto": "Viajas en primera clase.",
  "desfase_s": 0.1,
- "duracion_s": 1.299,
+ "duracion_s": 1.349,
  "palabras": [
   [
    "Viajas",
-   0.04,
-   0.336
+   0.09,
+   0.386
   ],
   [
    "en",
-   0.366,
-   0.396
+   0.416,
+   0.446
   ],
   [
    "primera",
-   0.455,
-   0.692
+   0.505,
+   0.742
   ],
   [
    "clase.",
-   0.751,
-   1.196
+   0.801,
+   1.246
   ]
  ]
 }

@@ -11,23 +11,23 @@
  "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E3-P2-L1",
  "texto": "Presionas el botón.",
- "desfase_s": 0.035,
- "duracion_s": 1.033,
+ "desfase_s": 0.0,
+ "duracion_s": 1.153,
  "palabras": [
   [
    "Presionas",
-   0.04,
-   0.313
+   0.16,
+   0.433
   ],
   [
    "el",
-   0.372,
-   0.431
+   0.492,
+   0.551
   ],
   [
    "botón.",
-   0.52,
-   0.935
+   0.64,
+   1.055
   ]
  ]
 }

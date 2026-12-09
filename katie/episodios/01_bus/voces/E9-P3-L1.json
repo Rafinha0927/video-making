@@ -11,28 +11,28 @@
  "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E9-P3-L1",
  "texto": "Presentas una queja formal.",
- "desfase_s": 0.1,
- "duracion_s": 1.299,
+ "desfase_s": 0.0,
+ "duracion_s": 1.519,
  "palabras": [
   [
    "Presentas",
-   0.04,
-   0.218
+   0.26,
+   0.438
   ],
   [
    "una",
-   0.277,
-   0.396
+   0.497,
+   0.616
   ],
   [
    "queja",
-   0.455,
-   0.633
+   0.675,
+   0.853
   ],
   [
    "formal.",
-   0.692,
-   1.196
+   0.912,
+   1.416
   ]
  ]
 }

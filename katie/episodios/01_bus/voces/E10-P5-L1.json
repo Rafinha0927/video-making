@@ -11,33 +11,33 @@
  "proceso": "corte por marcas de tiempo + atempo 1.25",
  "linea": "E10-P5-L1",
  "texto": "Por su admirable paciencia.",
- "desfase_s": 0.029,
- "duracion_s": 1.741,
+ "desfase_s": 0.005,
+ "duracion_s": 1.765,
  "palabras": [
   [
    "anchor,",
-   0.032,
-   0.045
+   0.056,
+   0.069
   ],
   [
    "Por",
-   0.077,
-   0.205
+   0.101,
+   0.229
   ],
   [
    "su",
-   0.269,
-   0.333
+   0.293,
+   0.357
   ],
   [
    "admirable",
-   0.429,
-   0.909
+   0.453,
+   0.933
   ],
   [
    "paciencia.",
-   0.941,
-   1.741
+   0.965,
+   1.765
   ]
  ]
 }

@@ -12,22 +12,22 @@
  "linea": "E7-P1-L1",
  "texto": "Y descubres algo.",
  "desfase_s": 0.1,
- "duracion_s": 1.003,
+ "duracion_s": 1.033,
  "palabras": [
   [
    "Y",
-   0.04,
-   0.07
+   0.07,
+   0.1
   ],
   [
    "descubres",
-   0.099,
-   0.455
+   0.129,
+   0.485
   ],
   [
    "algo.",
-   0.514,
-   0.899
+   0.544,
+   0.929
   ]
  ]
 }

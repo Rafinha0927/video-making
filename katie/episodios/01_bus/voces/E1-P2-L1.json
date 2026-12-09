@@ -12,12 +12,12 @@
  "linea": "E1-P2-L1",
  "texto": "Atajo.",
  "desfase_s": 0.1,
- "duracion_s": 0.492,
+ "duracion_s": 0.582,
  "palabras": [
   [
    "Atajo.",
-   0.04,
-   0.372
+   0.13,
+   0.462
   ]
  ]
 }

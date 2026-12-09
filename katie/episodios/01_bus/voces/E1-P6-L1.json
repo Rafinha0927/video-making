@@ -12,17 +12,17 @@
  "linea": "E1-P6-L1",
  "texto": "Servicio exprés.",
  "desfase_s": 0.1,
- "duracion_s": 0.99,
+ "duracion_s": 1.02,
  "palabras": [
   [
    "Servicio",
-   0.04,
-   0.336
+   0.07,
+   0.366
   ],
   [
    "exprés.",
-   0.425,
-   0.87
+   0.455,
+   0.9
   ]
  ]
 }

@@ -11,18 +11,18 @@
  "proceso": "corte por marcas de tiempo",
  "linea": "E8-P7-L1",
  "texto": "Llegada puntual.",
- "desfase_s": 0.041,
- "duracion_s": 1.229,
+ "desfase_s": 0.0,
+ "duracion_s": 1.439,
  "palabras": [
   [
    "Llegada",
-   0.04,
-   0.269
+   0.25,
+   0.479
   ],
   [
    "puntual.",
-   0.349,
-   1.229
+   0.559,
+   1.439
   ]
  ]
 }

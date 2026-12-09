@@ -11,13 +11,13 @@
  "proceso": "corte por marcas de tiempo + pitido 1 kHz",
  "linea": "E10-P7-L1",
  "texto": "¡…!",
- "desfase_s": 0.014,
- "duracion_s": 0.776,
+ "desfase_s": 0.0,
+ "duracion_s": 0.856,
  "palabras": [
   [
    "¡Argh!",
-   0.04,
-   0.856
+   0.12,
+   0.936
   ]
  ]
 }

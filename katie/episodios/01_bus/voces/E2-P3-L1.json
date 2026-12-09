@@ -11,18 +11,18 @@
  "proceso": "corte por marcas de tiempo + atempo 1.2 + filtro teléfono 300–3400 Hz",
  "linea": "E2-P3-L1",
  "texto": "Hola, gordito.",
- "desfase_s": 0.037,
- "duracion_s": 1.433,
+ "desfase_s": 0.012,
+ "duracion_s": 1.458,
  "palabras": [
   [
    "Hola,",
-   0.033,
-   0.4
+   0.058,
+   0.425
   ],
   [
    "gordito.",
-   0.433,
-   1.433
+   0.458,
+   1.458
   ]
  ]
 }

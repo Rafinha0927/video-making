@@ -11,23 +11,23 @@
  "proceso": "corte por marcas de tiempo",
  "linea": "E8-P2-L1",
  "texto": "¡Ya voy, campeón!",
- "desfase_s": 0.03,
- "duracion_s": 1.16,
+ "desfase_s": 0.0,
+ "duracion_s": 1.2,
  "palabras": [
   [
    "¡Ya",
-   0.04,
-   0.2
+   0.08,
+   0.24
   ],
   [
    "voy,",
-   0.32,
-   0.48
+   0.36,
+   0.52
   ],
   [
    "campeón!",
-   0.52,
-   1.04
+   0.56,
+   1.08
   ]
  ]
 }

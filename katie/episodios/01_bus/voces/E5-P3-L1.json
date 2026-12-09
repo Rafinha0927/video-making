@@ -12,22 +12,22 @@
  "linea": "E5-P3-L1",
  "texto": "¿Quieres un chicle?",
  "desfase_s": 0.1,
- "duracion_s": 0.92,
+ "duracion_s": 0.95,
  "palabras": [
   [
    "¿Quieres",
-   0.04,
-   0.28
+   0.07,
+   0.31
   ],
   [
    "un",
-   0.32,
-   0.36
+   0.35,
+   0.39
   ],
   [
    "chicle?",
-   0.44,
-   0.8
+   0.47,
+   0.83
   ]
  ]
 }

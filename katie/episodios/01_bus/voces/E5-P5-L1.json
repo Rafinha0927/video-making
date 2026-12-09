@@ -11,23 +11,23 @@
  "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E5-P5-L1",
  "texto": "Pero encuentras ayuda.",
- "desfase_s": 0.022,
- "duracion_s": 1.268,
+ "desfase_s": 0.0,
+ "duracion_s": 1.298,
  "palabras": [
   [
    "Pero",
-   0.04,
-   0.111
+   0.07,
+   0.141
   ],
   [
    "encuentras",
-   0.17,
-   0.585
+   0.2,
+   0.615
   ],
   [
    "ayuda.",
-   0.644,
-   1.148
+   0.674,
+   1.178
   ]
  ]
 }

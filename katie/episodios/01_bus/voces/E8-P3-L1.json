@@ -12,22 +12,22 @@
  "linea": "E8-P3-L1",
  "texto": "Cambio de ruta.",
  "desfase_s": 0.1,
- "duracion_s": 0.896,
+ "duracion_s": 0.926,
  "palabras": [
   [
    "Cambio",
-   0.04,
-   0.23
+   0.07,
+   0.26
   ],
   [
    "de",
-   0.259,
-   0.289
+   0.289,
+   0.319
   ],
   [
    "ruta.",
-   0.348,
-   0.793
+   0.378,
+   0.823
   ]
  ]
 }

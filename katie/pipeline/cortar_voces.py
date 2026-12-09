@@ -43,6 +43,19 @@ def _escribir(muestras, ruta, telefono=False, atempo=1.0):
                     "-c:a", "libmp3lame", "-b:a", "192k", ruta], input=muestras.astype(np.float32).tobytes(), check=True)
 
 
+def _silencio_antes(audio, t, tope, ventana=0.01, umbral=0.02):
+    """Primer instante en o antes de t (hasta tope, y como mucho 0,3 s atrás) cuya ventana está en silencio."""
+    pico = float(np.abs(audio).max()) or 1.0
+    paso = int(ventana * SR)
+    s = int(t * SR)
+    limite = max(int(tope * SR), s - int(0.3 * SR))
+    while s - paso >= limite:
+        if np.abs(audio[s - paso:s]).max() < umbral * pico:
+            return max(s / SR - 0.03, tope)  # 30 ms de aire antes del ataque
+        s -= paso
+    return max(limite, 0) / SR
+
+
 def grupos(palabras):
     """Palabras habladas agrupadas por pausas; las marcas [..] no son palabras."""
     out, actual = [], []
@@ -73,7 +86,10 @@ def procesar(dir_ep, ruta_tomas):
         if len(gs) != len(t["lineas"]):
             raise SystemExit(f"{t['archivo']}: {len(gs)} grupos para {len(t['lineas'])} líneas")
         for i, (lid, g) in enumerate(zip(t["lineas"], gs)):
-            ini = max(0.0, g[0][1] / tasa - MARGEN_IN)
+            # Las marcas de ElevenLabs a veces llegan tarde al inicio: retrocede hasta un punto en silencio,
+            # sin pasar del final de la línea anterior.
+            tope = (gs[i - 1][-1][2] / tasa + 0.02) if i else 0.0
+            ini = _silencio_antes(audio, max(tope, g[0][1] / tasa - MARGEN_IN), tope)
             fin = g[-1][2] / tasa + MARGEN_OUT
             if i + 1 < len(gs):
                 fin = min(fin, (g[-1][2] + gs[i + 1][0][1]) / 2 / tasa)
@@ -82,8 +98,13 @@ def procesar(dir_ep, ruta_tomas):
             for a, b in t.get("pitidos", {}).get(lid, []):
                 s0 = max(0, int((a / tasa - ini) * SR)); s1 = min(len(trozo), int((b / tasa - ini) * SR))
                 tt = np.arange(s1 - s0) / SR
-                trozo[s0:s1] = 0.35 * np.sin(2 * np.pi * 1000 * tt)
+                pit = 0.35 * np.sin(2 * np.pi * 1000 * tt)
+                r = min(len(pit) // 2, int(0.005 * SR))
+                if r:
+                    pit[:r] *= np.linspace(0, 1, r); pit[-r:] *= np.linspace(1, 0, r)
+                trozo[s0:s1] = pit
             n = min(len(trozo), int(0.01 * SR))
+            trozo[:n] *= np.linspace(0, 1, n)
             trozo[-n:] *= np.linspace(1, 0, n)
             mp3 = os.path.join(dir_voces, f"{lid}.mp3")
             at = t.get("atempo", {}).get(lid, 1.0)

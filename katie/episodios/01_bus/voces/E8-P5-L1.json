@@ -11,13 +11,13 @@
  "proceso": "corte por marcas de tiempo",
  "linea": "E8-P5-L1",
  "texto": "¡AAAAAH!",
- "desfase_s": 0.1,
- "duracion_s": 1.0,
+ "desfase_s": 0.0,
+ "duracion_s": 1.21,
  "palabras": [
   [
    "¡AAAAAH!",
-   0.04,
-   0.88
+   0.25,
+   1.09
   ]
  ]
 }

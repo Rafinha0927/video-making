@@ -11,23 +11,23 @@
  "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E2-P4-L1",
  "texto": "No era contigo.",
- "desfase_s": 0.1,
- "duracion_s": 0.982,
+ "desfase_s": 0.04,
+ "duracion_s": 1.042,
  "palabras": [
   [
    "No",
-   0.04,
-   0.099
+   0.1,
+   0.159
   ],
   [
    "era",
-   0.159,
-   0.277
+   0.219,
+   0.337
   ],
   [
    "contigo.",
-   0.366,
-   0.87
+   0.426,
+   0.93
   ]
  ]
 }

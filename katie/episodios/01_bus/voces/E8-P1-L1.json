@@ -11,23 +11,23 @@
  "proceso": "corte por marcas de tiempo + atempo 1.25 + filtro teléfono 300–3400 Hz",
  "linea": "E8-P1-L1",
  "texto": "¡Papá, llego tarde!",
- "desfase_s": 0.038,
- "duracion_s": 1.632,
+ "desfase_s": 0.014,
+ "duracion_s": 1.656,
  "palabras": [
   [
    "¡Papá,",
-   0.032,
-   0.544
+   0.056,
+   0.568
   ],
   [
    "llego",
-   0.672,
-   0.928
+   0.696,
+   0.952
   ],
   [
    "tarde!",
-   0.992,
-   1.632
+   1.016,
+   1.656
   ]
  ]
 }

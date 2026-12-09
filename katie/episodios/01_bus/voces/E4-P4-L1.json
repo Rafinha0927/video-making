@@ -11,23 +11,23 @@
  "proceso": "asetrate=44100*1.35 (3_fuerte) y corte por marcas de tiempo",
  "linea": "E4-P4-L1",
  "texto": "Ahora tienes ventilación.",
- "desfase_s": 0.1,
- "duracion_s": 1.359,
+ "desfase_s": 0.085,
+ "duracion_s": 1.389,
  "palabras": [
   [
    "Ahora",
-   0.04,
-   0.277
+   0.07,
+   0.307
   ],
   [
    "tienes",
-   0.396,
-   0.573
+   0.426,
+   0.603
   ],
   [
    "ventilación.",
-   0.633,
-   1.255
+   0.663,
+   1.285
   ]
  ]
 }
