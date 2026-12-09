@@ -28,13 +28,13 @@ def test_ids_tiempos_y_cuadros():
     p = cargar(G)
     assert len(p) == 60 and p[0]["id"] == "E1-P1" and p[5]["id"] == "E1-P6" and p[6]["id"] == "E2-P1"
     assert [x["cuadros"] for x in p[:6]] == [54, 24, 51, 30, 60, 54]
-    assert p[5]["t1"] == 9.1 and sum(x["pov"] for x in p) == 9
+    assert p[5]["t1"] == 9.1 and sum(x["pov"] for x in p) == 2  # V4: sin POV literal
 
 
 def test_texto_en_pantalla_no_es_voz():
     p = cargar(G)
     assert [l["personaje"] for l in p[0]["lineas"]] == ["NARRADOR"]
-    assert p[0]["textos_pantalla"] == ["POV: eres el conductor y Katie quiere bajarse"]
+    assert p[0]["textos_pantalla"] == ["POV: solo querías llegar al trabajo"]
 
 
 def test_acotacion_y_pitidos(tmp_path):
@@ -56,8 +56,8 @@ def test_solo_cambia_el_plano_editado(tmp_path):
     assert actualizar(g2, str(out)) == {"nuevos": [], "cambiados": ["E1-P3"], "borrados": []}
 
 
-def test_validar_guion_real_con_apertura_pov_adicional():
-    assert [a for a in validar(cargar(G)) if "POV" in a] == ["POV: 9 de 60 planos; el máximo es uno de cada siete"]
+def test_validar_guion_real_v4_sin_exceso_de_pov():
+    assert [a for a in validar(cargar(G)) if "POV" in a] == []
 
 
 def test_dos_camaras_lentas_permitidas_tres_no(tmp_path):

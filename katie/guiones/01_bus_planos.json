@@ -96,7 +96,7 @@
      "Motor −19; roce uniforme −24."
     ],
     [
-     1.3,
+     1.5,
      "Detalle móvil A",
      "Interfaz llamada manos libres, icono esposa. No mostrar marca ni rostro nuevo.",
      "ESPOSA: «Hola, gordito.»",
@@ -226,7 +226,7 @@
      "Tres dings −11; clics −17."
     ],
     [
-     0.8,
+     1.0,
      "Detalle conductor",
      "Acciona apertura de ventanas, imperturbable.",
      "CONDUCTOR: «¡Qué calor!»",
@@ -292,14 +292,14 @@
      "Envoltorio −14; radio −26."
     ],
     [
-     1.1,
+     1.3,
      "Medio dos personajes",
      "Conductor extiende chicle; Katie queda rígida e incrédula.",
      "NARRADOR (en off): «También incluye refrigerio.»",
      "Acento seco −19; música baja."
     ],
     [
-     1.1,
+     1.2,
      "Detalle identificación",
      "Katie baja su mano y ve el distintivo «SUPERVISOR» en el pasajero formal.",
      "NARRADOR (en off): «Pero encuentras ayuda.»",
@@ -341,7 +341,7 @@
      "Motor −19; lápiz −20."
     ],
     [
-     0.9,
+     1.0,
      "Medio Katie",
      "Señala hacia conductor y puerta con urgencia, rostro suplicante.",
      "KATIE: «¡MMM!»",
@@ -355,7 +355,7 @@
      "Marcador −11; clic cómico −18."
     ],
     [
-     1.4,
+     1.7,
      "Primer plano supervisor",
      "Asiente satisfecho como si todo estuviera perfectamente bien.",
      "SUPERVISOR: «Excelente manejo del tiempo.»",
@@ -482,7 +482,7 @@
    "ambiente": "Aumento de ritmo. Reutilizar calle, carro estacionado y bus; colegio nuevo de fachada simple con salón modular. El hijo ya viaja en el asiento trasero y llama a su padre desde allí: absurdo deliberado. El salón tiene profesora y 3–4 estudiantes, todos apartados de trayectoria del bus. Impacto caricaturesco: paneles ligeros, polvo y ladrillos estilizados; nadie herido. Luz exterior cálida, interior colegio neutro cálido.",
    "planos": [
     [
-     1.5,
+     1.7,
      "Medio niño",
      "Niño con mochila llama desde asiento trasero, completamente tranquilo.",
      "HIJO: «¡Papá, llego tarde!»",
@@ -588,7 +588,7 @@
      "Motor al ralentí −24; música fuera."
     ],
     [
-     1.1,
+     2.7,
      "Primer plano Katie",
      "Explota con grito censurado, cejas inclinadas y brazos tensos.",
      "KATIE: «¡[PIII] [PIII]! ¡AAAH!»",
@@ -648,7 +648,7 @@
      "Notificación −14; sting de noticia −19."
     ],
     [
-     1.5,
+     1.8,
      "Pantalla noticia",
      "Presentador ficticio con sobreimpreso «ÚLTIMA HORA».",
      "PRESENTADOR: «Pasajera agrede a conductor.»",
@@ -669,7 +669,7 @@
      "Aplausos −21; roce medalla −14."
     ],
     [
-     1.4,
+     1.8,
      "Medio conductor",
      "Sostiene trofeo y medalla; detrás un letrero «EMPLEADO DEL MES».",
      "PRESENTADOR: «Por su admirable paciencia.»",
@@ -683,7 +683,7 @@
      "Dos aplausos −15."
     ],
     [
-     0.8,
+     0.9,
      "Primer plano Katie",
      "Sostiene café y teléfono; expresión de rabia incrédula.",
      "KATIE: «¡[PIII]!»",
@@ -752,5 +752,5 @@
    ]
   }
  ],
- "duracion_objetivo_s": 73.7
+ "duracion_objetivo_s": 77.4
 }

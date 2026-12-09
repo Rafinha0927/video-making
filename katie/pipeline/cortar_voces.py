@@ -8,6 +8,7 @@ cada grupo de palabras entre pausas es una línea, en el orden de `lineas`.
 
 - `tasa` (narrador): asetrate=44100*tasa, el tratamiento "3_fuerte" aprobado; los tiempos se dividen por tasa.
 - `pitidos`: tramos (en tiempo de la toma) que se tapan con un pitido de 1 kHz.
+- `atempo`: {id_linea: factor} acelera esa línea sin cambiar el tono (para que quepa en su plano).
 - `filtro: telefono`: pasa banda 300–3400 Hz, para voces que salen de un teléfono.
 - Las voces de personajes en pantalla reciben también bocas/<id_linea>.json (bocas.py).
 Al final imprime las líneas que no caben en su plano: las voces mandan, el plano se ajusta.
@@ -34,8 +35,10 @@ def _leer(ruta, tasa=1.0):
     return np.frombuffer(crudo, dtype=np.float32).copy()
 
 
-def _escribir(muestras, ruta, telefono=False):
-    af = ["-af", "highpass=f=300,lowpass=f=3400,highpass=f=300,lowpass=f=3400"] if telefono else []
+def _escribir(muestras, ruta, telefono=False, atempo=1.0):
+    filtros = ([f"atempo={atempo}"] if atempo != 1.0 else []) + \
+              (["highpass=f=300,lowpass=f=3400,highpass=f=300,lowpass=f=3400"] if telefono else [])
+    af = ["-af", ",".join(filtros)] if filtros else []
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", *af,
                     "-c:a", "libmp3lame", "-b:a", "192k", ruta], input=muestras.astype(np.float32).tobytes(), check=True)
 
@@ -83,12 +86,13 @@ def procesar(dir_ep, ruta_tomas):
             n = min(len(trozo), int(0.01 * SR))
             trozo[-n:] *= np.linspace(1, 0, n)
             mp3 = os.path.join(dir_voces, f"{lid}.mp3")
-            _escribir(trozo, mp3, t.get("filtro") == "telefono")
-            dur = round(len(trozo) / SR, 3)
+            at = t.get("atempo", {}).get(lid, 1.0)
+            _escribir(trozo, mp3, t.get("filtro") == "telefono", at)
+            dur = round(len(trozo) / SR / at, 3)
             plano, linea = linea_plano[lid]
             dur_plano = round(plano["t1"] - plano["t0"], 3)
-            desfase = DESFASE if dur + DESFASE <= dur_plano else max(0.0, round(dur_plano - dur, 3))
-            palabras = [[w, round(a / tasa - ini, 3), round(b / tasa - ini, 3)] for w, a, b in g]
+            palabras = [[w, round((a / tasa - ini) / at, 3), round((b / tasa - ini) / at, 3)] for w, a, b in g]
+            desfase = round(min(DESFASE, max(0.0, dur_plano - palabras[-1][2] - 0.03)), 3)
             prov = {"fecha": meta["fecha"], "modelo": meta["modelo"],
                     "fuente": "ElevenLabs creative_generate_speech (MCP del plugin)",
                     "voz": t["voz"], "voice_id": t["voice_id"], "flow_id": meta["flow_id"],
@@ -96,6 +100,7 @@ def procesar(dir_ep, ruta_tomas):
                     "toma": f"voces/fuente/{t['archivo']} ({len(t['lineas'])} líneas en una sola llamada)",
                     "proceso": ("asetrate=44100*1.35 (3_fuerte) y " if tasa != 1.0 else "")
                                + "corte por marcas de tiempo"
+                               + (f" + atempo {at}" if at != 1.0 else "")
                                + (" + pitido 1 kHz" if lid in t.get("pitidos", {}) else "")
                                + (" + filtro teléfono 300–3400 Hz" if t.get("filtro") == "telefono" else ""),
                     "linea": lid, "texto": linea["texto_voz"], "desfase_s": desfase, "duracion_s": dur,
@@ -105,7 +110,7 @@ def procesar(dir_ep, ruta_tomas):
             if linea["personaje"] != "NARRADOR":
                 with open(os.path.join(dir_ep, "bocas", f"{lid}.json"), "w", encoding="utf-8") as f:
                     json.dump(bocas.calcular(mp3), f)
-            sobra = round(desfase + dur - dur_plano, 3)
+            sobra = round(desfase + palabras[-1][2] - dur_plano, 3)  # cuenta el habla, no la cola de silencio
             if sobra > 0:
                 informe.append(f"{lid} ({linea['personaje']}): voz {dur:.2f} s, plano {plano['id']} {dur_plano:.2f} s, sobra {sobra:.2f} s")
             print(f"{lid:10s} {dur:5.2f} s / plano {dur_plano:4.2f} s  {linea['texto_voz']}")

@@ -176,3 +176,8 @@ Planos (detalle completo en el V4, P07–P12):
 6. **E2-P6** (P12, 33) · general interior 24 mm: arranque brusco, Katie choca con el respaldo, el café sigue en la mano, el lector no reacciona.
 
 Entrega: un script por plano en `katie/episodios/01_bus/planos/E2-P<n>.py`, fijas con `correr_plano.py … fija`, hoja `katie/episodios/01_bus/fijas/escena_2.jpg` y `katie/blender/tests/correr.py` con salida 0. Sin commit; yo reviso la hoja y se la paso a Rafael.
+
+### 2026-12-09 · Claude → Codex · Katie: duraciones ajustadas a las voces V4
+Rafael aprobó acelerar algunas voces y alargar los planos donde no cabían. El episodio pasa de 73,7 s a 77,4 s.
+`planos.json` ya está regenerado en `claude/katie-guion-v4`. Para K4 solo cambia **E2-P3**, que pasa de 39 a 45 cuadros (1,5 s).
+También cambian E4-P2, E5-P4, E5-P5, E6-P2, E6-P4, E8-P1, E9-P4 (2,7 s), E10-P2, E10-P5 y E10-P7. Antes de animar cualquier plano, lee sus cuadros en `planos.json`.

@@ -57,6 +57,12 @@ def leer(md):
     return escenas
 
 
+# Ajustes por voz (decisión de Rafael, 2026-12-09: "acelerar un poco y alargar 2 planos").
+# Segundos que se suman a un plano del V4 para que su voz quepa; las voces aceleradas están en
+# voces/fuente/V4_tomas.json (atempo). Medido con cortar_voces.py.
+AJUSTES_VOZ = {9: 0.2, 19: 0.2, 25: 0.2, 26: 0.1, 28: 0.1, 30: 0.3, 39: 0.2, 49: 1.6, 53: 0.3, 56: 0.4, 58: 0.1}
+
+
 def convertir(md, json_anterior):
     anterior = json.load(open(json_anterior, encoding="utf-8"))
     tipos_e1 = [p[1] for p in anterior["escenas"][0]["planos"]]
@@ -69,7 +75,7 @@ def convertir(md, json_anterior):
                 "van en notas_v4 y no entran al hash.",
         "escenas": [],
     }
-    t = 0.0
+    t = t_v4 = 0.0
     for e, esc in enumerate(escenas, 1):
         filas, notas = [], []
         for k, p in enumerate(esc["planos"]):
@@ -78,12 +84,14 @@ def convertir(md, json_anterior):
             if p["n"] == 1:
                 dialogo = "Texto: «POV: solo querías llegar al trabajo» | " + dialogo
             tipo = tipos_e1[k] if e == 1 else p["tipo"]
-            filas.append([p["dur"], tipo, c.get("Acción / expresión", ""), dialogo,
+            dur = round(p["dur"] + AJUSTES_VOZ.get(p["n"], 0.0), 3)
+            filas.append([dur, tipo, c.get("Acción / expresión", ""), dialogo,
                           c.get("Sonido / mezcla", "—")])
             notas.append({"v4": f"P{p['n']:02d}", "camara": c.get("Cámara / luz / transición", "")})
-            if abs(p["t0"] - t) > 0.01:
-                raise ValueError(f"P{p['n']:02d} empieza en {p['t0']} y debería empezar en {round(t, 2)}")
-            t = round(t + p["dur"], 3)
+            if abs(p["t0"] - t_v4) > 0.01:
+                raise ValueError(f"P{p['n']:02d} empieza en {p['t0']} y debería empezar en {round(t_v4, 2)}")
+            t_v4 = round(t_v4 + p["dur"], 3)
+            t = round(t + dur, 3)
         salida["escenas"].append({"nombre": esc["nombre"], "ambiente": esc["ambiente"],
                                   "planos": filas, "notas_v4": notas})
     salida["duracion_objetivo_s"] = t

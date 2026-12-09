@@ -1048,7 +1048,10 @@
     "E8-P2-L1",
     "E9-P1-L1",
     "E9-P6-L1"
-   ]
+   ],
+   "atempo": {
+    "E4-P2-L1": 1.25
+   }
   },
   {
    "archivo": "supervisor_V4.mp3",
@@ -1113,7 +1116,10 @@
    "lineas": [
     "E6-P4-L1",
     "E8-P7-L1"
-   ]
+   ],
+   "atempo": {
+    "E6-P4-L1": 1.25
+   }
   },
   {
    "archivo": "presentador_V4.mp3",
@@ -1208,7 +1214,11 @@
    "lineas": [
     "E10-P2-L1",
     "E10-P5-L1"
-   ]
+   ],
+   "atempo": {
+    "E10-P2-L1": 1.25,
+    "E10-P5-L1": 1.25
+   }
   },
   {
    "archivo": "esposa_V4.mp3",
@@ -1238,7 +1248,10 @@
    "lineas": [
     "E2-P3-L1"
    ],
-   "filtro": "telefono"
+   "filtro": "telefono",
+   "atempo": {
+    "E2-P3-L1": 1.2
+   }
   },
   {
    "archivo": "hijo_V4.mp3",
@@ -1283,7 +1296,10 @@
    "lineas": [
     "E8-P1-L1"
    ],
-   "filtro": "telefono"
+   "filtro": "telefono",
+   "atempo": {
+    "E8-P1-L1": 1.25
+   }
   }
  ]
 }
