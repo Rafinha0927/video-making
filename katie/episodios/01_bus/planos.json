@@ -5,1338 +5,1370 @@
   {
    "id": "E1-P1",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 1,
    "t0": 0.0,
    "t1": 1.8,
    "cuadros": 54,
    "tipo": "POV frontal y general, calle",
    "pov": true,
-   "accion": "0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso.",
-   "sonido": "Pasos, motor",
+   "accion": "0–1,2 s: volante, brazo del conductor, calle y supermercado. 1,2–1,8 s: Katie corre detrás del bus con bolso y café; cruza peatón. No modificar.",
+   "sonido": "Motor −17; tráfico −23; pasos −13; título sobre imagen.",
    "lineas": [
     {
      "id": "E1-P1-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Vas tarde. Como siempre.",
+     "texto_voz": "Vas tarde al trabajo.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [
-    "POV: eres el conductor y Katie quiere bajarse"
+    "POV: solo querías llegar al trabajo"
    ],
-   "hash": "ed1099f56ec5cb0c19d037d50808068a3710f5b903a6999a88c55c6b460dbce8"
+   "hash": "7b51ddf5d5c0ede2ded5c0dfe54677feb7ef36683583ff9ae65ad3d0ca6968d4"
   },
   {
    "id": "E1-P2",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 2,
    "t0": 1.8,
    "t1": 2.6,
    "cuadros": 24,
    "tipo": "Detalle, tacones",
    "pov": false,
-   "accion": "Sus pies saltan un charco.",
-   "sonido": "Chapoteo",
-   "lineas": [],
+   "accion": "Katie salta exactamente el charco existente.",
+   "sonido": "Tacón −10; salpicadura corta −13.",
+   "lineas": [
+    {
+     "id": "E1-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Atajo.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "f6b508f1528228e567e421a70be18cd28114dde711ab3c1e2b2b5fef9c167005"
+   "hash": "64d8e76d798857b870116d58a8a50e1a14e2c09127603ee4f27c35769a2b86c4"
   },
   {
    "id": "E1-P3",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 3,
    "t0": 2.6,
    "t1": 4.3,
    "cuadros": 51,
    "tipo": "POV, espejo lateral",
    "pov": true,
-   "accion": "Katie aparece en el espejo, cada vez más cerca.",
-   "sonido": "—",
+   "accion": "Katie avanza reflejada en el espejo lateral.",
+   "sonido": "Motor −16; pasos lejanos −19.",
    "lineas": [
     {
      "id": "E1-P3-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Por el espejo, alguien corre.",
+     "texto_voz": "El conductor te ve.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "5e8297be8f0adc703508445f52daf4def4e08d556b479889b93c4060533842f6"
+   "hash": "39a5aa79bd3144704e3bb76bf86b76751896168a0271c2dfcea2914dfb81630c"
   },
   {
    "id": "E1-P4",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 4,
    "t0": 4.3,
    "t1": 5.3,
    "cuadros": 30,
    "tipo": "Primer plano, Katie",
    "pov": false,
-   "accion": "Cara «apurada», sin aire.",
-   "sonido": "Jadeo",
+   "accion": "Rostro apurado y respiración entrecortada.",
+   "sonido": "Jadeo −7; ambiente −24.",
    "lineas": [
     {
      "id": "E1-P4-L1",
      "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[jadeando] ¡Hah… hah… hah!",
+     "acotacion": "jadeo",
+     "texto_voz": "¡Ah! ¡Ah!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d40dcd6c0054069324d5bed2bdd4d32f7b02c5f57f33c48edbf8794fa7b2ded5"
+   "hash": "7076f3f55640f34e7f83bfab1dc0c8f75d1278b09fa092a9409d637a9156db01"
   },
   {
    "id": "E1-P5",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 5,
    "t0": 5.3,
    "t1": 7.3,
    "cuadros": 60,
    "tipo": "Detalle, puerta",
    "pov": false,
-   "accion": "Katie golpea el vidrio con la palma.",
-   "sonido": "Golpes en el vidrio",
+   "accion": "Palma golpea tres veces el vidrio desde el interior.",
+   "sonido": "Tres golpes secos −10, separados según animación.",
    "lineas": [
     {
      "id": "E1-P5-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Golpea el vidrio. Suspiras.",
+     "texto_voz": "Le pides amablemente que pare.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "36877b601872cc4159610617a6c5990fc862cb3df7206a309d5c4b8ded88d6bc"
+   "hash": "4d75fa5ae1280e6c8c0db8943782b7fc0d33f429589d69e67b4ead49794dcda1"
   },
   {
    "id": "E1-P6",
    "escena": 1,
-   "nombre_escena": "La carrera",
+   "nombre_escena": "Alcanzar el bus",
    "n_global": 6,
    "t0": 7.3,
    "t1": 9.1,
    "cuadros": 54,
    "tipo": "Detalle, palanca",
    "pov": false,
-   "accion": "La mano del conductor abre la puerta sin ganas.",
-   "sonido": "Puertas neumáticas",
+   "accion": "Mano acciona la palanca; puerta abre muy lentamente.",
+   "sonido": "Palanca −12; neumática y chirrido −16.",
    "lineas": [
     {
      "id": "E1-P6-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Le abres. Lentamente.",
+     "texto_voz": "Servicio exprés.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "61bd00b9701cf501bebffeab09c7c5d7c873226bc3bcd3f6a15cbf56ef195158"
+   "hash": "0d19248c1a826d4dd2f09228f700e1d6dc244d553b2f6a9c11c78056462060a9"
   },
   {
    "id": "E2-P1",
    "escena": 2,
-   "nombre_escena": "El arranque",
+   "nombre_escena": "Un viaje relajante",
    "n_global": 7,
    "t0": 9.1,
-   "t1": 10.1,
-   "cuadros": 30,
-   "tipo": "Medio, puerta",
+   "t1": 10.3,
+   "cuadros": 36,
+   "tipo": "Medio lateral",
    "pov": false,
-   "accion": "Katie sube con una sonrisa de alivio.",
-   "sonido": "—",
+   "accion": "Katie entra y alza la mano; café firme, sonrisa fatigada.",
+   "sonido": "Escalón −15; puerta −18.",
    "lineas": [
     {
      "id": "E2-P1-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[suspiro de alivio] Haaah…",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Subes y saludas.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "602231af1d34bfd4e6ce5415a9b53c210acf6cf91a512be7ce2889b1f94e25b8"
+   "hash": "ca8ecc627010911e2ebd7d4fc6953e814ab3587781e76fcb3389a5e28829efd2"
   },
   {
    "id": "E2-P2",
    "escena": 2,
-   "nombre_escena": "El arranque",
+   "nombre_escena": "Un viaje relajante",
    "n_global": 8,
-   "t0": 10.1,
-   "t1": 10.9,
-   "cuadros": 24,
-   "tipo": "Detalle, pie en el acelerador",
+   "t0": 10.3,
+   "t1": 11.7,
+   "cuadros": 42,
+   "tipo": "Medio conductor",
    "pov": false,
-   "accion": "El pie del conductor pisa a fondo.",
-   "sonido": "Motor ruge",
+   "accion": "Sonríe mirando carretera, sin dirigir la mirada a Katie; móvil B visible en borde.",
+   "sonido": "Motor −19; roce uniforme −24.",
    "lineas": [
     {
      "id": "E2-P2-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Pisas a fondo.",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "¡Buenos días, mi amor!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "fd180b42a57a7deadd109d753cccd5d66fa4c4ae57458c4d13fae03982514bdc"
+   "hash": "5d8a8a7f56129bf97fcd25dcaf67ed56c0c805cd12ec7cc79d7d536522e5ccc7"
   },
   {
    "id": "E2-P3",
    "escena": 2,
-   "nombre_escena": "El arranque",
+   "nombre_escena": "Un viaje relajante",
    "n_global": 9,
-   "t0": 10.9,
-   "t1": 12.1,
-   "cuadros": 36,
-   "tipo": "Lateral, cámara lenta",
+   "t0": 11.7,
+   "t1": 13.0,
+   "cuadros": 39,
+   "tipo": "Detalle móvil A",
    "pov": false,
-   "accion": "Katie se va hacia atrás y el café sale volando.",
-   "sonido": "Silbido de aire",
-   "lineas": [],
-   "textos_pantalla": [],
-   "hash": "3b273d2e03cf3e17e5e610bb9f88edddb5a3b55a126b926abc9468fc7e66cffc"
-  },
-  {
-   "id": "E2-P4",
-   "escena": 2,
-   "nombre_escena": "El arranque",
-   "n_global": 10,
-   "t0": 12.1,
-   "t1": 13.1,
-   "cuadros": 30,
-   "tipo": "Detalle, café",
-   "pov": false,
-   "accion": "El café cae entero sobre su blusa.",
-   "sonido": "Salpicadura",
+   "accion": "Interfaz llamada manos libres, icono esposa. No mostrar marca ni rostro nuevo.",
+   "sonido": "Filtro teléfono mono; motor −23.",
    "lineas": [
     {
-     "id": "E2-P4-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[grito ahogado] ¡Ah!",
+     "id": "E2-P3-L1",
+     "personaje": "ESPOSA",
+     "acotacion": null,
+     "texto_voz": "Hola, gordito.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "13b361b91f28c54285c95a5dafac10c72932274dac15549859f4eb119f924aae"
+   "hash": "f517249fd31c31778b68d3339e5c3f9476a76a63aca6b978996fb1b7019c203e"
+  },
+  {
+   "id": "E2-P4",
+   "escena": 2,
+   "nombre_escena": "Un viaje relajante",
+   "n_global": 10,
+   "t0": 13.0,
+   "t1": 14.0,
+   "cuadros": 30,
+   "tipo": "Primer plano Katie",
+   "pov": false,
+   "accion": "Sonrisa desaparece, cejas se elevan; mira a conductor y teléfono.",
+   "sonido": "Microacento musical −21.",
+   "lineas": [
+    {
+     "id": "E2-P4-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "No era contigo.",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "19b5d48ae5fd302f1dd21dffe8925f2b92c8548020f083507df04012d6248e15"
   },
   {
    "id": "E2-P5",
    "escena": 2,
-   "nombre_escena": "El arranque",
+   "nombre_escena": "Un viaje relajante",
    "n_global": 11,
-   "t0": 13.1,
-   "t1": 14.1,
-   "cuadros": 30,
-   "tipo": "Primer plano, Katie",
+   "t0": 14.0,
+   "t1": 15.2,
+   "cuadros": 36,
+   "tipo": "Medio asiento",
    "pov": false,
-   "accion": "Cara «ojo temblando», blusa manchada.",
-   "sonido": "—",
+   "accion": "Katie se sienta y suelta aire; supervisor al fondo anota, niño con mochila visible.",
+   "sonido": "Asiento −15; lápiz −25.",
    "lineas": [
     {
      "id": "E2-P5-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Huele a café. Se te antoja uno.",
+     "texto_voz": "Te sientas tranquilamente.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "701ce859b03baaadf023d7ce95ded69fb6e89542e16c7b7b77eb396033745f2d"
+   "hash": "cf297d183a219e5e0f32fabaa27c3c0ae5d535163826e434b93442463846bab5"
+  },
+  {
+   "id": "E2-P6",
+   "escena": 2,
+   "nombre_escena": "Un viaje relajante",
+   "n_global": 12,
+   "t0": 15.2,
+   "t1": 16.3,
+   "cuadros": 33,
+   "tipo": "General interior",
+   "pov": false,
+   "accion": "Arranque brusco; Katie golpea respaldo, café sigue en mano; lector no reacciona.",
+   "sonido": "Motor sube −10; golpe acolchado −9.",
+   "lineas": [
+    {
+     "id": "E2-P6-L1",
+     "personaje": "KATIE",
+     "acotacion": null,
+     "texto_voz": "¡AAAH!",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "5d9b01e7a868099da9bbce8fb144be484017a6cf4dcaa68637473152a4085306"
   },
   {
    "id": "E3-P1",
    "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 12,
-   "t0": 14.1,
-   "t1": 15.3,
-   "cuadros": 36,
-   "tipo": "General exterior",
+   "nombre_escena": "La parada ignorada",
+   "n_global": 13,
+   "t0": 16.3,
+   "t1": 17.6,
+   "cuadros": 39,
+   "tipo": "Medio Katie / ventana",
    "pov": false,
-   "accion": "El bus pasa a toda velocidad; vuelan hojas y un sombrero.",
-   "sonido": "Viento, Doppler",
+   "accion": "Katie reconoce oficina y sonríe aliviada; señala al exterior.",
+   "sonido": "Tráfico −23; cama musical −24.",
    "lineas": [
     {
      "id": "E3-P1-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Vas a ciento veinte. Te sientes vivo.",
+     "texto_voz": "Ves tu parada.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "41227d6fa6c8319e450c7da083a07150521a358c4338e7a1f87c02dd13b4c195"
+   "hash": "1c26c472b44e30070351e90dffe6eefc667196dcb7b4da44c5d837c1c263db88"
   },
   {
    "id": "E3-P2",
    "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 13,
-   "t0": 15.3,
-   "t1": 16.3,
+   "nombre_escena": "La parada ignorada",
+   "n_global": 14,
+   "t0": 17.6,
+   "t1": 18.6,
    "cuadros": 30,
-   "tipo": "Medio, pasillo",
+   "tipo": "Detalle botón",
    "pov": false,
-   "accion": "Tres pasajeros pegados a las ventanas por la fuerza.",
-   "sonido": "Vidrio que cruje",
-   "lineas": [],
+   "accion": "Pulsa botón de parada una vez; indicador rojo se ilumina.",
+   "sonido": "Ding −10; clic −15.",
+   "lineas": [
+    {
+     "id": "E3-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Presionas el botón.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "c35603f1970f6e22c278098f02d52a3b13e8b43ea1593aeaa8ce263228f825eb"
+   "hash": "2c1accfb53f5b5b9047e1de4dd010f38314a0b571fb9bb483440dcab8bbb59df"
   },
   {
    "id": "E3-P3",
    "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 14,
-   "t0": 16.3,
-   "t1": 17.5,
-   "cuadros": 36,
-   "tipo": "Primer plano, abuela",
+   "nombre_escena": "La parada ignorada",
+   "n_global": 15,
+   "t0": 18.6,
+   "t1": 19.6,
+   "cuadros": 30,
+   "tipo": "Detalle radio",
    "pov": false,
-   "accion": "La abuela teje tranquila, sin moverse.",
-   "sonido": "Agujas",
-   "lineas": [
-    {
-     "id": "E3-P3-L1",
-     "personaje": "ABUELA",
-     "acotacion": null,
-     "texto_voz": "Hoy va lento.",
-     "pitidos": []
-    }
-   ],
+   "accion": "Conductor gira perilla de volumen como respuesta equivocada.",
+   "sonido": "Música diegética entra −15 y baja a −24 bajo voz.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "15ae6c2e2a4b6b5fb47a9329429fce4900a95ea759aecee7e21bb013d32d42be"
+   "hash": "7bbcd523f4480ff251728c573838abfec3d1b3de19794be6b77cfd7b6958d2fb"
   },
   {
    "id": "E3-P4",
    "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 15,
-   "t0": 17.5,
-   "t1": 18.5,
-   "cuadros": 30,
-   "tipo": "Medio, perro",
+   "nombre_escena": "La parada ignorada",
+   "n_global": 16,
+   "t0": 19.6,
+   "t1": 20.8,
+   "cuadros": 36,
+   "tipo": "Exterior lateral",
    "pov": false,
-   "accion": "Un perro saca la cabeza por la ventana, feliz.",
-   "sonido": "Ladrido",
-   "lineas": [],
+   "accion": "Bus pasa frente a oficina sin reducir velocidad; Katie queda visible tras vidrio.",
+   "sonido": "Motor −14; pasada de aire −18.",
+   "lineas": [
+    {
+     "id": "E3-P4-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Pierdes tu parada.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "8d80e5b02257c0d027f1acdee484abaa3f61fc25890de15b42442760fa52eca4"
+   "hash": "4160f747784a3ded87766bbae025dc8c073a6bba1134d47afd20bdb93ab6f0bb"
   },
   {
    "id": "E3-P5",
    "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 16,
-   "t0": 18.5,
-   "t1": 19.9,
+   "nombre_escena": "La parada ignorada",
+   "n_global": 17,
+   "t0": 20.8,
+   "t1": 22.2,
    "cuadros": 42,
-   "tipo": "Primer plano, Katie",
+   "tipo": "Primer plano Katie",
    "pov": false,
-   "accion": "Katie colgada del tubo, con la cara aplastada por el viento.",
-   "sonido": "Viento",
+   "accion": "Sonrisa se convierte en incredulidad; gira hacia el botón.",
+   "sonido": "Radio −25; leve beat cómico −20.",
    "lineas": [
     {
      "id": "E3-P5-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[gritando contra el viento] ¡Aaaaah!",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "a4dc7fec1bacac5c220551d1ff1c0253c124a3c1592536b441387d368613b9d8"
-  },
-  {
-   "id": "E3-P6",
-   "escena": 3,
-   "nombre_escena": "Velocidad extrema",
-   "n_global": 17,
-   "t0": 19.9,
-   "t1": 20.9,
-   "cuadros": 30,
-   "tipo": "Detalle, velocímetro",
-   "pov": false,
-   "accion": "La aguja pasa de 120 a 180; tu mano sube el volumen de la radio.",
-   "sonido": "Pitido del tablero, música a todo volumen",
-   "lineas": [
-    {
-     "id": "E3-P6-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Ciento ochenta. Pones tu canción favorita.",
+     "texto_voz": "Al menos tienes música.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "ccf7d96e9c2e0f04eef123e74247a1cbd88d0f78aef8e29914a380158ed239b1"
+   "hash": "b975d18edcbf6448f5ea93c1c4c0a4e9835b8db6bda817f4eb8c23f90951a324"
   },
   {
    "id": "E4-P1",
    "escena": 4,
-   "nombre_escena": "El botón",
+   "nombre_escena": "El segundo intento",
    "n_global": 18,
-   "t0": 20.9,
-   "t1": 21.9,
-   "cuadros": 30,
-   "tipo": "Medio, Katie",
+   "t0": 22.2,
+   "t1": 23.4,
+   "cuadros": 36,
+   "tipo": "Detalle botón",
    "pov": false,
-   "accion": "Katie ve su edificio por la ventana.",
-   "sonido": "—",
+   "accion": "Katie lo presiona tres veces, con movimientos cada vez más rápidos.",
+   "sonido": "Tres dings −11; clics −17.",
    "lineas": [
     {
      "id": "E4-P1-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[emocionada] ¡Ah!",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Insistes.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "569fc3295fd8f9e01bb24dd5aeb00b8fe13842de59ec343c2b223bef550a7d4e"
+   "hash": "104d1db963435348ae5292b906076ba121e079f801a4925b922f37c9f098256b"
   },
   {
    "id": "E4-P2",
    "escena": 4,
-   "nombre_escena": "El botón",
+   "nombre_escena": "El segundo intento",
    "n_global": 19,
-   "t0": 21.9,
-   "t1": 22.7,
+   "t0": 23.4,
+   "t1": 24.2,
    "cuadros": 24,
-   "tipo": "Detalle, dedo",
+   "tipo": "Detalle conductor",
    "pov": false,
-   "accion": "El dedo de Katie presiona el botón rojo.",
-   "sonido": "Clic",
-   "lineas": [],
-   "textos_pantalla": [],
-   "hash": "4b5de623a81ed63b6f25b998b117ab674fe3f52caf7550b72342e98c92774dd4"
-  },
-  {
-   "id": "E4-P3",
-   "escena": 4,
-   "nombre_escena": "El botón",
-   "n_global": 20,
-   "t0": 22.7,
-   "t1": 23.5,
-   "cuadros": 24,
-   "tipo": "Detalle, letrero",
-   "pov": false,
-   "accion": "Se enciende «PARADA SOLICITADA».",
-   "sonido": "Ding",
+   "accion": "Acciona apertura de ventanas, imperturbable.",
+   "sonido": "Interruptor −14; ventanas −15.",
    "lineas": [
     {
-     "id": "E4-P3-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Suena un ding. Qué canción tan rara.",
+     "id": "E4-P2-L1",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "¡Qué calor!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "919c17e081167f39b78eb33162bb2c68013871e5481f83577af32741ae659407"
+   "hash": "40a689eb9d2e52b64fec0435d195ad9e9342992fbe5a6e0d862c12827906fd79"
+  },
+  {
+   "id": "E4-P3",
+   "escena": 4,
+   "nombre_escena": "El segundo intento",
+   "n_global": 20,
+   "t0": 24.2,
+   "t1": 25.2,
+   "cuadros": 30,
+   "tipo": "General interior",
+   "pov": false,
+   "accion": "Se abren ventanas; ráfaga mueve coleta y periódico; dormido permanece inmóvil.",
+   "sonido": "Viento −11; papel −15; música −25.",
+   "lineas": [],
+   "textos_pantalla": [],
+   "hash": "9a1cbd32adf5f294ff8c6e0b0ff586369e4f7b4fbe8ea83b9477a31024f42cb9"
   },
   {
    "id": "E4-P4",
    "escena": 4,
-   "nombre_escena": "El botón",
+   "nombre_escena": "El segundo intento",
    "n_global": 21,
-   "t0": 23.5,
-   "t1": 24.7,
-   "cuadros": 36,
-   "tipo": "POV, celular en el tablero",
-   "pov": true,
-   "accion": "Suena el celular: «Amor ❤️» con la foto de la esposa.",
-   "sonido": "Tono de llamada",
+   "t0": 25.2,
+   "t1": 26.6,
+   "cuadros": 42,
+   "tipo": "Primer plano Katie",
+   "pov": false,
+   "accion": "Entrecierra ojos por viento, se agarra al asiento y protesta con mirada.",
+   "sonido": "Viento baja −22 tras entrada de voz.",
    "lineas": [
     {
      "id": "E4-P4-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Te llama tu esposa. Contestas, claro.",
+     "texto_voz": "Ahora tienes ventilación.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "f09eb8ca100eea0ed51096c538ca27c071dd20f77703fe8bd909d1937e77c144"
-  },
-  {
-   "id": "E4-P5",
-   "escena": 4,
-   "nombre_escena": "El botón",
-   "n_global": 22,
-   "t0": 24.7,
-   "t1": 25.9,
-   "cuadros": 36,
-   "tipo": "POV, mano",
-   "pov": true,
-   "accion": "Tu mano contesta en altavoz.",
-   "sonido": "—",
-   "lineas": [
-    {
-     "id": "E4-P5-L1",
-     "personaje": "ESPOSA",
-     "acotacion": null,
-     "texto_voz": "¿Dónde estás?",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "26bd9af90deb126dfdb04e14dc341865b9e2f608d35f6cea949b6fbc1a583217"
+   "hash": "7028b5e8e38d443793861941fe377d80064853283d1c2f30b59009701d093c15"
   },
   {
    "id": "E5-P1",
    "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 23,
-   "t0": 25.9,
-   "t1": 27.1,
-   "cuadros": 36,
-   "tipo": "Medio, pasajeros",
+   "nombre_escena": "Atención al cliente",
+   "n_global": 22,
+   "t0": 26.6,
+   "t1": 28.0,
+   "cuadros": 42,
+   "tipo": "Medio pasillo",
    "pov": false,
-   "accion": "La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse.",
-   "sonido": "—",
+   "accion": "Katie se levanta, camina hacia conductor y apunta a la puerta.",
+   "sonido": "Tacones −14; motor −20.",
    "lineas": [
     {
      "id": "E5-P1-L1",
-     "personaje": "ESPOSA",
-     "acotacion": null,
-     "texto_voz": "Los niños quieren hablarte.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Le explicas con señas.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "4c1144e3a28cbfc606fff36ae9e917e1ffe1ca1c86aeee6ef6bda31d549678dc"
+   "hash": "4b020fe0e1079ef135a523180eb4725bfbd5f73817b17140be11e76a0b83ea31"
   },
   {
    "id": "E5-P2",
    "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 24,
-   "t0": 27.1,
-   "t1": 28.1,
-   "cuadros": 30,
-   "tipo": "Medio, Katie",
+   "nombre_escena": "Atención al cliente",
+   "n_global": 23,
+   "t0": 28.0,
+   "t1": 28.8,
+   "cuadros": 24,
+   "tipo": "Primer plano Katie",
    "pov": false,
-   "accion": "Katie señala la parada que se acerca.",
-   "sonido": "—",
+   "accion": "Frunce cejas y señala con insistencia.",
+   "sonido": "Gruñido −7.",
    "lineas": [
     {
      "id": "E5-P2-L1",
      "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[carraspea] ¡Ejem! ¡EJEM!",
+     "acotacion": null,
+     "texto_voz": "¡MMM!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "8ea71560d8d7688b5711aa45417d0a576b089bde42080f8e0fe2affbd022c86d"
+   "hash": "455f4c20877029fa69ea4f5fb4ec2a918e404b8345d773029c1ebbd738020b4f"
   },
   {
    "id": "E5-P3",
    "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 25,
-   "t0": 28.1,
-   "t1": 29.3,
-   "cuadros": 36,
-   "tipo": "POV, celular",
-   "pov": true,
-   "accion": "Dos niños aparecen en videollamada.",
-   "sonido": "Niños gritando",
+   "nombre_escena": "Atención al cliente",
+   "n_global": 24,
+   "t0": 28.8,
+   "t1": 29.9,
+   "cuadros": 33,
+   "tipo": "Detalle mano conductor",
+   "pov": false,
+   "accion": "Saca paquete de chicles sin mirar a Katie.",
+   "sonido": "Envoltorio −14; radio −26.",
    "lineas": [
     {
      "id": "E5-P3-L1",
-     "personaje": "HIJOS",
+     "personaje": "CONDUCTOR",
      "acotacion": null,
-     "texto_voz": "¡Papiii!",
+     "texto_voz": "¿Quieres un chicle?",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "9af7768f2c3a4cf9c7b4ab5b4ac047011c2a0bb9648c90134fc4b46933ad4da6"
+   "hash": "4958cfe254603a4f8e1d849519daadc564a89d89688ea1537c10a643abf5035f"
   },
   {
    "id": "E5-P4",
    "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 26,
-   "t0": 29.3,
-   "t1": 30.3,
-   "cuadros": 30,
-   "tipo": "Detalle, radio y letrero",
+   "nombre_escena": "Atención al cliente",
+   "n_global": 25,
+   "t0": 29.9,
+   "t1": 31.0,
+   "cuadros": 33,
+   "tipo": "Medio dos personajes",
    "pov": false,
-   "accion": "Tu mano cambia la emisora mientras la luz de parada parpadea más rápido.",
-   "sonido": "Cambio de emisora, ding, ding",
+   "accion": "Conductor extiende chicle; Katie queda rígida e incrédula.",
+   "sonido": "Acento seco −19; música baja.",
    "lineas": [
     {
      "id": "E5-P4-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Le cambias la música, por si es eso.",
+     "texto_voz": "También incluye refrigerio.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "4a63056d8c9b043fee994ab56a43525b53970df64dc0bff7b76efd0d648a6808"
+   "hash": "5209a83ea246d0a770933d393c8224e30da8402f85df9aac90ecea81b76f863e"
   },
   {
    "id": "E5-P5",
    "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 27,
-   "t0": 30.3,
-   "t1": 31.5,
-   "cuadros": 36,
-   "tipo": "Medio, Katie",
+   "nombre_escena": "Atención al cliente",
+   "n_global": 26,
+   "t0": 31.0,
+   "t1": 32.1,
+   "cuadros": 33,
+   "tipo": "Detalle identificación",
    "pov": false,
-   "accion": "Katie mira el celular del conductor, incrédula.",
-   "sonido": "—",
+   "accion": "Katie baja su mano y ve el distintivo «SUPERVISOR» en el pasajero formal.",
+   "sonido": "Lápiz −16; golpe musical breve −20.",
    "lineas": [
     {
      "id": "E5-P5-L1",
-     "personaje": "ESPOSA",
-     "acotacion": null,
-     "texto_voz": "¿Pollo o pasta? Decide ya.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Pero encuentras ayuda.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "e127d93d918dc52a8e2c278ce3bc155df000d7bbe435717f3c8fc4d75fadf8da"
-  },
-  {
-   "id": "E5-P6",
-   "escena": 5,
-   "nombre_escena": "La llamada",
-   "n_global": 28,
-   "t0": 31.5,
-   "t1": 32.9,
-   "cuadros": 42,
-   "tipo": "Primer plano, Katie",
-   "pov": false,
-   "accion": "Cara «furiosa», a punto de explotar.",
-   "sonido": "Ding, ding, ding",
-   "lineas": [
-    {
-     "id": "E5-P6-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[furiosa] ¡Grrrr… AAAH!",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "56bfe888277c7a16729e32670c91a6d68c910904a3ddd31d77fca2db965d7ede"
+   "hash": "282874aa5fe5f01c9ed2511c67f80b196958cf266f38468c80367127e845b381"
   },
   {
    "id": "E6-P1",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 29,
-   "t0": 32.9,
-   "t1": 33.9,
-   "cuadros": 30,
-   "tipo": "General exterior",
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 27,
+   "t0": 32.1,
+   "t1": 33.7,
+   "cuadros": 48,
+   "tipo": "Medio supervisor",
    "pov": false,
-   "accion": "El bus pasa la parada como un rayo, con todas las ventanas abriéndose de golpe.",
-   "sonido": "Doppler, ventanas",
+   "accion": "Levanta la carpeta; placa visible. Katie se acerca creyendo que la escuchará.",
+   "sonido": "Motor −19; lápiz −20.",
    "lineas": [
     {
      "id": "E6-P1-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Abres las ventanas. Le ofreces un chicle a la abuela.",
+     "texto_voz": "Es el supervisor.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d52d394fd92461f15b1994fb80f2c3ec7a2429cdc113f8b7826d530b125d1622"
+   "hash": "8d67c49929fc2f68fa49187492dff2a2f6a55d243d0e602beef39fb7e2616261"
   },
   {
    "id": "E6-P2",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 30,
-   "t0": 33.9,
-   "t1": 34.9,
-   "cuadros": 30,
-   "tipo": "Medio, ventana trasera",
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 28,
+   "t0": 33.7,
+   "t1": 34.6,
+   "cuadros": 27,
+   "tipo": "Medio Katie",
    "pov": false,
-   "accion": "Katie pegada a la ventana ve su edificio alejarse.",
-   "sonido": "—",
+   "accion": "Señala hacia conductor y puerta con urgencia, rostro suplicante.",
+   "sonido": "Gruñido −7; pasos −16.",
    "lineas": [
     {
      "id": "E6-P2-L1",
      "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[lamento] ¡Aaaaay!",
+     "acotacion": null,
+     "texto_voz": "¡MMM!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "d3896e3a10d638a41133fc4818819849ba1101a61d47f57b66774a20f411f218"
+   "hash": "72f2c7cbeef342f41c5f331055c0f3d7115b5547320216b295d2a2488f7df2c6"
   },
   {
    "id": "E6-P3",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 31,
-   "t0": 34.9,
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 29,
+   "t0": 34.6,
    "t1": 35.7,
-   "cuadros": 24,
-   "tipo": "Detalle, celular en el tablero",
+   "cuadros": 33,
+   "tipo": "Detalle carpeta",
    "pov": false,
-   "accion": "Los hijos gritan en la videollamada.",
-   "sonido": "—",
-   "lineas": [
-    {
-     "id": "E6-P3-L1",
-     "personaje": "HIJOS",
-     "acotacion": null,
-     "texto_voz": "¡Pizza! ¡Pizza!",
-     "pitidos": []
-    }
-   ],
+   "accion": "Supervisor marca casilla «PUNTUALIDAD» con check verde.",
+   "sonido": "Marcador −11; clic cómico −18.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "53ae017f1bfa3600d02d93f10d01cf1862239a451a9062b6a957ff75d2bf6bf1"
+   "hash": "a3a068e6d8340c190d7a411aaf47e66cf66f10b1d8ee4471fde1077f85d69ef4"
   },
   {
    "id": "E6-P4",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 32,
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 30,
    "t0": 35.7,
-   "t1": 36.5,
-   "cuadros": 24,
-   "tipo": "POV, parabrisas",
-   "pov": true,
-   "accion": "Un carro familiar cruza enfrente.",
-   "sonido": "Bocina",
+   "t1": 37.1,
+   "cuadros": 42,
+   "tipo": "Primer plano supervisor",
+   "pov": false,
+   "accion": "Asiente satisfecho como si todo estuviera perfectamente bien.",
+   "sonido": "Motor −22; sin sting sobre diálogo.",
    "lineas": [
     {
      "id": "E6-P4-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Un carro. Tú tienes vía.",
+     "personaje": "SUPERVISOR",
+     "acotacion": null,
+     "texto_voz": "Excelente manejo del tiempo.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "0c9af3f59f2b209364ca6a6b8ff39226f5dee86be138a39a3e75576a9e947187"
+   "hash": "633cb80cf5f3dfa4706b9e5cd97ee7f2e669ae3697e8dd62f64349c4b761a091"
   },
   {
    "id": "E6-P5",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 33,
-   "t0": 36.5,
-   "t1": 37.5,
-   "cuadros": 30,
-   "tipo": "General, cruce",
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 31,
+   "t0": 37.1,
+   "t1": 38.5,
+   "cuadros": 42,
+   "tipo": "Primer plano Katie",
    "pov": false,
-   "accion": "El bus le arranca la puerta al carro.",
-   "sonido": "Golpe metálico",
-   "lineas": [],
+   "accion": "Se congela, mirada pasa del supervisor al conductor.",
+   "sonido": "Motor −20; nota seca −23.",
+   "lineas": [
+    {
+     "id": "E6-P5-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Estás en buenas manos.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "6d1897bc835c6d30d668c56b7914e3a95f6fc21b25b267c83753f1c959f771c0"
+   "hash": "e5a9e8cd950a5ce4abf3cf74eb95124c65b9a77e20083c4f60efc076531fd3a2"
   },
   {
    "id": "E6-P6",
    "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 34,
-   "t0": 37.5,
-   "t1": 38.7,
+   "nombre_escena": "La falsa esperanza",
+   "n_global": 32,
+   "t0": 38.5,
+   "t1": 39.7,
    "cuadros": 36,
-   "tipo": "Medio, carro",
+   "tipo": "Exterior frontal oblicuo",
    "pov": false,
-   "accion": "La familia sigue comiendo helado, sin puerta.",
-   "sonido": "Lengüetazo",
-   "lineas": [
-    {
-     "id": "E6-P6-L1",
-     "personaje": "NIÑO",
-     "acotacion": null,
-     "texto_voz": "Rico.",
-     "pitidos": []
-    }
-   ],
+   "accion": "Bus cruza semáforo rojo sin reducir velocidad.",
+   "sonido": "Motor −11; bocina de carro −15; neumáticos −17.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "5480e920fdb6c97617ed00edfefa3539181171d9ea469a0cefe97516e72af64e"
-  },
-  {
-   "id": "E6-P7",
-   "escena": 6,
-   "nombre_escena": "La parada perdida y el choque",
-   "n_global": 35,
-   "t0": 38.7,
-   "t1": 39.9,
-   "cuadros": 36,
-   "tipo": "Primer plano, Katie",
-   "pov": false,
-   "accion": "Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus.",
-   "sonido": "—",
-   "lineas": [
-    {
-     "id": "E6-P7-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[incrédula] ¿¡Eeeh!?",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "b1768c4cda4c026601defa3344ac07e9296a5f42893359d8647d40d04f5e960b"
+   "hash": "b59ee03708b6dc64ef58bc32511011667907df678c5dabb0cbf77d21c826a785"
   },
   {
    "id": "E7-P1",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 36,
-   "t0": 39.9,
-   "t1": 40.9,
-   "cuadros": 30,
-   "tipo": "POV, celular",
-   "pov": true,
-   "accion": "La esposa, molesta.",
-   "sonido": "—",
+   "nombre_escena": "Estás en directo",
+   "n_global": 33,
+   "t0": 39.7,
+   "t1": 41.0,
+   "cuadros": 39,
+   "tipo": "Medio Katie",
+   "pov": false,
+   "accion": "Katie se acerca otra vez al conductor y descubre el móvil B; mira su propia imagen.",
+   "sonido": "Motor −19; alerta breve −19.",
    "lineas": [
     {
      "id": "E7-P1-L1",
-     "personaje": "ESPOSA",
-     "acotacion": null,
-     "texto_voz": "¿Por qué nunca frenas?",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Y descubres algo.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "7f06642bd44d5ccf8dd8415545c9256e26b9443076e158a7f9bdacc1423d864a"
+   "hash": "36b58a929061bcd91d48ad70dc31fa4c2c5d4bcea3b17291c61a5e64c97f4538"
   },
   {
    "id": "E7-P2",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 37,
-   "t0": 40.9,
-   "t1": 41.5,
-   "cuadros": 18,
-   "tipo": "Detalle, pie en el freno",
+   "nombre_escena": "Estás en directo",
+   "n_global": 34,
+   "t0": 41.0,
+   "t1": 42.2,
+   "cuadros": 36,
+   "tipo": "Detalle pantalla",
    "pov": false,
-   "accion": "El pie frena en seco.",
-   "sonido": "Chirrido",
+   "accion": "Transmisión EN VIVO; 12.842 espectadores; conductor sonriente, Katie detrás.",
+   "sonido": "Dos notificaciones −16; motor −23.",
    "lineas": [
     {
      "id": "E7-P2-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Frenas.",
+     "texto_voz": "Estás en directo.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "728adf33f0f7a52b929096c450dcbbd53a54756e49045b1e29b6898c6044c8d9"
+   "hash": "8018e793c54b9335b83b96b8075f3fd45e9e007a6e66a5182f27691629cb0602"
   },
   {
    "id": "E7-P3",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 38,
-   "t0": 41.5,
-   "t1": 43.1,
-   "cuadros": 48,
-   "tipo": "Lateral, cámara lenta",
+   "nombre_escena": "Estás en directo",
+   "n_global": 35,
+   "t0": 42.2,
+   "t1": 43.5,
+   "cuadros": 39,
+   "tipo": "Detalle comentarios",
    "pov": false,
-   "accion": "Katie vuela por todo el pasillo, girando.",
-   "sonido": "Música épica",
-   "lineas": [
-    {
-     "id": "E7-P3-L1",
-     "personaje": "KATIE",
-     "acotacion": "sonido lento",
-     "texto_voz": "Aaaaaah…",
-     "pitidos": []
-    }
-   ],
+   "accion": "Aparecen «Qué paciencia» y «Denle un aumento». Mostrar una línea por vez.",
+   "sonido": "Pop de comentarios −17.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "b03cad11d18c6b6824da7a5c9b24f7e9543f07028e3a5eb668c241aa6e1437d7"
+   "hash": "c93568905c3d12bdf5e3c75df822f8916ce2126ede5c6e67d030f2db5c841174"
   },
   {
    "id": "E7-P4",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 39,
-   "t0": 43.1,
-   "t1": 43.9,
-   "cuadros": 24,
-   "tipo": "Medio, abuela",
+   "nombre_escena": "Estás en directo",
+   "n_global": 36,
+   "t0": 43.5,
+   "t1": 44.7,
+   "cuadros": 36,
+   "tipo": "Primer plano Katie",
    "pov": false,
-   "accion": "La abuela atrapa una aguja sin mirar.",
-   "sonido": "—",
-   "lineas": [],
+   "accion": "Se señala a sí misma, ojos abiertos, mira directamente al móvil.",
+   "sonido": "Gemido −7; motor −20.",
+   "lineas": [
+    {
+     "id": "E7-P4-L1",
+     "personaje": "KATIE",
+     "acotacion": null,
+     "texto_voz": "¿¡EEEH!?",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "3629499d2a66a6bc8c8bf01244646b0dd948025362d28bbd64f0d2a0c09c87be"
+   "hash": "6b177d67d57bf150f8586d4f6b5f8119f19d1561f2d5f7d4b9d4b291fbcd1c9d"
   },
   {
    "id": "E7-P5",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 40,
-   "t0": 43.9,
-   "t1": 44.7,
-   "cuadros": 24,
-   "tipo": "Medio, perro",
+   "nombre_escena": "Estás en directo",
+   "n_global": 37,
+   "t0": 44.7,
+   "t1": 45.8,
+   "cuadros": 33,
+   "tipo": "Medio conductor",
    "pov": false,
-   "accion": "El perro la mira pasar volando.",
-   "sonido": "—",
-   "lineas": [],
+   "accion": "Sonríe hacia el móvil B sin dejar de conducir.",
+   "sonido": "Notificación −20; motor −16.",
+   "lineas": [
+    {
+     "id": "E7-P5-L1",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "Dejen su like.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "31b39ceea464218654b6cb205f0fe0048fb6800eb5b2f29ef44b4d68c00f79a3"
+   "hash": "0a8893e1123fe07f6d5420a005c8c2bb8f549613916058b1cc2d93e2c44129b8"
   },
   {
    "id": "E7-P6",
    "escena": 7,
-   "nombre_escena": "Frenazo y vuelo",
-   "n_global": 41,
-   "t0": 44.7,
-   "t1": 45.9,
+   "nombre_escena": "Estás en directo",
+   "n_global": 38,
+   "t0": 45.8,
+   "t1": 47.0,
    "cuadros": 36,
-   "tipo": "Primer plano, Katie",
+   "tipo": "Detalle teléfono A",
    "pov": false,
-   "accion": "Katie estampada contra el parabrisas, cara aplastada; tus limpiaparabrisas le pasan por encima.",
-   "sonido": "Golpe seco, limpiaparabrisas",
-   "lineas": [
-    {
-     "id": "E7-P6-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Algo golpea el vidrio. Prendes los limpiaparabrisas.",
-     "pitidos": []
-    }
-   ],
+   "accion": "Llamada entrante del hijo; icono mochila. El niño al fondo sostiene su teléfono.",
+   "sonido": "Tono entrante −13; música se reduce −27.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "6b9e503f8dec6a51944ce6dee43d2fc848078569835ca858289a4f3db6c72a3c"
+   "hash": "dcfb1ca2b7692f4a371fb4d44234b093d8861420126f914fd3651c84d1ab4de5"
   },
   {
    "id": "E8-P1",
    "escena": 8,
-   "nombre_escena": "El colegio",
-   "n_global": 42,
-   "t0": 45.9,
-   "t1": 46.9,
-   "cuadros": 30,
-   "tipo": "Exterior",
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 39,
+   "t0": 47.0,
+   "t1": 48.5,
+   "cuadros": 45,
+   "tipo": "Medio niño",
    "pov": false,
-   "accion": "El bus no termina de frenar y atraviesa la pared de un colegio.",
-   "sonido": "Ladrillos",
+   "accion": "Niño con mochila llama desde asiento trasero, completamente tranquilo.",
+   "sonido": "Teléfono filtro mono −6; motor −21.",
    "lineas": [
     {
      "id": "E8-P1-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Frenas… más o menos.",
+     "personaje": "HIJO",
+     "acotacion": null,
+     "texto_voz": "¡Papá, llego tarde!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "c9e5061d7e070799ddbc0b34e8da930b200ab25c1b75661fe0f2d49cae215c53"
+   "hash": "58edb807e8cccd4cc092abe8beec44a7c6776cb23783881fc68a817a2b544d8d"
   },
   {
    "id": "E8-P2",
    "escena": 8,
-   "nombre_escena": "El colegio",
-   "n_global": 43,
-   "t0": 46.9,
-   "t1": 47.9,
-   "cuadros": 30,
-   "tipo": "General, salón",
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 40,
+   "t0": 48.5,
+   "t1": 49.6,
+   "cuadros": 33,
+   "tipo": "Primer plano conductor",
    "pov": false,
-   "accion": "El bus entra al salón entre polvo de bloques.",
-   "sonido": "Campana escolar",
-   "lineas": [],
+   "accion": "Responde sonriente y desplaza pie al acelerador.",
+   "sonido": "Motor anticipa subida −15.",
+   "lineas": [
+    {
+     "id": "E8-P2-L1",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "¡Ya voy, campeón!",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "18a4641861ec77b37fb04dbb97c2792d7402e04a50b79340576ae66ea90a0d91"
+   "hash": "f9f36fd2ef65e322d0c9c04da8acab0f6feae6a538e97bbb9678e69b30b35adb"
   },
   {
    "id": "E8-P3",
    "escena": 8,
-   "nombre_escena": "El colegio",
-   "n_global": 44,
-   "t0": 47.9,
-   "t1": 48.9,
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 41,
+   "t0": 49.6,
+   "t1": 50.6,
    "cuadros": 30,
-   "tipo": "Medio, dos niños",
+   "tipo": "Detalle pedal",
    "pov": false,
-   "accion": "Dos niños cubiertos de polvo siguen con la tarea.",
-   "sonido": "Lápiz",
-   "lineas": [],
+   "accion": "Pie pisa acelerador; Katie se aferra al respaldo, visible al fondo si encuadre permite.",
+   "sonido": "Motor acelerando −10; pedal −15.",
+   "lineas": [
+    {
+     "id": "E8-P3-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Cambio de ruta.",
+     "pitidos": []
+    }
+   ],
    "textos_pantalla": [],
-   "hash": "16cd85fa397c9f999b54dd92240a3d7f2235ae31230460b1d7d9d9910296f7cf"
+   "hash": "5e29256af2444c2bd5649d37a2c6cf5c3fff17030edae45174b30f52a1449f7e"
   },
   {
    "id": "E8-P4",
    "escena": 8,
-   "nombre_escena": "El colegio",
-   "n_global": 45,
-   "t0": 48.9,
-   "t1": 50.1,
-   "cuadros": 36,
-   "tipo": "Primer plano, niña",
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 42,
+   "t0": 50.6,
+   "t1": 52.0,
+   "cuadros": 42,
+   "tipo": "Exterior lateral",
    "pov": false,
-   "accion": "La niña levanta la mirada, aburrida.",
-   "sonido": "—",
+   "accion": "Bus roza carro estacionado, desplaza su espejo sin daño humano; continúa.",
+   "sonido": "Roce −9; claxon −15; motor −13.",
    "lineas": [
     {
      "id": "E8-P4-L1",
-     "personaje": "NIÑA",
-     "acotacion": null,
-     "texto_voz": "¿Hay recreo?",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Viajas en primera clase.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "acd757c3d7c611e464a880093da5aba710e87988ea62930c78f217de2b8ec16d"
+   "hash": "074ad78c3edb51a95881175c82164a435d4db5e71a7132a8bed243ce291b30f3"
   },
   {
    "id": "E8-P5",
    "escena": 8,
-   "nombre_escena": "El colegio",
-   "n_global": 46,
-   "t0": 50.1,
-   "t1": 50.9,
-   "cuadros": 24,
-   "tipo": "Detalle, pizarra",
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 43,
+   "t0": 52.0,
+   "t1": 53.1,
+   "cuadros": 33,
+   "tipo": "Medio interior",
    "pov": false,
-   "accion": "La pizarra dice «Hoy: seguridad vial».",
-   "sonido": "—",
-   "lineas": [],
-   "textos_pantalla": [],
-   "hash": "32ce56ef6e7b7be474f92e8b6b1de5013d88466bf19d2740d5a52da2d99da852"
-  },
-  {
-   "id": "E9-P1",
-   "escena": 9,
-   "nombre_escena": "La pelea",
-   "n_global": 47,
-   "t0": 50.9,
-   "t1": 51.7,
-   "cuadros": 24,
-   "tipo": "POV, de frente",
-   "pov": true,
-   "accion": "Katie se despega del vidrio y te mira.",
-   "sonido": "Ventosa",
+   "accion": "Katie mira por parabrisas, ve fachada del colegio, se agarra con fuerza.",
+   "sonido": "Frenazo estilizado −10; motor −16.",
    "lineas": [
     {
-     "id": "E9-P1-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Una mujer te mira. Le sonríes.",
+     "id": "E8-P5-L1",
+     "personaje": "KATIE",
+     "acotacion": null,
+     "texto_voz": "¡AAAAAH!",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "5bd79075e2fec541a5b4a54a7d0bd879400eda93b1b6d91f21f90852485ebcdd"
+   "hash": "aae56c222e3246ee7096c7261742d462bccc552b97b19c1ff3283bafc1098291"
+  },
+  {
+   "id": "E8-P6",
+   "escena": 8,
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 44,
+   "t0": 53.1,
+   "t1": 54.4,
+   "cuadros": 39,
+   "tipo": "Exterior / interior salón",
+   "pov": false,
+   "accion": "Bus atraviesa panel de pared y se detiene; ladrillos caen lejos de alumnos.",
+   "sonido": "Impacto −6; cascote −12; caída de música 0,3 s.",
+   "lineas": [],
+   "textos_pantalla": [],
+   "hash": "f5e945df19db1ef3231daa839e405d936b4161eeac8b87050491da4b3281c163"
+  },
+  {
+   "id": "E8-P7",
+   "escena": 8,
+   "nombre_escena": "Transporte escolar / accidente",
+   "n_global": 45,
+   "t0": 54.4,
+   "t1": 55.7,
+   "cuadros": 39,
+   "tipo": "Medio supervisor",
+   "pov": false,
+   "accion": "Anota un check mientras polvo se disipa; estudiantes tranquilos detrás.",
+   "sonido": "Polvo/cascotes −21; marcador −12.",
+   "lineas": [
+    {
+     "id": "E8-P7-L1",
+     "personaje": "SUPERVISOR",
+     "acotacion": null,
+     "texto_voz": "Llegada puntual.",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "b2284f555b45c8bbf9ee3caca0c6ac3d5bb7f6e2e208c01ed54bba3d85831366"
+  },
+  {
+   "id": "E9-P1",
+   "escena": 9,
+   "nombre_escena": "La queja formal",
+   "n_global": 46,
+   "t0": 55.7,
+   "t1": 56.9,
+   "cuadros": 36,
+   "tipo": "Medio puerta",
+   "pov": false,
+   "accion": "Puerta se abre inmediatamente para el hijo, que baja con mochila.",
+   "sonido": "Neumática rápida −11; pasos −17.",
+   "lineas": [
+    {
+     "id": "E9-P1-L1",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "¡Hasta luego, campeón!",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "4c5f69c15e6bcf3cad3d2c7adce0e7329240aa898f1fca46ddcd6c61ee13687c"
   },
   {
    "id": "E9-P2",
    "escena": 9,
-   "nombre_escena": "La pelea",
-   "n_global": 48,
-   "t0": 51.7,
-   "t1": 53.5,
-   "cuadros": 54,
-   "tipo": "Primer plano, Katie",
+   "nombre_escena": "La queja formal",
+   "n_global": 47,
+   "t0": 56.9,
+   "t1": 58.6,
+   "cuadros": 51,
+   "tipo": "Primer plano Katie",
    "pov": false,
-   "accion": "Cara «gritando», roja.",
-   "sonido": "Pitidos",
+   "accion": "Mira la puerta abierta, al conductor, y baja el café al asiento con cuidado.",
+   "sonido": "Vaso sobre tela −15; leve acento −21.",
    "lineas": [
     {
      "id": "E9-P2-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Ah, la puerta sí funciona.",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "b5abdaa36ce6e7f04cf9dd6f2c205c1a233324544152debf2e330a819b2532cb"
+  },
+  {
+   "id": "E9-P3",
+   "escena": 9,
+   "nombre_escena": "La queja formal",
+   "n_global": 48,
+   "t0": 58.6,
+   "t1": 60.0,
+   "cuadros": 42,
+   "tipo": "Medio Katie",
+   "pov": false,
+   "accion": "Se incorpora rígida frente al conductor y alza brazo para reclamar.",
+   "sonido": "Motor al ralentí −24; música fuera.",
+   "lineas": [
+    {
+     "id": "E9-P3-L1",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Presentas una queja formal.",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "f038ad4a2429042168c3a5b2aa0acc8f498a0e10eea4093a9ce0b56dac2a8d27"
+  },
+  {
+   "id": "E9-P4",
+   "escena": 9,
+   "nombre_escena": "La queja formal",
+   "n_global": 49,
+   "t0": 60.0,
+   "t1": 61.1,
+   "cuadros": 33,
+   "tipo": "Primer plano Katie",
+   "pov": false,
+   "accion": "Explota con grito censurado, cejas inclinadas y brazos tensos.",
+   "sonido": "Pitidos −8; cubrir por completo cualquier fonema; voz −7.",
+   "lineas": [
+    {
+     "id": "E9-P4-L1",
      "personaje": "KATIE",
-     "acotacion": "sonido",
-     "texto_voz": "[gritando, furiosa] ¡… …! ¡AAAARGH!",
+     "acotacion": null,
+     "texto_voz": "¡… …! ¡AAAH!",
      "pitidos": [
       [
-       21,
-       22
+       1,
+       2
       ],
       [
-       23,
-       24
+       3,
+       4
       ]
      ]
     }
    ],
    "textos_pantalla": [],
-   "hash": "5bdedf3fcf38eaf244d1547da737385222591831f379b5a7aa29462acdede3f2"
-  },
-  {
-   "id": "E9-P3",
-   "escena": 9,
-   "nombre_escena": "La pelea",
-   "n_global": 49,
-   "t0": 53.5,
-   "t1": 54.5,
-   "cuadros": 30,
-   "tipo": "POV, celular",
-   "pov": true,
-   "accion": "La esposa escuchó todo.",
-   "sonido": "—",
-   "lineas": [
-    {
-     "id": "E9-P3-L1",
-     "personaje": "ESPOSA",
-     "acotacion": null,
-     "texto_voz": "¿Quién es esa mujer?",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "fedb6d1a9e2c4613e826d954e81f314c5d3c3a0eba7efde5ed53132425235b90"
-  },
-  {
-   "id": "E9-P4",
-   "escena": 9,
-   "nombre_escena": "La pelea",
-   "n_global": 50,
-   "t0": 54.5,
-   "t1": 55.7,
-   "cuadros": 36,
-   "tipo": "Medio, muchacho",
-   "pov": false,
-   "accion": "Un pasajero lo graba todo con el celular.",
-   "sonido": "Bip de grabar",
-   "lineas": [
-    {
-     "id": "E9-P4-L1",
-     "personaje": "MUCHACHO",
-     "acotacion": null,
-     "texto_voz": "Esto se hace viral.",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "a98c929f63d4b981b62175dba1b50e24a002a02d50327713782b0384f0a6cb83"
+   "hash": "24ed6d61eaf8682341aebbe36c596b961a512bea74a71cfa31613e1f4b8f0760"
   },
   {
    "id": "E9-P5",
    "escena": 9,
-   "nombre_escena": "La pelea",
-   "n_global": 51,
-   "t0": 55.7,
-   "t1": 56.9,
-   "cuadros": 36,
-   "tipo": "General, salón",
+   "nombre_escena": "La queja formal",
+   "n_global": 50,
+   "t0": 61.1,
+   "t1": 62.2,
+   "cuadros": 33,
+   "tipo": "Detalle móvil B",
    "pov": false,
-   "accion": "Katie se baja por el hueco de la pared, despeinada.",
-   "sonido": "Pasos en escombros",
+   "accion": "Contador sube de 12.842 a 98.000; reacciones y comentario «Pasajera loca».",
+   "sonido": "Notificaciones −16; electrónica −20.",
    "lineas": [
     {
      "id": "E9-P5-L1",
      "personaje": "NARRADOR",
      "acotacion": "en off",
-     "texto_voz": "Alguien se baja. Seguro era la abuela.",
+     "texto_voz": "Muy profesional.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "4833a53aa22e9ed2ca06f4b60a0acdfbee838ceb1f44fea484b1056492bc691e"
+   "hash": "7ca5d8843fcb53414f3fcd3bd7affed90ae3590c29d3cf1f3adfbfc70fe5130b"
+  },
+  {
+   "id": "E9-P6",
+   "escena": 9,
+   "nombre_escena": "La queja formal",
+   "n_global": 51,
+   "t0": 62.2,
+   "t1": 63.4,
+   "cuadros": 36,
+   "tipo": "Medio conductor",
+   "pov": false,
+   "accion": "Ofrece el mismo paquete de chicle; supervisor anota detrás.",
+   "sonido": "Envoltorio −12; exclamación musical −20.",
+   "lineas": [
+    {
+     "id": "E9-P6-L1",
+     "personaje": "CONDUCTOR",
+     "acotacion": null,
+     "texto_voz": "¿Otro chicle?",
+     "pitidos": []
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "95499c87a830838d7b4cf01017e9a0e28fc4417ddc182796e7b56f0fd6c960ed"
   },
   {
    "id": "E10-P1",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 52,
-   "t0": 56.9,
-   "t1": 58.3,
-   "cuadros": 42,
-   "tipo": "Noticiero",
+   "t0": 63.4,
+   "t1": 64.7,
+   "cuadros": 39,
+   "tipo": "Detalle teléfono Katie",
    "pov": false,
-   "accion": "Presentadora con el video de Katie detrás.",
-   "sonido": "Cortina de noticias",
+   "accion": "Clip del grito circula, montaje de interfaz con titular «PASAJERA AGRESIVA».",
+   "sonido": "Notificación −14; sting de noticia −19.",
    "lineas": [
     {
      "id": "E10-P1-L1",
-     "personaje": "PRESENTADORA",
-     "acotacion": null,
-     "texto_voz": "Mujer insulta a humilde conductor.",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Te vuelves famosa.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "ebf1de523f026ddf151f6b4608ebb2ed1fe3273f287f38cb9126cf984b3010b0"
+   "hash": "30e3ea8726a3f478addebb2b33d838ca74b8635522f9dfab1eb755fc24544138"
   },
   {
    "id": "E10-P2",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 53,
-   "t0": 58.3,
-   "t1": 59.3,
-   "cuadros": 30,
-   "tipo": "Pantalla de celular",
+   "t0": 64.7,
+   "t1": 66.2,
+   "cuadros": 45,
+   "tipo": "Pantalla noticia",
    "pov": false,
-   "accion": "Reel con 12 M de vistas.",
-   "sonido": "Notificaciones",
-   "lineas": [],
-   "textos_pantalla": [
-    "qué grosera",
-    "pobre señor"
+   "accion": "Presentador ficticio con sobreimpreso «ÚLTIMA HORA».",
+   "sonido": "Sintonía noticias −25 bajo voz.",
+   "lineas": [
+    {
+     "id": "E10-P2-L1",
+     "personaje": "PRESENTADOR",
+     "acotacion": null,
+     "texto_voz": "Pasajera agrede a conductor.",
+     "pitidos": []
+    }
    ],
-   "hash": "b00c1133b7ad427c7b12729ed2b6bc79d337a3c2bccc689e5d346be56b0fd98f"
+   "textos_pantalla": [],
+   "hash": "e3f626422cc02a62a40cefe8b92452d68b59c98e9fc78c9de373f40af89c7c5a"
   },
   {
    "id": "E10-P3",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 54,
-   "t0": 59.3,
-   "t1": 60.3,
+   "t0": 66.2,
+   "t1": 67.2,
    "cuadros": 30,
-   "tipo": "Pantalla de celular",
+   "tipo": "Detalle clip viral",
    "pov": false,
-   "accion": "Un TikTok baila con el grito de Katie como audio.",
-   "sonido": "Remix del grito",
+   "accion": "Se repite fracción del grito censurado sin contexto; emojis y recortes.",
+   "sonido": "Pii breve −10; reacciones −18.",
    "lineas": [],
    "textos_pantalla": [],
-   "hash": "c9ec27328c7fdcf9d11f3030997b5371a7bcc013c0e5fbcb3bee07454f9cadbc"
+   "hash": "fbef6874a141f7dc796990318bf77cf3e80eec124469281cb73d86bfeedb1a90"
   },
   {
    "id": "E10-P4",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 55,
-   "t0": 60.3,
-   "t1": 61.5,
-   "cuadros": 36,
-   "tipo": "Supermercado",
+   "t0": 67.2,
+   "t1": 68.9,
+   "cuadros": 51,
+   "tipo": "Medio supervisor y conductor",
    "pov": false,
-   "accion": "Todos voltean a mirar a Katie con un café nuevo.",
-   "sonido": "Silencio",
+   "accion": "Supervisor entrega medalla; conductor sonríe satisfecho.",
+   "sonido": "Aplausos −21; roce medalla −14.",
    "lineas": [
     {
      "id": "E10-P4-L1",
-     "personaje": "SEÑORA",
-     "acotacion": null,
-     "texto_voz": "¡Es ella!",
+     "personaje": "NARRADOR",
+     "acotacion": "en off",
+     "texto_voz": "Y él recibe un premio.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "5ad4f18979b02aa73109ec77309e084a881aef5339ae8795e2e0f8d71326f133"
+   "hash": "faeb9abf30a314e270a2ed023d93c79e7f35963dba2c7086806684d2e1030619"
   },
   {
    "id": "E10-P5",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 56,
-   "t0": 61.5,
-   "t1": 62.7,
-   "cuadros": 36,
-   "tipo": "Noticiero",
+   "t0": 68.9,
+   "t1": 70.3,
+   "cuadros": 42,
+   "tipo": "Medio conductor",
    "pov": false,
-   "accion": "Entrevista al conductor (tú), de espaldas y con gafas.",
-   "sonido": "—",
+   "accion": "Sostiene trofeo y medalla; detrás un letrero «EMPLEADO DEL MES».",
+   "sonido": "Aplausos −23; sting −19.",
    "lineas": [
     {
      "id": "E10-P5-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Te entrevistan. Eres un héroe.",
+     "personaje": "PRESENTADOR",
+     "acotacion": null,
+     "texto_voz": "Por su admirable paciencia.",
      "pitidos": []
     }
    ],
    "textos_pantalla": [],
-   "hash": "637a0f26562480e1775c639b1d1ec12e3da99e5f0a9ef2133662e756ff0bc857"
+   "hash": "10a75bcad268ea8e5ceb7e634c45371e10ae2847de41aa4f36318024c59a8faf"
   },
   {
    "id": "E10-P6",
    "escena": 10,
-   "nombre_escena": "Viral",
+   "nombre_escena": "El empleado del mes",
    "n_global": 57,
-   "t0": 62.7,
-   "t1": 63.9,
-   "cuadros": 36,
-   "tipo": "Primer plano, Katie",
+   "t0": 70.3,
+   "t1": 71.3,
+   "cuadros": 30,
+   "tipo": "Primer plano supervisor",
    "pov": false,
-   "accion": "Katie en su sofá mira el noticiero; el ojo le tiembla.",
-   "sonido": "Ojo que tiembla",
+   "accion": "Aplaude orgulloso; carpeta con casillas marcadas en mano o bajo brazo.",
+   "sonido": "Dos aplausos −15.",
    "lineas": [],
    "textos_pantalla": [],
-   "hash": "459ae16ae18c45f4a208c36222baaec1b942833458fe4ae977ba6b1c9f4236fd"
+   "hash": "7cc10f08481ee1a89f220a618f12d8e31aaa5c88934d323fc5751a961f561cd6"
+  },
+  {
+   "id": "E10-P7",
+   "escena": 10,
+   "nombre_escena": "El empleado del mes",
+   "n_global": 58,
+   "t0": 71.3,
+   "t1": 72.1,
+   "cuadros": 24,
+   "tipo": "Primer plano Katie",
+   "pov": false,
+   "accion": "Sostiene café y teléfono; expresión de rabia incrédula.",
+   "sonido": "Pii −7; música se corta.",
+   "lineas": [
+    {
+     "id": "E10-P7-L1",
+     "personaje": "KATIE",
+     "acotacion": null,
+     "texto_voz": "¡…!",
+     "pitidos": [
+      [
+       1,
+       2
+      ]
+     ]
+    }
+   ],
+   "textos_pantalla": [],
+   "hash": "42fa24ee605cccefd7dc58873566f5cdacde36b427aff90bbe3a1ca63ebf23a1"
+  },
+  {
+   "id": "E10-P8",
+   "escena": 10,
+   "nombre_escena": "El empleado del mes",
+   "n_global": 59,
+   "t0": 72.1,
+   "t1": 72.9,
+   "cuadros": 24,
+   "tipo": "Detalle teléfono",
+   "pov": false,
+   "accion": "La noticia muestra un fotograma del conductor al volante; ocupa el teléfono completo.",
+   "sonido": "Motor aparece como puente sonoro −19.",
+   "lineas": [],
+   "textos_pantalla": [],
+   "hash": "f022f75e30fc65119172bd205581ebd7723479c04daa30af4616ca3bb8bea2fb"
   },
   {
    "id": "E11-P1",
    "escena": 11,
-   "nombre_escena": "Moraleja y bucle",
-   "n_global": 58,
-   "t0": 63.9,
-   "t1": 66.7,
-   "cuadros": 84,
-   "tipo": "General, parada",
-   "pov": false,
-   "accion": "A la mañana siguiente, el mismo bus aparece a lo lejos.",
-   "sonido": "Motor lejano",
-   "lineas": [],
-   "textos_pantalla": [
-    "Moraleja: no presiones el botón. El botón te presiona a ti."
-   ],
-   "hash": "b35c46b51f279468daae8dba0d3dfda0bebb3d24843946ba6251c5b72cd1c8cb"
-  },
-  {
-   "id": "E11-P2",
-   "escena": 11,
-   "nombre_escena": "Moraleja y bucle",
-   "n_global": 59,
-   "t0": 66.7,
-   "t1": 67.5,
-   "cuadros": 24,
-   "tipo": "Primer plano, Katie",
-   "pov": false,
-   "accion": "Cara «asustada»; aprieta el café.",
-   "sonido": "—",
-   "lineas": [
-    {
-     "id": "E11-P2-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Se te antoja un café.",
-     "pitidos": []
-    }
-   ],
-   "textos_pantalla": [],
-   "hash": "f7e31e59564001799a77fa11452f58e51412fa77fd9d04b928f41f1282399059"
-  },
-  {
-   "id": "E11-P3",
-   "escena": 11,
-   "nombre_escena": "Moraleja y bucle",
+   "nombre_escena": "Bucle inmediato",
    "n_global": 60,
-   "t0": 67.5,
-   "t1": 68.3,
+   "t0": 72.9,
+   "t1": 73.7,
    "cuadros": 24,
-   "tipo": "General, calle",
+   "tipo": "Interior bus / match",
    "pov": false,
-   "accion": "Katie corre detrás del bus; empalma con la carrera exterior dentro del plano 1.",
-   "sonido": "Pasos, motor",
-   "lineas": [
-    {
-     "id": "E11-P3-L1",
-     "personaje": "NARRADOR",
-     "acotacion": "en off",
-     "texto_voz": "Vas tarde. Como siempre.",
-     "pitidos": []
-    }
-   ],
+   "accion": "El fotograma de la noticia se convierte en vista del volante y calle correspondiente al arranque. Ajustar transform de montaje para que el último fotograma empalme con P01 original; no reanimar P01.",
+   "sonido": "Motor continuo igualado a P01; sin música de cierre.",
+   "lineas": [],
    "textos_pantalla": [],
-   "hash": "90f73061cdf2bd32c50368bb6cce64bee23a040e043f73ab2d5d385eac1fb4ae"
+   "hash": "992d768a0ac3905c15a1eb3a41e587f01d1fe2213bbab0c6c526675022fa09f9"
   }
  ]
 }

@@ -1,90 +1,756 @@
 {
-  "titulo": "01 · Katie en el bus (guion v3)",
-  "duracion_objetivo_s": 68.3,
-  "fps": 30,
-  "nota": "Fuente de los tiempos. La tabla de 01_bus.md se genera con katie/guiones/tabla_planos.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido. v3: Katie solo hace sonidos; un narrador en off (Adam «3_fuerte») te habla en segunda persona, dicta tus acciones y tú obedeces ignorando a Katie.",
-  "escenas": [
-    {"nombre": "La carrera", "planos": [
-      [1.8, "POV frontal y general, calle", "0–1,2 s: el conductor avanza por la ciudad, con el volante y el supermercado visibles. Corte a Katie corriendo por la acera tras el bus con su café y bolso.", "Texto: «POV: eres el conductor y Katie quiere bajarse» | NARRADOR (en off): «Vas tarde. Como siempre.»", "Pasos, motor"],
-      [0.8, "Detalle, tacones", "Sus pies saltan un charco.", "—", "Chapoteo"],
-      [1.7, "POV, espejo lateral", "Katie aparece en el espejo, cada vez más cerca.", "NARRADOR (en off): «Por el espejo, alguien corre.»", "—"],
-      [1.0, "Primer plano, Katie", "Cara «apurada», sin aire.", "KATIE (sonido): «[jadeando] ¡Hah… hah… hah!»", "Jadeo"],
-      [2.0, "Detalle, puerta", "Katie golpea el vidrio con la palma.", "NARRADOR (en off): «Golpea el vidrio. Suspiras.»", "Golpes en el vidrio"],
-      [1.8, "Detalle, palanca", "La mano del conductor abre la puerta sin ganas.", "NARRADOR (en off): «Le abres. Lentamente.»", "Puertas neumáticas"]
-    ]},
-    {"nombre": "El arranque", "planos": [
-      [1.0, "Medio, puerta", "Katie sube con una sonrisa de alivio.", "KATIE (sonido): «[suspiro de alivio] Haaah…»", "—"],
-      [0.8, "Detalle, pie en el acelerador", "El pie del conductor pisa a fondo.", "NARRADOR (en off): «Pisas a fondo.»", "Motor ruge"],
-      [1.2, "Lateral, cámara lenta", "Katie se va hacia atrás y el café sale volando.", "—", "Silbido de aire"],
-      [1.0, "Detalle, café", "El café cae entero sobre su blusa.", "KATIE (sonido): «[grito ahogado] ¡Ah!»", "Salpicadura"],
-      [1.0, "Primer plano, Katie", "Cara «ojo temblando», blusa manchada.", "NARRADOR (en off): «Huele a café. Se te antoja uno.»", "—"]
-    ]},
-    {"nombre": "Velocidad extrema", "planos": [
-      [1.2, "General exterior", "El bus pasa a toda velocidad; vuelan hojas y un sombrero.", "NARRADOR (en off): «Vas a ciento veinte. Te sientes vivo.»", "Viento, Doppler"],
-      [1.0, "Medio, pasillo", "Tres pasajeros pegados a las ventanas por la fuerza.", "—", "Vidrio que cruje"],
-      [1.2, "Primer plano, abuela", "La abuela teje tranquila, sin moverse.", "ABUELA: «Hoy va lento.»", "Agujas"],
-      [1.0, "Medio, perro", "Un perro saca la cabeza por la ventana, feliz.", "—", "Ladrido"],
-      [1.4, "Primer plano, Katie", "Katie colgada del tubo, con la cara aplastada por el viento.", "KATIE (sonido): «[gritando contra el viento] ¡Aaaaah!»", "Viento"],
-      [1.0, "Detalle, velocímetro", "La aguja pasa de 120 a 180; tu mano sube el volumen de la radio.", "NARRADOR (en off): «Ciento ochenta. Pones tu canción favorita.»", "Pitido del tablero, música a todo volumen"]
-    ]},
-    {"nombre": "El botón", "planos": [
-      [1.0, "Medio, Katie", "Katie ve su edificio por la ventana.", "KATIE (sonido): «[emocionada] ¡Ah!»", "—"],
-      [0.8, "Detalle, dedo", "El dedo de Katie presiona el botón rojo.", "—", "Clic"],
-      [0.8, "Detalle, letrero", "Se enciende «PARADA SOLICITADA».", "NARRADOR (en off): «Suena un ding. Qué canción tan rara.»", "Ding"],
-      [1.2, "POV, celular en el tablero", "Suena el celular: «Amor ❤️» con la foto de la esposa.", "NARRADOR (en off): «Te llama tu esposa. Contestas, claro.»", "Tono de llamada"],
-      [1.2, "POV, mano", "Tu mano contesta en altavoz.", "ESPOSA: «¿Dónde estás?»", "—"]
-    ]},
-    {"nombre": "La llamada", "planos": [
-      [1.2, "Medio, pasajeros", "La abuela y el hombre del perro escuchan la llamada en altavoz, sin inmutarse.", "ESPOSA: «Los niños quieren hablarte.»", "—"],
-      [1.0, "Medio, Katie", "Katie señala la parada que se acerca.", "KATIE (sonido): «[carraspea] ¡Ejem! ¡EJEM!»", "—"],
-      [1.2, "POV, celular", "Dos niños aparecen en videollamada.", "HIJOS: «¡Papiii!»", "Niños gritando"],
-      [1.0, "Detalle, radio y letrero", "Tu mano cambia la emisora mientras la luz de parada parpadea más rápido.", "NARRADOR (en off): «Le cambias la música, por si es eso.»", "Cambio de emisora, ding, ding"],
-      [1.2, "Medio, Katie", "Katie mira el celular del conductor, incrédula.", "ESPOSA: «¿Pollo o pasta? Decide ya.»", "—"],
-      [1.4, "Primer plano, Katie", "Cara «furiosa», a punto de explotar.", "KATIE (sonido): «[furiosa] ¡Grrrr… AAAH!»", "Ding, ding, ding"]
-    ]},
-    {"nombre": "La parada perdida y el choque", "planos": [
-      [1.0, "General exterior", "El bus pasa la parada como un rayo, con todas las ventanas abriéndose de golpe.", "NARRADOR (en off): «Abres las ventanas. Le ofreces un chicle a la abuela.»", "Doppler, ventanas"],
-      [1.0, "Medio, ventana trasera", "Katie pegada a la ventana ve su edificio alejarse.", "KATIE (sonido): «[lamento] ¡Aaaaay!»", "—"],
-      [0.8, "Detalle, celular en el tablero", "Los hijos gritan en la videollamada.", "HIJOS: «¡Pizza! ¡Pizza!»", "—"],
-      [0.8, "POV, parabrisas", "Un carro familiar cruza enfrente.", "NARRADOR (en off): «Un carro. Tú tienes vía.»", "Bocina"],
-      [1.0, "General, cruce", "El bus le arranca la puerta al carro.", "—", "Golpe metálico"],
-      [1.2, "Medio, carro", "La familia sigue comiendo helado, sin puerta.", "NIÑO: «Rico.»", "Lengüetazo"],
-      [1.2, "Primer plano, Katie", "Katie, despeinada, mira hacia atrás: la puerta del carro cuelga del bus.", "KATIE (sonido): «[incrédula] ¿¡Eeeh!?»", "—"]
-    ]},
-    {"nombre": "Frenazo y vuelo", "planos": [
-      [1.0, "POV, celular", "La esposa, molesta.", "ESPOSA: «¿Por qué nunca frenas?»", "—"],
-      [0.6, "Detalle, pie en el freno", "El pie frena en seco.", "NARRADOR (en off): «Frenas.»", "Chirrido"],
-      [1.6, "Lateral, cámara lenta", "Katie vuela por todo el pasillo, girando.", "KATIE (sonido lento): «Aaaaaah…»", "Música épica"],
-      [0.8, "Medio, abuela", "La abuela atrapa una aguja sin mirar.", "—", "—"],
-      [0.8, "Medio, perro", "El perro la mira pasar volando.", "—", "—"],
-      [1.2, "Primer plano, Katie", "Katie estampada contra el parabrisas, cara aplastada; tus limpiaparabrisas le pasan por encima.", "NARRADOR (en off): «Algo golpea el vidrio. Prendes los limpiaparabrisas.»", "Golpe seco, limpiaparabrisas"]
-    ]},
-    {"nombre": "El colegio", "planos": [
-      [1.0, "Exterior", "El bus no termina de frenar y atraviesa la pared de un colegio.", "NARRADOR (en off): «Frenas… más o menos.»", "Ladrillos"],
-      [1.0, "General, salón", "El bus entra al salón entre polvo de bloques.", "—", "Campana escolar"],
-      [1.0, "Medio, dos niños", "Dos niños cubiertos de polvo siguen con la tarea.", "—", "Lápiz"],
-      [1.2, "Primer plano, niña", "La niña levanta la mirada, aburrida.", "NIÑA: «¿Hay recreo?»", "—"],
-      [0.8, "Detalle, pizarra", "La pizarra dice «Hoy: seguridad vial».", "—", "—"]
-    ]},
-    {"nombre": "La pelea", "planos": [
-      [0.8, "POV, de frente", "Katie se despega del vidrio y te mira.", "NARRADOR (en off): «Una mujer te mira. Le sonríes.»", "Ventosa"],
-      [1.8, "Primer plano, Katie", "Cara «gritando», roja.", "KATIE (sonido): «[gritando, furiosa] ¡[PIII] [PIII]! ¡AAAARGH!»", "Pitidos"],
-      [1.0, "POV, celular", "La esposa escuchó todo.", "ESPOSA: «¿Quién es esa mujer?»", "—"],
-      [1.2, "Medio, muchacho", "Un pasajero lo graba todo con el celular.", "MUCHACHO: «Esto se hace viral.»", "Bip de grabar"],
-      [1.2, "General, salón", "Katie se baja por el hueco de la pared, despeinada.", "NARRADOR (en off): «Alguien se baja. Seguro era la abuela.»", "Pasos en escombros"]
-    ]},
-    {"nombre": "Viral", "planos": [
-      [1.4, "Noticiero", "Presentadora con el video de Katie detrás.", "PRESENTADORA: «Mujer insulta a humilde conductor.»", "Cortina de noticias"],
-      [1.0, "Pantalla de celular", "Reel con 12 M de vistas.", "Texto: «qué grosera», «pobre señor»", "Notificaciones"],
-      [1.0, "Pantalla de celular", "Un TikTok baila con el grito de Katie como audio.", "—", "Remix del grito"],
-      [1.2, "Supermercado", "Todos voltean a mirar a Katie con un café nuevo.", "SEÑORA: «¡Es ella!»", "Silencio"],
-      [1.2, "Noticiero", "Entrevista al conductor (tú), de espaldas y con gafas.", "NARRADOR (en off): «Te entrevistan. Eres un héroe.»", "—"],
-      [1.2, "Primer plano, Katie", "Katie en su sofá mira el noticiero; el ojo le tiembla.", "—", "Ojo que tiembla"]
-    ]},
-    {"nombre": "Moraleja y bucle", "planos": [
-      [2.8, "General, parada", "A la mañana siguiente, el mismo bus aparece a lo lejos.", "Texto: «Moraleja: no presiones el botón. El botón te presiona a ti.»", "Motor lejano"],
-      [0.8, "Primer plano, Katie", "Cara «asustada»; aprieta el café.", "NARRADOR (en off): «Se te antoja un café.»", "—"],
-      [0.8, "General, calle", "Katie corre detrás del bus; empalma con la carrera exterior dentro del plano 1.", "NARRADOR (en off): «Vas tarde. Como siempre.»", "Pasos, motor"]
-    ]}
-  ]
+ "titulo": "01 · Katie en el bus (guion técnico V4)",
+ "fps": 30,
+ "nota": "Generado desde katie/guiones/01_bus_v4.md con v4_a_json.py. Campos de cada plano: segundos, plano, acción, diálogo o texto, sonido. Las notas de cámara y mezcla del V4 van en notas_v4 y no entran al hash.",
+ "escenas": [
+  {
+   "nombre": "Alcanzar el bus",
+   "ambiente": "Calle urbana de mañana; conservar absolutamente el montaje, cámaras, geometría, luz y movimientos ya renderizados. No reanimar. Únicamente voz, sonido y título. Peatón, tráfico, conductor y Katie. El título «POV: solo querías llegar al trabajo» dura 2,0 s (todo P01 y primeros 0,2 s de P02).",
+   "planos": [
+    [
+     1.8,
+     "POV frontal y general, calle",
+     "0–1,2 s: volante, brazo del conductor, calle y supermercado. 1,2–1,8 s: Katie corre detrás del bus con bolso y café; cruza peatón. No modificar.",
+     "Texto: «POV: solo querías llegar al trabajo» | NARRADOR (en off): «Vas tarde al trabajo.»",
+     "Motor −17; tráfico −23; pasos −13; título sobre imagen."
+    ],
+    [
+     0.8,
+     "Detalle, tacones",
+     "Katie salta exactamente el charco existente.",
+     "NARRADOR (en off): «Atajo.»",
+     "Tacón −10; salpicadura corta −13."
+    ],
+    [
+     1.7,
+     "POV, espejo lateral",
+     "Katie avanza reflejada en el espejo lateral.",
+     "NARRADOR (en off): «El conductor te ve.»",
+     "Motor −16; pasos lejanos −19."
+    ],
+    [
+     1.0,
+     "Primer plano, Katie",
+     "Rostro apurado y respiración entrecortada.",
+     "KATIE (jadeo): «¡Ah! ¡Ah!»",
+     "Jadeo −7; ambiente −24."
+    ],
+    [
+     2.0,
+     "Detalle, puerta",
+     "Palma golpea tres veces el vidrio desde el interior.",
+     "NARRADOR (en off): «Le pides amablemente que pare.»",
+     "Tres golpes secos −10, separados según animación."
+    ],
+    [
+     1.8,
+     "Detalle, palanca",
+     "Mano acciona la palanca; puerta abre muy lentamente.",
+     "NARRADOR (en off): «Servicio exprés.»",
+     "Palanca −12; neumática y chirrido −16."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P01",
+     "camara": "Corte interno original a 1,2 s. Conservar composición y exposición."
+    },
+    {
+     "v4": "P02",
+     "camara": "Conservar encuadre de pies y salto."
+    },
+    {
+     "v4": "P03",
+     "camara": "Conservar reflexión; no añadir gesto del conductor."
+    },
+    {
+     "v4": "P04",
+     "camara": "Conservar primer plano y expresión."
+    },
+    {
+     "v4": "P05",
+     "camara": "Conservar exactamente tres golpes; cortes originales."
+    },
+    {
+     "v4": "P06",
+     "camara": "Mantener velocidad original; corte directo al interior."
+    }
+   ]
+  },
+  {
+   "nombre": "Un viaje relajante",
+   "ambiente": "Interior bus existente. Luz cálida lateral de ventanas (5000–5500 K orientativo), rebote suave y sombras; fondo levemente desenfocado. Conductor con gafas y uniforme, manos al volante; móvil A en manos libres para llamadas, móvil B fijo en tablero con pequeño LED rojo sin explicar. Supervisor en asiento delantero con carpeta e identificación parcialmente oculta. Niño con mochila escolar al fondo, pasajero dormido y lector. No subrayar todavía las pistas.",
+   "planos": [
+    [
+     1.2,
+     "Medio lateral",
+     "Katie entra y alza la mano; café firme, sonrisa fatigada.",
+     "NARRADOR (en off): «Subes y saludas.»",
+     "Escalón −15; puerta −18."
+    ],
+    [
+     1.4,
+     "Medio conductor",
+     "Sonríe mirando carretera, sin dirigir la mirada a Katie; móvil B visible en borde.",
+     "CONDUCTOR: «¡Buenos días, mi amor!»",
+     "Motor −19; roce uniforme −24."
+    ],
+    [
+     1.3,
+     "Detalle móvil A",
+     "Interfaz llamada manos libres, icono esposa. No mostrar marca ni rostro nuevo.",
+     "ESPOSA: «Hola, gordito.»",
+     "Filtro teléfono mono; motor −23."
+    ],
+    [
+     1.0,
+     "Primer plano Katie",
+     "Sonrisa desaparece, cejas se elevan; mira a conductor y teléfono.",
+     "NARRADOR (en off): «No era contigo.»",
+     "Microacento musical −21."
+    ],
+    [
+     1.2,
+     "Medio asiento",
+     "Katie se sienta y suelta aire; supervisor al fondo anota, niño con mochila visible.",
+     "NARRADOR (en off): «Te sientas tranquilamente.»",
+     "Asiento −15; lápiz −25."
+    ],
+    [
+     1.1,
+     "General interior",
+     "Arranque brusco; Katie golpea respaldo, café sigue en mano; lector no reacciona.",
+     "KATIE: «¡AAAH!»",
+     "Motor sube −10; golpe acolchado −9."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P07",
+     "camara": "35 mm equivalente; leve seguimiento lateral, luz exterior entra por puerta."
+    },
+    {
+     "v4": "P08",
+     "camara": "50 mm; foco conductor; cortar por gesto de sonrisa."
+    },
+    {
+     "v4": "P09",
+     "camara": "85 mm; pantalla legible, sin parpadeo; corte directo."
+    },
+    {
+     "v4": "P10",
+     "camara": "70 mm; acercamiento 3% con corte al asiento."
+    },
+    {
+     "v4": "P11",
+     "camara": "35 mm; mover foco levemente a Katie; no destacar supervisor."
+    },
+    {
+     "v4": "P12",
+     "camara": "24 mm; sacudida breve 2–3 fotogramas, sin deformar cuerpos."
+    }
+   ]
+  },
+  {
+   "nombre": "La parada ignorada",
+   "ambiente": "Bus circula por calle conocida. Exterior diurno y dirección de viaje constante. Local de trabajo ficticio con letrero «OFICINA» fácil de leer. Música del bus diegética entra únicamente cuando conductor aumenta volumen; evitar canción reconocible.",
+   "planos": [
+    [
+     1.3,
+     "Medio Katie / ventana",
+     "Katie reconoce oficina y sonríe aliviada; señala al exterior.",
+     "NARRADOR (en off): «Ves tu parada.»",
+     "Tráfico −23; cama musical −24."
+    ],
+    [
+     1.0,
+     "Detalle botón",
+     "Pulsa botón de parada una vez; indicador rojo se ilumina.",
+     "NARRADOR (en off): «Presionas el botón.»",
+     "Ding −10; clic −15."
+    ],
+    [
+     1.0,
+     "Detalle radio",
+     "Conductor gira perilla de volumen como respuesta equivocada.",
+     "—",
+     "Música diegética entra −15 y baja a −24 bajo voz."
+    ],
+    [
+     1.2,
+     "Exterior lateral",
+     "Bus pasa frente a oficina sin reducir velocidad; Katie queda visible tras vidrio.",
+     "NARRADOR (en off): «Pierdes tu parada.»",
+     "Motor −14; pasada de aire −18."
+    ],
+    [
+     1.4,
+     "Primer plano Katie",
+     "Sonrisa se convierte en incredulidad; gira hacia el botón.",
+     "NARRADOR (en off): «Al menos tienes música.»",
+     "Radio −25; leve beat cómico −20."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P13",
+     "camara": "50 mm; foco Katie → letrero; corte en señal."
+    },
+    {
+     "v4": "P14",
+     "camara": "85 mm fijo; luz roja pequeña, sin bloom exagerado."
+    },
+    {
+     "v4": "P15",
+     "camara": "85 mm; corte motivado por ding; manos rígidas."
+    },
+    {
+     "v4": "P16",
+     "camara": "35 mm; paneo breve; desenfoque de movimiento moderado."
+    },
+    {
+     "v4": "P17",
+     "camara": "70 mm; cortar con la mirada hacia botón para continuidad."
+    }
+   ]
+  },
+  {
+   "nombre": "El segundo intento",
+   "ambiente": "Mismo interior. Ventanas operables, viento estilizado con movimiento de coleta y accesorios articulados sin deformar mallas. Supervisor al fondo sigue anotando; pasajero dormido.",
+   "planos": [
+    [
+     1.2,
+     "Detalle botón",
+     "Katie lo presiona tres veces, con movimientos cada vez más rápidos.",
+     "NARRADOR (en off): «Insistes.»",
+     "Tres dings −11; clics −17."
+    ],
+    [
+     0.8,
+     "Detalle conductor",
+     "Acciona apertura de ventanas, imperturbable.",
+     "CONDUCTOR: «¡Qué calor!»",
+     "Interruptor −14; ventanas −15."
+    ],
+    [
+     1.0,
+     "General interior",
+     "Se abren ventanas; ráfaga mueve coleta y periódico; dormido permanece inmóvil.",
+     "—",
+     "Viento −11; papel −15; música −25."
+    ],
+    [
+     1.4,
+     "Primer plano Katie",
+     "Entrecierra ojos por viento, se agarra al asiento y protesta con mirada.",
+     "NARRADOR (en off): «Ahora tienes ventilación.»",
+     "Viento baja −22 tras entrada de voz."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P18",
+     "camara": "85 mm; cortes secos, no repetir plano idéntico del P14: ángulo diagonal."
+    },
+    {
+     "v4": "P19",
+     "camara": "50 mm; corte en la mano."
+    },
+    {
+     "v4": "P20",
+     "camara": "28 mm; vibración breve y ligera; mantener luz diurna."
+    },
+    {
+     "v4": "P21",
+     "camara": "70 mm; acercamiento sutil; su mirada motiva siguiente escena."
+    }
+   ]
+  },
+  {
+   "nombre": "Atención al cliente",
+   "ambiente": "Pasillo al lado del conductor. Supervisor en profundidad; móvil B presente, todavía sin revelar pantalla. Chicle como accesorio reutilizable. Katie se inclina sin abandonar el café.",
+   "planos": [
+    [
+     1.4,
+     "Medio pasillo",
+     "Katie se levanta, camina hacia conductor y apunta a la puerta.",
+     "NARRADOR (en off): «Le explicas con señas.»",
+     "Tacones −14; motor −20."
+    ],
+    [
+     0.8,
+     "Primer plano Katie",
+     "Frunce cejas y señala con insistencia.",
+     "KATIE: «¡MMM!»",
+     "Gruñido −7."
+    ],
+    [
+     1.1,
+     "Detalle mano conductor",
+     "Saca paquete de chicles sin mirar a Katie.",
+     "CONDUCTOR: «¿Quieres un chicle?»",
+     "Envoltorio −14; radio −26."
+    ],
+    [
+     1.1,
+     "Medio dos personajes",
+     "Conductor extiende chicle; Katie queda rígida e incrédula.",
+     "NARRADOR (en off): «También incluye refrigerio.»",
+     "Acento seco −19; música baja."
+    ],
+    [
+     1.1,
+     "Detalle identificación",
+     "Katie baja su mano y ve el distintivo «SUPERVISOR» en el pasajero formal.",
+     "NARRADOR (en off): «Pero encuentras ayuda.»",
+     "Lápiz −16; golpe musical breve −20."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P22",
+     "camara": "35 mm; seguimiento corto hacia delante."
+    },
+    {
+     "v4": "P23",
+     "camara": "70 mm; corte por dirección de mirada."
+    },
+    {
+     "v4": "P24",
+     "camara": "85 mm, foco en paquete; luz lateral."
+    },
+    {
+     "v4": "P25",
+     "camara": "50 mm; sostener reacción sin detener ritmo."
+    },
+    {
+     "v4": "P26",
+     "camara": "85 mm; cambio de foco de mano a placa; corte de mirada."
+    }
+   ]
+  },
+  {
+   "nombre": "La falsa esperanza",
+   "ambiente": "Supervisor formal con carpeta, bolígrafo y gafas opcionales. Apariencia confiable, expresión seria y distante. Katie lo interpreta como solución. Motor aumenta progresivamente; mantener paleta del interior, con un toque de contraste durante la revelación.",
+   "planos": [
+    [
+     1.6,
+     "Medio supervisor",
+     "Levanta la carpeta; placa visible. Katie se acerca creyendo que la escuchará.",
+     "NARRADOR (en off): «Es el supervisor.»",
+     "Motor −19; lápiz −20."
+    ],
+    [
+     0.9,
+     "Medio Katie",
+     "Señala hacia conductor y puerta con urgencia, rostro suplicante.",
+     "KATIE: «¡MMM!»",
+     "Gruñido −7; pasos −16."
+    ],
+    [
+     1.1,
+     "Detalle carpeta",
+     "Supervisor marca casilla «PUNTUALIDAD» con check verde.",
+     "—",
+     "Marcador −11; clic cómico −18."
+    ],
+    [
+     1.4,
+     "Primer plano supervisor",
+     "Asiente satisfecho como si todo estuviera perfectamente bien.",
+     "SUPERVISOR: «Excelente manejo del tiempo.»",
+     "Motor −22; sin sting sobre diálogo."
+    ],
+    [
+     1.4,
+     "Primer plano Katie",
+     "Se congela, mirada pasa del supervisor al conductor.",
+     "NARRADOR (en off): «Estás en buenas manos.»",
+     "Motor −20; nota seca −23."
+    ],
+    [
+     1.2,
+     "Exterior frontal oblicuo",
+     "Bus cruza semáforo rojo sin reducir velocidad.",
+     "—",
+     "Motor −11; bocina de carro −15; neumáticos −17."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P27",
+     "camara": "50 mm; vista a altura de ojos, foco en placa y rostro."
+    },
+    {
+     "v4": "P28",
+     "camara": "35 mm; ligero avance."
+    },
+    {
+     "v4": "P29",
+     "camara": "85 mm; texto grande; corte al completar check."
+    },
+    {
+     "v4": "P30",
+     "camara": "70 mm fijo; luz suave neutra."
+    },
+    {
+     "v4": "P31",
+     "camara": "70 mm; acercamiento 4%; sin pausa dramática."
+    },
+    {
+     "v4": "P32",
+     "camara": "28 mm; corte por movimiento hacia tablero."
+    }
+   ]
+  },
+  {
+   "nombre": "Estás en directo",
+   "ambiente": "Teléfono B montado en tablero, cámara frontal dirigida a conductor y pasillo. Interfaz ficticia de app: EN VIVO, contador y comentarios grandes. El teléfono A continúa en manos libres. Conductor disfruta audiencia, supervisor indiferente, Katie nerviosa al saberse grabada. El humor es que el público interpreta la situación al revés.",
+   "planos": [
+    [
+     1.3,
+     "Medio Katie",
+     "Katie se acerca otra vez al conductor y descubre el móvil B; mira su propia imagen.",
+     "NARRADOR (en off): «Y descubres algo.»",
+     "Motor −19; alerta breve −19."
+    ],
+    [
+     1.2,
+     "Detalle pantalla",
+     "Transmisión EN VIVO; 12.842 espectadores; conductor sonriente, Katie detrás.",
+     "NARRADOR (en off): «Estás en directo.»",
+     "Dos notificaciones −16; motor −23."
+    ],
+    [
+     1.3,
+     "Detalle comentarios",
+     "Aparecen «Qué paciencia» y «Denle un aumento». Mostrar una línea por vez.",
+     "—",
+     "Pop de comentarios −17."
+    ],
+    [
+     1.2,
+     "Primer plano Katie",
+     "Se señala a sí misma, ojos abiertos, mira directamente al móvil.",
+     "KATIE: «¿¡EEEH!?»",
+     "Gemido −7; motor −20."
+    ],
+    [
+     1.1,
+     "Medio conductor",
+     "Sonríe hacia el móvil B sin dejar de conducir.",
+     "CONDUCTOR: «Dejen su like.»",
+     "Notificación −20; motor −16."
+    ],
+    [
+     1.2,
+     "Detalle teléfono A",
+     "Llamada entrante del hijo; icono mochila. El niño al fondo sostiene su teléfono.",
+     "—",
+     "Tono entrante −13; música se reduce −27."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P33",
+     "camara": "50 mm; enfoque de rostro al móvil."
+    },
+    {
+     "v4": "P34",
+     "camara": "85 mm; contraste alto, pantalla estabilizada; nada de logos reales."
+    },
+    {
+     "v4": "P35",
+     "camara": "Pantalla ocupa >60% del ancho; animación vertical sencilla."
+    },
+    {
+     "v4": "P36",
+     "camara": "70 mm; pequeño push-in (5%)."
+    },
+    {
+     "v4": "P37",
+     "camara": "50 mm; foco gafas, pantalla lateral; corte por gesto."
+    },
+    {
+     "v4": "P38",
+     "camara": "85 mm; match de pantallas A/B, transición por sonido al siguiente plano."
+    }
+   ]
+  },
+  {
+   "nombre": "Transporte escolar / accidente",
+   "ambiente": "Aumento de ritmo. Reutilizar calle, carro estacionado y bus; colegio nuevo de fachada simple con salón modular. El hijo ya viaja en el asiento trasero y llama a su padre desde allí: absurdo deliberado. El salón tiene profesora y 3–4 estudiantes, todos apartados de trayectoria del bus. Impacto caricaturesco: paneles ligeros, polvo y ladrillos estilizados; nadie herido. Luz exterior cálida, interior colegio neutro cálido.",
+   "planos": [
+    [
+     1.5,
+     "Medio niño",
+     "Niño con mochila llama desde asiento trasero, completamente tranquilo.",
+     "HIJO: «¡Papá, llego tarde!»",
+     "Teléfono filtro mono −6; motor −21."
+    ],
+    [
+     1.1,
+     "Primer plano conductor",
+     "Responde sonriente y desplaza pie al acelerador.",
+     "CONDUCTOR: «¡Ya voy, campeón!»",
+     "Motor anticipa subida −15."
+    ],
+    [
+     1.0,
+     "Detalle pedal",
+     "Pie pisa acelerador; Katie se aferra al respaldo, visible al fondo si encuadre permite.",
+     "NARRADOR (en off): «Cambio de ruta.»",
+     "Motor acelerando −10; pedal −15."
+    ],
+    [
+     1.4,
+     "Exterior lateral",
+     "Bus roza carro estacionado, desplaza su espejo sin daño humano; continúa.",
+     "NARRADOR (en off): «Viajas en primera clase.»",
+     "Roce −9; claxon −15; motor −13."
+    ],
+    [
+     1.1,
+     "Medio interior",
+     "Katie mira por parabrisas, ve fachada del colegio, se agarra con fuerza.",
+     "KATIE: «¡AAAAAH!»",
+     "Frenazo estilizado −10; motor −16."
+    ],
+    [
+     1.3,
+     "Exterior / interior salón",
+     "Bus atraviesa panel de pared y se detiene; ladrillos caen lejos de alumnos.",
+     "—",
+     "Impacto −6; cascote −12; caída de música 0,3 s."
+    ],
+    [
+     1.3,
+     "Medio supervisor",
+     "Anota un check mientras polvo se disipa; estudiantes tranquilos detrás.",
+     "SUPERVISOR: «Llegada puntual.»",
+     "Polvo/cascotes −21; marcador −12."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P39",
+     "camara": "50 mm; mostrar claramente que está dentro del bus."
+    },
+    {
+     "v4": "P40",
+     "camara": "55 mm; corte en sonrisa."
+    },
+    {
+     "v4": "P41",
+     "camara": "85 mm baja; corte por impulso."
+    },
+    {
+     "v4": "P42",
+     "camara": "28 mm; paneo rápido, motion blur breve."
+    },
+    {
+     "v4": "P43",
+     "camara": "35 mm; avance corto y shake 2 fotogramas."
+    },
+    {
+     "v4": "P44",
+     "camara": "24 mm; corte al contacto, polvo volumétrico breve, exposición estable; sin sangre ni golpes a personas."
+    },
+    {
+     "v4": "P45",
+     "camara": "50 mm; fondo suave; cortar al movimiento de puerta."
+    }
+   ]
+  },
+  {
+   "nombre": "La queja formal",
+   "ambiente": "Bus detenido dentro del salón. Ambientes muy contrastados: Katie al límite, conductor complaciente, supervisor distante, estudiantes tranquilos. El café sigue intacto. LED de móvil B indica que sigue en vivo.",
+   "planos": [
+    [
+     1.2,
+     "Medio puerta",
+     "Puerta se abre inmediatamente para el hijo, que baja con mochila.",
+     "CONDUCTOR: «¡Hasta luego, campeón!»",
+     "Neumática rápida −11; pasos −17."
+    ],
+    [
+     1.7,
+     "Primer plano Katie",
+     "Mira la puerta abierta, al conductor, y baja el café al asiento con cuidado.",
+     "NARRADOR (en off): «Ah, la puerta sí funciona.»",
+     "Vaso sobre tela −15; leve acento −21."
+    ],
+    [
+     1.4,
+     "Medio Katie",
+     "Se incorpora rígida frente al conductor y alza brazo para reclamar.",
+     "NARRADOR (en off): «Presentas una queja formal.»",
+     "Motor al ralentí −24; música fuera."
+    ],
+    [
+     1.1,
+     "Primer plano Katie",
+     "Explota con grito censurado, cejas inclinadas y brazos tensos.",
+     "KATIE: «¡[PIII] [PIII]! ¡AAAH!»",
+     "Pitidos −8; cubrir por completo cualquier fonema; voz −7."
+    ],
+    [
+     1.1,
+     "Detalle móvil B",
+     "Contador sube de 12.842 a 98.000; reacciones y comentario «Pasajera loca».",
+     "NARRADOR (en off): «Muy profesional.»",
+     "Notificaciones −16; electrónica −20."
+    ],
+    [
+     1.2,
+     "Medio conductor",
+     "Ofrece el mismo paquete de chicle; supervisor anota detrás.",
+     "CONDUCTOR: «¿Otro chicle?»",
+     "Envoltorio −12; exclamación musical −20."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P46",
+     "camara": "35 mm; apertura rápida en contraste con P06."
+    },
+    {
+     "v4": "P47",
+     "camara": "50 mm; foco cara → vaso; gesto medido, sin pausa."
+    },
+    {
+     "v4": "P48",
+     "camara": "35 mm; corte al gesto de mano."
+    },
+    {
+     "v4": "P49",
+     "camara": "70 mm; sacudida breve; sin estirar cara ni cuerpo."
+    },
+    {
+     "v4": "P50",
+     "camara": "85 mm; cifra y un comentario legibles, corte seco."
+    },
+    {
+     "v4": "P51",
+     "camara": "50 mm; composición espejo de P24; corte al teléfono de Katie."
+    }
+   ]
+  },
+  {
+   "nombre": "El empleado del mes",
+   "ambiente": "Montaje noticias/redes, reutilizar móvil y modelos. No crear estudio complejo: presentador en plano dentro de pantalla con fondo gráfico plano, imágenes del bus como material de noticia; ceremonia con pared neutra, logo ficticio y supervisor. Katie permanece en la vereda junto al colegio, café recuperado; no necesita nueva localización. La noticia es una elipsis temporal breve (más tarde).",
+   "planos": [
+    [
+     1.3,
+     "Detalle teléfono Katie",
+     "Clip del grito circula, montaje de interfaz con titular «PASAJERA AGRESIVA».",
+     "NARRADOR (en off): «Te vuelves famosa.»",
+     "Notificación −14; sting de noticia −19."
+    ],
+    [
+     1.5,
+     "Pantalla noticia",
+     "Presentador ficticio con sobreimpreso «ÚLTIMA HORA».",
+     "PRESENTADOR: «Pasajera agrede a conductor.»",
+     "Sintonía noticias −25 bajo voz."
+    ],
+    [
+     1.0,
+     "Detalle clip viral",
+     "Se repite fracción del grito censurado sin contexto; emojis y recortes.",
+     "—",
+     "Pii breve −10; reacciones −18."
+    ],
+    [
+     1.7,
+     "Medio supervisor y conductor",
+     "Supervisor entrega medalla; conductor sonríe satisfecho.",
+     "NARRADOR (en off): «Y él recibe un premio.»",
+     "Aplausos −21; roce medalla −14."
+    ],
+    [
+     1.4,
+     "Medio conductor",
+     "Sostiene trofeo y medalla; detrás un letrero «EMPLEADO DEL MES».",
+     "PRESENTADOR: «Por su admirable paciencia.»",
+     "Aplausos −23; sting −19."
+    ],
+    [
+     1.0,
+     "Primer plano supervisor",
+     "Aplaude orgulloso; carpeta con casillas marcadas en mano o bajo brazo.",
+     "—",
+     "Dos aplausos −15."
+    ],
+    [
+     0.8,
+     "Primer plano Katie",
+     "Sostiene café y teléfono; expresión de rabia incrédula.",
+     "KATIE: «¡[PIII]!»",
+     "Pii −7; música se corta."
+    ],
+    [
+     0.8,
+     "Detalle teléfono",
+     "La noticia muestra un fotograma del conductor al volante; ocupa el teléfono completo.",
+     "—",
+     "Motor aparece como puente sonoro −19."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P52",
+     "camara": "85 mm; recortar solo la reacción de Katie, omitir el choque del clip."
+    },
+    {
+     "v4": "P53",
+     "camara": "Imagen ocupa casi todo encuadre; contraste alto; sin marcas reales."
+    },
+    {
+     "v4": "P54",
+     "camara": "Match de imagen con P49; no repetir diálogo largo."
+    },
+    {
+     "v4": "P55",
+     "camara": "50 mm; luz institucional suave, composición limpia."
+    },
+    {
+     "v4": "P56",
+     "camara": "50 mm; zoom mínimo; congelar solo si no agrega tiempo."
+    },
+    {
+     "v4": "P57",
+     "camara": "70 mm; corte en aplauso."
+    },
+    {
+     "v4": "P58",
+     "camara": "70 mm; no lágrima ni deformación; corte inmediato."
+    },
+    {
+     "v4": "P59",
+     "camara": "85 mm; acercar marco del teléfono hasta encuadre lleno; preparar match cut."
+    }
+   ]
+  },
+  {
+   "nombre": "Bucle inmediato",
+   "ambiente": "Sin moraleja, cierre, CTA ni fundido. Reutilizar fotograma exacto de arranque. El bucle puede leerse como repetición del día sin necesidad de explicarlo. No mostrar la medalla en el plano original.",
+   "planos": [
+    [
+     0.8,
+     "Interior bus / match",
+     "El fotograma de la noticia se convierte en vista del volante y calle correspondiente al arranque. Ajustar transform de montaje para que el último fotograma empalme con P01 original; no reanimar P01.",
+     "—",
+     "Motor continuo igualado a P01; sin música de cierre."
+    ]
+   ],
+   "notas_v4": [
+    {
+     "v4": "P60",
+     "camara": "Match cut directo, sin negro; P01 vuelve a reproducir «Vas tarde al trabajo» una sola vez por ciclo."
+    }
+   ]
+  }
+ ],
+ "duracion_objetivo_s": 73.7
 }

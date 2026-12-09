@@ -156,3 +156,23 @@ Tarea: K3b, paso 6 de la tarea 8 del plan: renderizar en modo `previa` los 6 pla
 Tarea: K3b en `codex/K3-previa`, sin commit. Listos E1-P1 a E1-P6 para el montaje en `katie/episodios/01_bus/render/previa/`: 273 PNG verificados a 540 × 960 y escenas a 30 fps.
 P3 se acerca en el espejo, P5 golpea tres veces y mantiene la pausa, P6 desplaza la palanca a lo largo del plano. P4 usa las primeras 30 de 59 muestras de bocas para conservar su duración de 1 s.
 El runner salió con 0 (7 pruebas). El modo previa usa 8 muestras de Cycles con denoiser.
+
+## 2026-12-09 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: K4, fijas de la escena 2 («Un viaje relajante»). Rama `codex/K4-fijas`, creada desde `origin/claude/katie-guion-v4`.
+**Cambió el guion: ahora manda el guion técnico V4 de Rafael** (`katie/guiones/01_bus_v4.md`, 73,7 s, 11 escenas, 60 planos). `katie/episodios/01_bus/planos.json` ya está regenerado desde él; los cuadros salen de ahí, no los escribas a mano. Cambios que te afectan:
+- **La escena 1 queda tal cual** (fijas y animación aprobadas). No la toques.
+- **Ya no hay POV literal.** El narrador te habla a ti como si fueras Katie («Vas tarde al trabajo»), pero la cámara es de cine: ningún plano se ve desde los ojos de nadie.
+- Katie no habla; solo hace sonidos. El café sigue en su mano en toda la escena 2.
+- Personajes nuevos de esta escena: **conductor** completo (uniforme, gafas oscuras, sonrisa complaciente; ficha en `katie/personajes/conductor.json`), **supervisor** (adulto formal, carpeta, placa parcialmente tapada), **niño con mochila** escolar, **pasajero dormido** y **pasajero lector** (con periódico). Extras con cara neutra; reutiliza cuerpos base cambiando colores y pelo.
+- Objetos nuevos: **móvil A** en manos libres con interfaz de llamada ficticia (icono «Esposa», sin marcas) y **móvil B** fijo en el tablero con un LED rojo pequeño. Asientos del bus.
+- Escenario: interior del bus con luz cálida de ventanas y fondo un poco desenfocado. Reutiliza `cabina()` y el exterior del bus.
+
+Planos (detalle completo en el V4, P07–P12):
+1. **E2-P1** (P07, 36 cuadros) · medio lateral 35 mm: Katie sube y alza la mano; café firme; sonrisa cansada (cara `feliz`).
+2. **E2-P2** (P08, 42) · medio del conductor 50 mm: sonríe mirando la carretera, no a Katie; móvil B visible en el borde.
+3. **E2-P3** (P09, 39) · detalle del móvil A 85 mm: pantalla de llamada legible, icono de la esposa.
+4. **E2-P4** (P10, 30) · primer plano de Katie 70 mm: la sonrisa se le borra y sube las cejas (cara `asustada` o `apurada`).
+5. **E2-P5** (P11, 36) · medio del asiento 35 mm: Katie se sienta; al fondo, el supervisor anota y se ve el niño. No destacar al supervisor.
+6. **E2-P6** (P12, 33) · general interior 24 mm: arranque brusco, Katie choca con el respaldo, el café sigue en la mano, el lector no reacciona.
+
+Entrega: un script por plano en `katie/episodios/01_bus/planos/E2-P<n>.py`, fijas con `correr_plano.py … fija`, hoja `katie/episodios/01_bus/fijas/escena_2.jpg` y `katie/blender/tests/correr.py` con salida 0. Sin commit; yo reviso la hoja y se la paso a Rafael.

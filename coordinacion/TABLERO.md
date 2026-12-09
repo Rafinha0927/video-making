@@ -6,10 +6,11 @@ Plan: `docs/superpowers/plans/2026-12-07-katie-historia01-fase1.md`. Diseño: `d
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
 | K0 | Librería de Blender (caras, personajes, movimientos, escenarios) | Codex | hecha | codex/K0-lib | Unida a claude/katie-fase1 |
-| K1 | Guion a planos.json | Claude Code | tomada | claude/katie-fase1 | Tarea 1 del plan |
+| K1 | Guion a planos.json | Claude Code | hecha | claude/katie-guion-v4 | planos.json regenerado desde el guion técnico V4 (73,7 s) |
 | K2 | Reparto de voces y bocas | Claude Code | tomada | claude/katie-fase1 | Bocas ahora; voces con aprobación de gasto |
 | K3 | Escena 1: fijas y vista previa | Codex + Claude Code | tomada | claude/katie-fase1 | K3a fijas aprobadas; K3b vista previa en curso |
-| K4–K13 | Escenas 2 a 11 | Codex + Claude Code | libre | – | Plan de la fase 2 |
+| K4 | Escena 2: fijas | Codex | libre | codex/K4-fijas | Guion V4; delegación del 2026-12-09 en MENSAJES.md |
+| K5–K13 | Escenas 3 a 11 | Codex + Claude Code | libre | – | Una escena por tarea, tras aprobar la anterior |
 | K14 | Montaje final | Claude Code | libre | – | Al final |
 
 ## Doctor History: pipeline y siguientes episodios (desde 2026-12-07)
