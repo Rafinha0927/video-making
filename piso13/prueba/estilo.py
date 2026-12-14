@@ -127,7 +127,7 @@ def visor():
     return grano(img)
 
 
-def pasillo(textos=True):
+def pasillo(textos=True, silueta=True):
     F, VX, VY = 700, 540, 860
     img = Image.new("RGB", (W, H), NEGRO)
     d = ImageDraw.Draw(img, "RGBA")
@@ -180,6 +180,8 @@ def pasillo(textos=True):
     d = ImageDraw.Draw(img, "RGBA")
     # silueta al fondo del pasillo
     cx, base = p(0, S, 8.6)
+    if not silueta:
+        esc = 0
     esc = F / 8.6
     d.ellipse([cx - 0.16 * esc, base - 1.95 * esc, cx + 0.16 * esc, base - 1.6 * esc], fill=NEGRO)
     d.polygon([(cx - 0.3 * esc, base), (cx + 0.3 * esc, base), (cx + 0.24 * esc, base - 1.6 * esc), (cx - 0.24 * esc, base - 1.6 * esc)], fill=NEGRO)
