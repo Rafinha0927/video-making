@@ -51,14 +51,16 @@ DEFECTO = {
     # obstáculo: barra | cruz | aspas | triangulo | rampa | anillo_roto
     "obstaculo": "barra",
     "tamano_obstaculo": 0.62,  # relativo al radio del círculo
-    "grosor_obstaculo": 9,
+    "grosor_obstaculo": 16,
+    "cara_activa": "una",      # una = solo la cara de color duplica | ambas = cualquier lado
+    "color_cara": "",          # color de la cara que duplica ("" = color_acento)
     # giro: constante | acelera | vaiven
     "giro": "constante",
     "vueltas_por_segundo": 0.18,
     "sentido": 1,
     # regla de división: obstaculo | pared | ambos
     "regla": "obstaculo",
-    "espera_division": 0.35,   # segundos mínimos entre divisiones de una misma bola
+    "espera_division": 0.15,   # segundos mínimos entre divisiones de una misma bola
     "apertura": 28,            # grados entre las dos bolas nuevas
     # física
     "gravedad": 1500.0,
@@ -192,6 +194,7 @@ class Sim:
         self.col = np.zeros(1, int)
         self.espera = np.zeros(1)
         self.n_color = 1
+        self.ultima_division = -1.0
         self.eventos = []  # (t, tipo, x_normalizada, intensidad)
 
     def objetivo(self, t):
@@ -207,6 +210,7 @@ class Sim:
         self.espera -= dt
         r = self.r
         golpe_obs = np.zeros(len(p), bool)
+        golpe_activo = np.zeros(len(p), bool)
         golpe_pared = np.zeros(len(p), bool)
 
         # bola contra bola
@@ -249,7 +253,14 @@ class Sim:
             vn = np.einsum("ij,ij->i", vr, n)
             entra = vn < 0
             v[idx[entra]] -= (1 + c["rebote_obstaculo"]) * vn[entra, None] * n[entra]
-            golpe_obs[idx[entra & (-vn > 120)]] = True
+            fuerte = entra & (-vn > 120)
+            golpe_obs[idx[fuerte]] = True
+            # cara de color: el lado hacia donde apunta la normal del segmento
+            nrm = np.array([-ab[1], ab[0]])
+            if c["cara_activa"] == "ambas":
+                golpe_activo[idx[fuerte]] = True
+            else:
+                golpe_activo[idx[fuerte & (n @ nrm > 0)]] = True
 
         # bola contra la pared del círculo
         d = p - self.C
@@ -281,7 +292,7 @@ class Sim:
         regla = c["regla"]
         cand = np.zeros(len(p), bool)
         if regla in ("obstaculo", "ambos"):
-            cand |= golpe_obs
+            cand |= golpe_activo
         if regla in ("pared", "ambos"):
             cand |= golpe_pared
         cand &= self.espera <= 0
@@ -301,6 +312,7 @@ class Sim:
                     nuevos.append((p[i] + perp * r * 0.6, vv))
             self.espera[i] = c["espera_division"]
             self.eventos.append((t, "division", p[i, 0] / W, 1.0))
+            self.ultima_division = t
         if nuevos:
             np_ = np.array([a for a, _ in nuevos])
             nv = np.array([b for _, b in nuevos])
@@ -325,6 +337,7 @@ class Pintor:
     def __init__(self, c, sim):
         self.c = c
         self.sim = sim
+        self.t = 0.0
         W, H = c["ancho"], c["alto"]
         # fondo con degradado radial + anillo con brillo, hecho una vez
         y, x = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -357,7 +370,11 @@ class Pintor:
         pal = [hex_rgb(h) for h in c["paleta"]]
         self.brochas = [aggdraw.Brush(p) for p in pal]
         self.brillos = [aggdraw.Brush(tuple(min(255, int(v * 0.35 + 255 * 0.65)) for v in p)) for p in pal]
-        self.pen_obs = aggdraw.Pen(hex_rgb(c["color_obstaculo"]), c["grosor_obstaculo"])
+        g = c["grosor_obstaculo"]
+        self.pen_obs = aggdraw.Pen(hex_rgb(c["color_obstaculo"]), g)
+        cara = hex_rgb(c["color_cara"] or c["color_acento"])
+        self.pen_cara = aggdraw.Pen(cara, g * 0.5)
+        self.pen_cara_flash = aggdraw.Pen(cara, g * 2.2, 110)
         self.pen_obs_glow = aggdraw.Pen(hex_rgb(c["color_obstaculo"]), c["grosor_obstaculo"] + 10, 60)
 
     def texto_centrado(self, d, y, txt, fuente, color):
@@ -370,11 +387,21 @@ class Pintor:
         # obstáculo
         ca, sa = math.cos(ang), math.sin(ang)
         C = self.sim.C
+        g4 = self.c["grosor_obstaculo"] / 4
+        destello = 0 <= self.t - self.sim.ultima_division < 0.07
         for s in self.sim.segs:
             x1 = C[0] + ca * s[0] - sa * s[1]; y1 = C[1] + sa * s[0] + ca * s[1]
             x2 = C[0] + ca * s[2] - sa * s[3]; y2 = C[1] + sa * s[2] + ca * s[3]
             dr.line((x1, y1, x2, y2), self.pen_obs_glow)
             dr.line((x1, y1, x2, y2), self.pen_obs)
+            # media barra de color sobre la cara que duplica
+            lx, ly = x2 - x1, y2 - y1
+            ln = math.hypot(lx, ly) or 1
+            for lado in ((1,) if self.c["cara_activa"] == "una" else (1, -1)):
+                ox, oy = -ly / ln * g4 * lado, lx / ln * g4 * lado
+                if destello:
+                    dr.line((x1 + ox * 2, y1 + oy * 2, x2 + ox * 2, y2 + oy * 2), self.pen_cara_flash)
+                dr.line((x1 + ox, y1 + oy, x2 + ox, y2 + oy), self.pen_cara)
         dr.ellipse((C[0] - 7, C[1] - 7, C[0] + 7, C[1] + 7), aggdraw.Brush(hex_rgb(c["color_obstaculo"])))
         # bolas
         n = len(self.brochas)
@@ -525,6 +552,7 @@ def main():
             # que la bola 0 quede encima al final
             orden = np.argsort(-np.arange(len(p0)))
             pos, rad, cols = pos[orden], rad[orden], cols[orden]
+        pintor.t = t
         if a.cuadro is not None:
             if t + 1e-9 >= a.cuadro:
                 im = pintor.cuadro(pos, rad, cols, ang, cuenta, lleno, final)

@@ -1,6 +1,6 @@
 {
   "titulo": "¿Se desbordará?",
-  "subtitulo": "cada golpe en la barra = 2 bolas",
+  "subtitulo": "si tocan el lado amarillo, se duplican",
   "salida": "out/bolas_ejemplo.mp4",
   "obstaculo": "barra",
   "giro": "constante",
