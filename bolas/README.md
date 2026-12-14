@@ -71,3 +71,17 @@ python bolas/escapa.py --semilla 92 --cuadro 27.6   # imagen fija
 
 Parámetros útiles: `limite` (segundos del reto), `abertura_grados`, `vueltas_por_segundo`,
 `radio_inicial`, `crece_por_rebote`, colores y textos.
+
+## Retos de Testron
+
+Todos usan el estilo común de `comun.py` (fondo oscuro, marca TESTRON, carteles y sonidos
+sintetizados). Cada uno acepta `--cuadro SEG` para una imagen fija y, cuando aplica, `--semilla N`.
+
+| Archivo | Video | Cómo variar |
+|---|---|---|
+| `vasos.py` | Follow the ball: 3 vasos, niveles Human / Expert / Robot | `--semilla N` cambia la mezcla |
+| `ojo.py` | Only 1% can see it: bola de tono distinto, 5 niveles | `--semilla N` cambia colores y posición |
+| `ritmo.py` | Predict the hit: la bola se apaga, ¿en qué número toca la línea? | edita `RONDAS` |
+| `carrera.py` | Ball race: 4 bolas, rampas y aspas | `--buscar` y luego `--semilla N` |
+| `anillos.py` | Will it escape? Level 2: 3 anillos | `--buscar` y luego `--semilla N` |
+| `rebotes.py` | Count the bounces: contar los rebotes de la bola amarilla | `--semilla N` |

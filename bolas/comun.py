@@ -117,3 +117,118 @@ class Video:
                         "-movflags", "+faststart", self.salida], check=True)
         os.remove(self.tmp)
         os.remove(wav)
+
+
+# ---------------------------------------------------------------- estilo Testron
+
+TESTRON = {
+    "fondo": ["#06060b", "#1b1236"],
+    "amarillo": (255, 214, 10),
+    "rojo": (255, 59, 107),
+    "blanco": (255, 255, 255),
+    "gris": (120, 120, 150),
+    "paleta": [(255, 214, 10), (255, 59, 107), (76, 201, 240), (61, 220, 151), (177, 92, 255)],
+}
+
+
+def fondo_testron(ancho, alto, centro=None, colores=None):
+    """Degradado radial oscuro con líneas de escaneo tenues (look de Testron)."""
+    import numpy as np
+    from PIL import Image
+    colores = colores or TESTRON["fondo"]
+    cx, cy = centro or (ancho / 2, alto * 0.54)
+    y, x = np.mgrid[0:alto, 0:ancho].astype(np.float32)
+    c1 = np.array(hex_rgb(colores[0]), np.float32)
+    c2 = np.array(hex_rgb(colores[1]), np.float32)
+    d = np.sqrt((x - cx) ** 2 + (y - cy) ** 2) / (alto * 0.7)
+    k = np.clip(1 - d, 0, 1)[..., None]
+    img = c1 * (1 - k) + c2 * k
+    img[::4] *= 0.93   # líneas de escaneo
+    return Image.fromarray(img.astype(np.uint8), "RGB")
+
+
+def fuente_que_quepa(d, txt, tam, ancho_max, minimo=36):
+    while tam > minimo:
+        f = cargar_fuente(tam)
+        bb = d.textbbox((0, 0), txt, font=f)
+        if bb[2] - bb[0] <= ancho_max:
+            return f
+        tam -= 4
+    return cargar_fuente(minimo)
+
+
+def marca(d, ancho, y=70):
+    """Firma TESTRON arriba, en rojo."""
+    f = cargar_fuente(34)
+    txt = "T E S T R O N"
+    bb = d.textbbox((0, 0), txt, font=f)
+    x = (ancho - (bb[2] - bb[0])) / 2
+    d.text((x, y), txt, font=f, fill=TESTRON["rojo"])
+    d.line((x - 70, y + 22, x - 20, y + 22), fill=TESTRON["rojo"], width=3)
+    d.line((x + bb[2] - bb[0] + 20, y + 22, x + bb[2] - bb[0] + 70, y + 22), fill=TESTRON["rojo"], width=3)
+
+
+def cartel(im, lineas, alfa, yc, alto_caja=190):
+    """Franja oscura con textos grandes centrados. lineas = [(texto, fuente, color)]."""
+    from PIL import Image, ImageDraw
+    if alfa <= 0:
+        return im
+    capa = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    W = im.size[0]
+    a = int(255 * min(1, alfa))
+    d.rectangle((0, yc - alto_caja, W, yc + alto_caja), fill=(6, 6, 12, int(235 * min(1, alfa))))
+    alturas = [d.textbbox((0, 0), t, font=f) for t, f, _ in lineas]
+    total = sum(b[3] - b[1] for b in alturas) + 30 * (len(lineas) - 1)
+    y = yc - total / 2
+    for (txt, f, col), bb in zip(lineas, alturas):
+        x = (W - (bb[2] - bb[0])) / 2 - bb[0]
+        d.text((x, y - bb[1]), txt, font=f, fill=(*col, a), stroke_width=4, stroke_fill=(0, 0, 0, a))
+        y += (bb[3] - bb[1]) + 30
+    return Image.alpha_composite(im.convert("RGBA"), capa).convert("RGB")
+
+
+def silbido(sr, dur=0.25, f1=300, f2=1400, seed=0):
+    """Whoosh: ruido con un barrido de tono."""
+    import numpy as np
+    n = int(dur * sr)
+    t = np.arange(n) / sr
+    f = f1 + (f2 - f1) * (t / dur)
+    fase = 2 * np.pi * np.cumsum(f) / sr
+    ruido = np.random.default_rng(seed).standard_normal(n)
+    env = np.sin(np.pi * t / dur) ** 2
+    return env * (0.5 * np.sin(fase) * 0.4 + 0.6 * ruido * (0.5 + 0.5 * np.sin(fase * 0.5)))
+
+
+def zumbido_error(pista, t, base=50, vol=0.35):
+    for i, st in enumerate([0, -1, -5]):
+        pista.poner(pista.nota(base - 12 + st, 0.6, 0.25, 0.6), t + 0.14 * i, 0.5, vol)
+
+
+def acierto(pista, t, base=62, vol=0.3):
+    for i, st in enumerate([0, 4, 7, 12]):
+        pista.poner(pista.nota(base + st, 0.7, 0.25), t + 0.07 * i, 0.5, vol)
+
+
+def tic(pista, t, fuerte=False, base=62):
+    pista.poner(pista.nota(base + 31, 0.05, 0.012, 0.0), t, 0.5, 0.3 if fuerte else 0.12)
+
+
+def ejecutar(salida, T, dibujar, pista, ancho=1080, alto=1920, fps=60, argv=None):
+    """Renderiza un video guionizado. dibujar(t) -> imagen PIL.
+    Con '--cuadro SEG' en la línea de comandos solo guarda esa imagen fija."""
+    import sys
+    argv = sys.argv[1:] if argv is None else argv
+    if "--cuadro" in argv:
+        seg = float(argv[argv.index("--cuadro") + 1])
+        ruta = salida.replace(".mp4", f"_{seg:g}s.jpg")
+        os.makedirs(os.path.dirname(os.path.abspath(ruta)), exist_ok=True)
+        dibujar(seg).save(ruta, quality=88)
+        print(ruta)
+        return
+    video = Video(salida, ancho, alto, fps)
+    n = int(round(T * fps))
+    for f in range(n):
+        video.escribir(dibujar(f / fps))
+    video.cerrar(pista)
+    print("Listo:", salida, f"({T:.1f}s)")
