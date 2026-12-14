@@ -30,6 +30,10 @@ ANG_META = -math.pi / 2
 
 fases = []
 t = 0.0
+# ronda de práctica: la bola se ve todo el tiempo y toca la línea en el 4
+PRACTICA = dict(i=-1, k=4, w=0.75 * 2 * math.pi / (3 * BEAT), t_hit=3 * BEAT, apaga=99)
+fases.append((t, t + 1.4, "intro_practica", PRACTICA)); t += 1.4
+fases.append((t, t + 5 * BEAT + 0.6, "practica", PRACTICA)); t += 5 * BEAT + 0.6
 for i, (k, vueltas, apaga) in enumerate(RONDAS):
     t_hit = (k - 1) * BEAT
     w = vueltas * 2 * math.pi / t_hit
@@ -93,12 +97,30 @@ def dibujar(t):
     ini, fin, tipo, datos = fase
     u = (t - ini) / (fin - ini)
     d = ImageDraw.Draw(im)
-    if datos:
+    if datos and datos["i"] < 0:
+        texto_centrado(d, W, 290, "PRACTICE ROUND", f_nivel, TESTRON["blanco"])
+    elif datos:
         col = TESTRON["rojo"] if datos["i"] == 2 else TESTRON["amarillo"]
         texto_centrado(d, W, 290, f"ROUND {datos['i'] + 1}/3", f_nivel, col)
         texto_centrado(d, W, 1480, "On which number will it", f_media, TESTRON["blanco"])
         texto_centrado(d, W, 1560, "hit the red line?", f_media, TESTRON["blanco"])
     dr = aggdraw.Draw(im)
+    if tipo == "intro_practica":
+        meta(dr)
+        bola(dr, datos, 0)
+        dr.flush()
+        return cartel(im, [("Practice first", f_grande, TESTRON["blanco"]),
+                           ("Watch when it hits the line", f_media, TESTRON["amarillo"])], min(1, u * 5) * min(1, (1 - u) * 5), C[1], 200)
+    if tipo == "practica":
+        tr = min(t - ini, datos["t_hit"])   # se queda quieta sobre la línea
+        meta(dr, t - ini >= datos["t_hit"] - 0.05)
+        bola(dr, datos, tr)
+        dr.flush()
+        numero(im, tr, pulso=False)
+        if t - ini >= datos["t_hit"]:
+            im = cartel(im, [(f"HIT on {datos['k']}!", f_grande, TESTRON["amarillo"]),
+                             ("Now it's your turn", f_media, TESTRON["blanco"])], 1, 1540, 150)
+        return im
     if tipo == "intro":
         meta(dr)
         bola(dr, datos, 0, int(255 * suave(u * 2)))
@@ -148,7 +170,12 @@ def bombo(sr, dur=0.35):
 pista = Pista(T)
 kick = bombo(pista.sr)
 for ini, fin, tipo, datos in fases:
-    if tipo == "intro":
+    if tipo == "practica":
+        for b in range(4):
+            pista.poner(kick, ini + b * BEAT, 0.5, 0.6)
+            pista.poner(pista.nota(74 if b % 4 == 0 else 69, 0.1, 0.03, 0.1), ini + b * BEAT, 0.5, 0.15)
+        acierto(pista, ini + datos["t_hit"])
+    elif tipo == "intro":
         pista.poner(silbido(pista.sr, 0.5, 200, 1200, datos["i"]), ini + 0.2, 0.5, 0.3)
     elif tipo == "jugar":
         for b in range(CUENTA):
