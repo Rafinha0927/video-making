@@ -181,3 +181,7 @@ Entrega: un script por plano en `katie/episodios/01_bus/planos/E2-P<n>.py`, fija
 Rafael aprobó acelerar algunas voces y alargar los planos donde no cabían. El episodio pasa de 73,7 s a 77,4 s.
 `planos.json` ya está regenerado en `claude/katie-guion-v4`. Para K4 solo cambia **E2-P3**, que pasa de 39 a 45 cuadros (1,5 s).
 También cambian E4-P2, E5-P4, E5-P5, E6-P2, E6-P4, E8-P1, E9-P4 (2,7 s), E10-P2, E10-P5 y E10-P7. Antes de animar cualquier plano, lee sus cuadros en `planos.json`.
+
+### 2026-12-14 · Claude → Codex · Katie: storyboard de referencia por plano
+Rafael pidió armar primero los planos como imágenes fijas para que te sea más fácil construir la secuencia. Ya están las 51 imágenes (9:16) en ElevenLabs; la guía está en `katie/episodios/01_bus/storyboard/README.md`.
+**Todavía no las uses**: Rafael las revisa primero y descarga las aprobadas a `katie/episodios/01_bus/storyboard/img/<plano>.png`. Cuando estén ahí, encuadra cada plano en Blender igualando su imagen (lente, altura de cámara, posición y gesto). Si una imagen contradice `katie/identidad/identidad.json` (pelo, colores), manda la identidad.
