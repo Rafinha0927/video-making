@@ -30,7 +30,7 @@ Se revela una regla por episodio, como tarjeta en pantalla ("REGLA 1"). La lista
 
 | Personaje | Papel | Aspecto | Voz |
 | --- | --- | --- | --- |
-| Don Ernesto | Portero de noche y narrador de cada episodio. Abre y cierra la historia desde la portería. | Unos 70 años, gorra de portero, bigote blanco, chaqueta azul gastada. Casi nunca se le ven los ojos: la visera los tapa. | Grave, lenta, bogotana, con calma de quien ya vio todo. Una sola voz de ElevenLabs para toda la serie. |
+| Don Ernesto | Portero de noche y narrador de cada episodio. Abre y cierra la historia desde la portería. | Unos 70 años, gorra de portero, bigote blanco, chaqueta azul gastada. Casi nunca se le ven los ojos: la visera los tapa. | Grave, lenta, con calma de quien ya vio todo. ElevenLabs: Jerome (`qqab7XtemzUr6wYwGSrQ`), modelo eleven_v4, para toda la serie. |
 | La voz del 13 | Quien habla desde detrás de las puertas. Nunca se ve. | Solo luz verde por la rendija, una mano o un ojo. | Imita la voz de alguien que el protagonista conoce. |
 
 Cada episodio suma un protagonista invitado (domiciliaria, inquilino nuevo, técnico del ascensor, niño que se perdió, policía…). Se le ve de espaldas, en silueta o en primeros planos de ojos y manos, para no necesitar sincronía de labios.

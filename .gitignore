@@ -8,3 +8,6 @@ render.log
 blender/render/
 *.blend1
 __pycache__/
+piso13/prueba/arranque.mp4
+piso13/prueba/arranque.wav
+piso13/prueba/arranque_fijas/

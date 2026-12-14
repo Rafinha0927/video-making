@@ -127,7 +127,7 @@ def visor():
     return grano(img)
 
 
-def pasillo():
+def pasillo(textos=True):
     F, VX, VY = 700, 540, 860
     img = Image.new("RGB", (W, H), NEGRO)
     d = ImageDraw.Draw(img, "RGBA")
@@ -189,6 +189,8 @@ def pasillo():
     vin = Image.fromarray(np.clip((dist - 0.25) * 420, 0, 255).astype(np.uint8))
     img.paste(Image.new("RGB", (W, H), NEGRO), mask=semitono(vin, 16))
     img = Image.composite(Image.new("RGB", (W, H), NEGRO), img, Image.eval(vin, lambda v: int(v * 0.55)))
+    if not textos:
+        return img
     d = ImageDraw.Draw(img, "RGBA")
     marca(d)
     subtitulo(img, "Uno no se baja en el 13.", clave="13")

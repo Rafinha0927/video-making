@@ -10,3 +10,6 @@ Antología vertical de misterio: en un edificio de 12 pisos, el ascensor a veces
 | `guiones/01_la_entrega.md` | Episodio 1 plano por plano (67 s, 23 imágenes) |
 | `prueba/estilo.py` | Genera la prueba de estilo (3 imágenes fijas y una hoja) |
 | `prueba/hoja.jpg` | Hoja con las 3 imágenes de prueba |
+| `prueba/dibujos.py` | Ilustraciones por código de los planos 1 a 9 del episodio 1 |
+| `prueba/arranque.py` | Prueba animada de los planos 1 a 9 (zoom, temblor, parpadeo, subtítulos, sonido y mezcla a -14 LUFS). `--fijas` saca un cuadro por plano |
+| `prueba/voces.json`, `prueba/voces/` | Tomas de ElevenLabs y dónde se corta cada línea |
