@@ -8,9 +8,9 @@
  "generation_id": "76uYmCQyfxOJMrK0RcuY",
  "creditos_toma": 59,
  "toma": "voces/fuente/katie_jadeo_renata.mp3",
- "proceso": "corte 2,25–4,20 s",
+ "proceso": "corte 2,25–3,25 s con fundido de salida de 0,12 s (14 dic: recortado para que no pise la voz del narrador en E1-P5)",
  "linea": "E1-P4-L1",
- "texto": "[jadeando] ¡Hah… hah… hah!",
+ "texto": "¡Ah! ¡Ah!",
  "desfase_s": 0.0,
- "duracion_s": 1.95
+ "duracion_s": 1.0
 }
