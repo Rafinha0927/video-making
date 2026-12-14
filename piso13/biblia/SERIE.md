@@ -1,0 +1,80 @@
+# PISO 13: biblia de la serie
+
+Antología de misterio y terror suave en episodios verticales de 60 a 75 s. Cada episodio cuenta una historia cerrada de alguien que llega al piso 13 de un edificio que solo tiene 12. Por debajo corre un misterio de temporada que se resuelve poco a poco.
+
+## La premisa en una línea
+
+En el Edificio Almagro, en el centro de Bogotá, el ascensor a veces se detiene en un piso que no existe. Detrás de cada puerta del piso 13 hay alguien que quiere algo tuyo.
+
+## El mundo
+
+| Elemento | Descripción |
+| --- | --- |
+| Edificio Almagro | Edificio de 1958 en el centro de Bogotá, 12 pisos, fachada de ladrillo, portería con mostrador de madera. Inventado: no es un edificio real. |
+| El ascensor | Cabina de acero con espejo rayado, panel de botones del 1 al 12 y un visor de números rojos. Cuando va al 13, el visor se pone verde y ningún botón está encendido. |
+| El pasillo del 13 | Largo, alfombra gastada, luz verde que parpadea, puertas numeradas 13-01 a 13-13. Las placas de nombre de las puertas están rayadas. |
+| La portería | Mostrador, libro de visitantes, un radio viejo y un reloj de pared que se detiene a las 12:13. |
+
+## Las reglas del piso 13
+
+Se revela una regla por episodio, como tarjeta en pantalla ("REGLA 1"). La lista completa es el gancho que hace que la gente siga la cuenta.
+
+1. Nunca digas tu nombre en el piso 13. (Escribirlo también cuenta.)
+2. Si el ascensor se detiene en el 13, no salgas.
+3. Las puertas del 13 solo se abren desde adentro.
+4. Si alguien te llama con la voz de un conocido, no contestes.
+5. Nada de lo que te regalen en el 13 es gratis.
+6. Si ves tu propia puerta, ya es tarde.
+
+## Personajes fijos
+
+| Personaje | Papel | Aspecto | Voz |
+| --- | --- | --- | --- |
+| Don Ernesto | Portero de noche y narrador de cada episodio. Abre y cierra la historia desde la portería. | Unos 70 años, gorra de portero, bigote blanco, chaqueta azul gastada. Casi nunca se le ven los ojos: la visera los tapa. | Grave, lenta, bogotana, con calma de quien ya vio todo. Una sola voz de ElevenLabs para toda la serie. |
+| La voz del 13 | Quien habla desde detrás de las puertas. Nunca se ve. | Solo luz verde por la rendija, una mano o un ojo. | Imita la voz de alguien que el protagonista conoce. |
+
+Cada episodio suma un protagonista invitado (domiciliaria, inquilino nuevo, técnico del ascensor, niño que se perdió, policía…). Se le ve de espaldas, en silueta o en primeros planos de ojos y manos, para no necesitar sincronía de labios.
+
+## El misterio de la temporada
+
+Pistas sembradas en el fondo, una o dos por episodio, que no se explican:
+
+- El libro de visitantes de la portería tiene firmas de personas que nunca bajaron.
+- El reloj de la portería siempre marca las 12:13.
+- La puerta 13-13 es la única cuya placa no está rayada, pero está vacía.
+- **Revelación final de la temporada:** don Ernesto es el inquilino de la 13-13. Dijo su nombre hace 60 años, y por eso nadie en el edificio recuerda cómo se llama de verdad. "Ernesto" es el nombre que lee en su placa de portero.
+
+## Estructura de cada episodio (65 s aprox.)
+
+1. **Gancho (0–5 s):** una imagen y una frase imposibles. El visor del ascensor marca 13.
+2. **Quién y por qué (5–15 s):** don Ernesto presenta al protagonista y qué vino a hacer al edificio.
+3. **La llegada (15–25 s):** el ascensor, el pasillo verde y la puerta.
+4. **La tentación (25–40 s):** la voz del 13 pide algo: un nombre, una respuesta, que entre.
+5. **El momento límite (40–50 s):** el protagonista casi rompe la regla, o la rompe sin saberlo.
+6. **El giro (50–58 s):** la consecuencia, que el espectador entiende un segundo antes que el personaje.
+7. **La regla (58–62 s):** la tarjeta "REGLA N" en pantalla, leída por don Ernesto.
+8. **Cierre y siguiente (62–66 s):** una pregunta para los comentarios y el título del próximo episodio.
+
+## Por qué no es contenido repetitivo
+
+- Cada episodio tiene una historia, un protagonista y un giro distintos. El formato se repite, pero la historia no.
+- La narración y los textos son siempre nuevos y propios.
+- Los decorados fijos (ascensor, pasillo, portería) se reutilizan como en cualquier serie, que es justo lo que la hace barata.
+- No publicar dos episodios con el mismo tipo de giro seguidos.
+
+## Lista de episodios propuestos
+
+| # | Título | Protagonista | Regla |
+| --- | --- | --- | --- |
+| 1 | La entrega | Valeria, domiciliaria | 1. Nunca digas tu nombre |
+| 2 | Once llamadas | Andrés, inquilino nuevo del 9 | 4. No contestes a una voz conocida |
+| 3 | El técnico | Wilson, técnico del ascensor | 2. Si se detiene en el 13, no salgas |
+| 4 | Regalo de bienvenida | Doña Inés, vecina del 5 | 5. Nada es gratis |
+| 5 | La niña del 13-09 | Samuel, 10 años, perdido | 3. Las puertas solo se abren desde adentro |
+| 6 | 13-13 | Don Ernesto | 6. Si ves tu propia puerta, ya es tarde |
+
+## Tono y límites
+
+- Miedo por sugerencia: sombras, sonidos y lo que no se ve. Sin sangre, sin violencia explícita y sin muertes en pantalla.
+- Nada de lugares, marcas ni personas reales. El Edificio Almagro es inventado.
+- Español neutro con sabor bogotano en don Ernesto ("sumercé", "mijo"), sin exagerarlo.

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "nombre": "Tinta verde",
+    "canal": "PISO 13 (antología de misterio en episodios verticales)",
+    "version": 1,
+    "fecha": "2026-12-14",
+    "alcance": "Norma visual obligatoria para todo lo que esté en piso13/. No aplica a Armero ni a Katie.",
+    "originalidad": "Mundo, personajes, reglas y diseño propios. No se copian personajes, títulos, tipografías de marca ni el aspecto de ninguna otra serie o canal."
+  },
+  "formato": {
+    "resolucion": "1080 x 1920 vertical",
+    "fps": 30,
+    "duracion_objetivo_s": [60, 75],
+    "ritmo": "Un cambio de imagen cada 2 a 4 s (unas 20 a 25 imágenes por episodio). Dentro de cada imagen siempre hay algo en movimiento: zoom lento, parallax, parpadeo de luz o temblor.",
+    "zonas_seguras": "Dejar libre el 18 % inferior y el 14 % derecho (controles de Shorts, Reels y TikTok)."
+  },
+  "paleta": {
+    "negro": "#0B0B0C",
+    "tinta": "#16161A",
+    "gris_oscuro": "#2E2E33",
+    "gris_medio": "#6B6B70",
+    "hueso": "#EDE8DD",
+    "verde_13": "#8CFF5A",
+    "verde_13_sombra": "#2F6B1E",
+    "rojo_visor": "#FF3B2F",
+    "regla": "Todo es blanco, negro y grises. El verde #8CFF5A solo aparece en lo que viene del piso 13: la luz del pasillo, el visor del ascensor, la rendija de las puertas y los ojos de la voz. Si algo es verde, el espectador sabe que es del 13. El rojo solo para el visor normal del ascensor."
+  },
+  "trazo": {
+    "linea": "Tinta negra gruesa (6 a 10 px a 1080 de ancho), sin degradados suaves.",
+    "sombras": "Tramas de puntos (semitono) en lugar de degradados. Grano de papel suave sobre todo el cuadro.",
+    "luz": "Contraste alto: la mayor parte del cuadro en negro y solo una zona iluminada.",
+    "personajes": "De espaldas, en silueta o en primer plano de ojos y manos. Nunca bocas hablando: así no hace falta sincronía de labios."
+  },
+  "tipografia": {
+    "titulos_y_reglas": "Bebas Neue (licencia OFL, en identidad/fuentes)",
+    "subtitulos": "Oswald, peso 500 a 600 (licencia OFL, en identidad/fuentes)",
+    "marca_de_serie": "Arriba a la izquierda 'PISO 13' y a la derecha 'EP 0N', en hueso al 70 %."
+  },
+  "subtitulos": {
+    "posicion": "Tercio inferior, por encima de la zona segura (centro en el 68 % de la altura).",
+    "estilo": "Oswald 600, 58 px, hueso, sin caja; contorno negro de 6 px.",
+    "resaltado": "La palabra clave de cada frase en verde #8CFF5A solo si se refiere al piso 13; si no, en blanco puro.",
+    "longitud": "Máximo 6 palabras por bloque, 2 líneas como máximo."
+  },
+  "tarjeta_de_regla": {
+    "fondo": "Negro con grano.",
+    "etiqueta": "'REGLA N' en Bebas Neue sobre una franja verde #8CFF5A con texto negro.",
+    "texto": "La regla en Bebas Neue, hueso, 120 a 150 px, alineada a la izquierda.",
+    "duracion_s": 3.5
+  },
+  "movimiento": {
+    "base": "Animación limitada hecha por código sobre ilustraciones fijas por capas: zoom lento (2 a 6 % por plano), parallax de 2 o 3 capas, temblor de cámara en sustos y parpadeo de la luz verde.",
+    "cortes": "Cortes secos. Para los sustos, 2 o 3 cuadros en negro antes de la imagen.",
+    "prohibido": "Animación de personajes cuadro a cuadro y sincronía de labios."
+  },
+  "sonido": {
+    "voces": "Tres como máximo por episodio: don Ernesto (narrador fijo), el protagonista y la voz del 13.",
+    "ambiente": "Zumbido eléctrico del ascensor y de la luz verde en todo el episodio.",
+    "golpes": "Un golpe grave en cada tarjeta de regla y en el giro.",
+    "musica": "Drone grave sin melodía; silencio total 1 s antes del giro."
+  },
+  "reglas_de_contenido": "Miedo por sugerencia. Sin sangre, sin violencia explícita, sin muertes en pantalla, sin lugares, marcas ni personas reales."
+}
