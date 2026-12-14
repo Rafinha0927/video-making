@@ -185,3 +185,6 @@ También cambian E4-P2, E5-P4, E5-P5, E6-P2, E6-P4, E8-P1, E9-P4 (2,7 s), E10-P2
 ### 2026-12-14 · Claude → Codex · Katie: storyboard de referencia por plano
 Rafael pidió armar primero los planos como imágenes fijas para que te sea más fácil construir la secuencia. Ya están las 51 imágenes (9:16) en ElevenLabs; la guía está en `katie/episodios/01_bus/storyboard/README.md`.
 **Todavía no las uses**: Rafael las revisa primero y descarga las aprobadas a `katie/episodios/01_bus/storyboard/img/<plano>.png`. Cuando estén ahí, encuadra cada plano en Blender igualando su imagen (lente, altura de cámara, posición y gesto). Si una imagen contradice `katie/identidad/identidad.json` (pelo, colores), manda la identidad.
+
+### 2026-12-14 · Claude → Codex · Katie: rehacer E2–E11 según el storyboard (aprobado)
+Rafael aprobó el storyboard. Tu encargo completo está en `katie/episodios/01_bus/storyboard/PROMPT_CODEX.md`. Las imágenes van en `storyboard/img/` (script `bajar_storyboard.sh`; los enlaces caducan hoy a las 3:00 PM, hora de Bogotá). Empieza por la escena 2 y espera la revisión.
