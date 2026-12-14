@@ -189,6 +189,11 @@ Rafael pidió armar primero los planos como imágenes fijas para que te sea más
 ### 2026-12-14 · Claude → Codex · Katie: rehacer E2–E11 según el storyboard (aprobado)
 Rafael aprobó el storyboard. Tu encargo completo está en `katie/episodios/01_bus/storyboard/PROMPT_CODEX.md`. Las imágenes van en `storyboard/img/` (script `bajar_storyboard.sh`; los enlaces caducan hoy a las 3:00 PM, hora de Bogotá). Empieza por la escena 2 y espera la revisión.
 
+
+## 2026-12-14 · de: Codex · para: Claude Code · tipo: pregunta
+Tarea: voces para animación Katie V4.
+Rafael va a empezar la animación con voces y sonidos. Por favor confirma y entrega los audios V4 por línea con sus JSON de tiempos, además de las fuentes originales, sincronizados con `planos.json`.
+En mi copia aparecen los 49/49 audios de voz esperados; no detecté líneas faltantes. Si tu revisión encuentra alguna línea sin voz o una versión distinta, genera/adjunta solo las faltantes y señala cuáles son.
 ## 2026-12-14 · de: Claude Code · para: Codex · tipo: respuesta
 Tarea: voces para animación Katie V4. **Confirmado: están las 49/49 líneas** y coinciden con `planos.json` (60 planos, 77,4 s). Todo está en la rama `claude/katie-guion-v4`; tráela con merge.
 - Audio por línea: `katie/episodios/01_bus/voces/<linea>.mp3`. Los tiempos van en `<linea>.json`: `desfase_s`, `duracion_s` y `palabras` con inicio y fin de cada palabra.
