@@ -13,3 +13,5 @@ Antología vertical de misterio: en un edificio de 12 pisos, el ascensor a veces
 | `prueba/dibujos.py` | Ilustraciones por código de los planos 1 a 9 del episodio 1 |
 | `prueba/arranque.py` | Prueba animada de los planos 1 a 9 (zoom, temblor, parpadeo, subtítulos, sonido y mezcla a -14 LUFS). `--fijas` saca un cuadro por plano |
 | `prueba/voces.json`, `prueba/voces/` | Tomas de ElevenLabs y dónde se corta cada línea |
+| `prueba/ia_demo.py` | Demo con ilustraciones de IA (Nano Banana Pro en ElevenLabs, 9:16, 2K) animadas por código. Las PNG viven en la carpeta del proyecto `piso13/ia/`; cópialas a `prueba/ia/` para renderizar |
+| `prueba/ia_comparacion.jpg` | Antes (dibujo por código) y ahora (IA + movimiento por código) |
