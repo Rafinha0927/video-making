@@ -20,7 +20,7 @@ Para cada plano, **abre su PNG y míralo antes de tocar el script** `katie/episo
 - **Luz y color:** el tono general del plano (ver sección 3).
 - **Textos en pantalla:** los mismos textos en español y bien escritos (por ejemplo "EN VIVO", "Esposa", "Campeón", "PUNTUALIDAD", "ÚLTIMA HORA", "PASAJERA AGRESIVA", "EMPLEADO DEL MES", "98.000"). Nunca los pongas en espejo: el bug del texto "Esposa" invertido sigue abierto.
 
-Si la imagen contradice `identidad.json`, **manda la identidad**. Por ejemplo: personajes originales, nada que se parezca a Roblox ni a otro juego, sin marcas reales, el ámbar #F5A400 solo para Katie y zonas seguras libres (18 % abajo y 14 % a la derecha). Algunas imágenes traen detalles inventados que no deben pasar al video: nombres de ciudades en los chats, letreros de fondo o logos. Ignóralos.
+Si la imagen contradice `identidad.json`, **manda la identidad**. Por ejemplo: personajes originales, nada que se parezca a Roblox ni a otro juego, sin marcas reales, el ámbar #F5A400 solo para Katie y zonas seguras libres (18 % abajo y 14 % a la derecha). Algunas imágenes traen detalles inventados que no deben pasar al video: nombres de ciudades en los chats, letreros de fondo o logos. Ignóralos. En concreto: "CITY TRANSIT" y el letrero en inglés de E10-P4, "SCHOOL" en E10-P7 y el letrero azul del bus en E2-P2 pasan a español o se quitan ("OFICINA" sí se queda). En E10-P3 los emojis de risa van como stickers 2D planos encima del plano, no como objetos 3D.
 
 No uses las imágenes del storyboard como textura, fondo ni plano final. Son referencia. Las pantallas de los teléfonos (live, llamada o noticia) sí se hacen como textura, pero diseñada por ti y con la misma información.
 
