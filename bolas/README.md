@@ -53,3 +53,21 @@ Todos los valores por defecto están en `DEFECTO`, al principio de `bolas.py`.
 sintetizado (`Pista`), fuentes y textos. Un modo nuevo, como "sigue el punto",
 "toca al ritmo" o "test yourself", es un archivo nuevo que dibuja cada cuadro con PIL,
 lo pasa a `Video.escribir` y pone sus sonidos en una `Pista`.
+
+## Minijuego "Will it escape?" (`escapa.py`)
+
+Una pelota dentro de un anillo que gira con una abertura. Cada rebote la agranda, así que
+cada vez le cuesta más salir. Hay un temporizador, un "uhhh" de público en cada casi-escape,
+una pausa de "Will it get out? Comment YES or NO" justo antes del desenlace y, al final,
+"ESCAPED!" con el anillo explotando o "TRAPPED!". Termina en bucle. Los textos están en inglés
+y se cambian en `DEFECTO`, al principio del archivo.
+
+```
+python bolas/escapa.py --buscar sale        # busca la semilla con escape más dramático (cerca del final)
+python bolas/escapa.py --buscar atrapada    # busca una semilla donde no sale y casi lo logra
+python bolas/escapa.py --semilla 92         # renderiza esa semilla
+python bolas/escapa.py --semilla 92 --cuadro 27.6   # imagen fija
+```
+
+Parámetros útiles: `limite` (segundos del reto), `abertura_grados`, `vueltas_por_segundo`,
+`radio_inicial`, `crece_por_rebote`, colores y textos.
