@@ -1,0 +1,54 @@
+# Plantilla "¿Se desbordará?" (videos de bolas)
+
+Todo se genera en código: física, dibujo y sonido. No gasta créditos de ElevenLabs ni de ningún servicio.
+
+Un círculo, un obstáculo que gira en el centro y una bola. Cada vez que una bola golpea
+el obstáculo (o la pared, según la regla) se divide en dos. Las bolas crecen hasta llenar
+el círculo, aparece "¡LLENO!" y en los últimos segundos todas se recogen en una sola bola
+en el punto de partida: el final empalma con el inicio (bucle perfecto).
+
+## Instalar (una vez)
+
+Necesitas Python 3.10+ y ffmpeg.
+
+```
+pip install -r bolas/requirements.txt
+```
+
+## Hacer un video
+
+```
+python bolas/bolas.py bolas/configs/ejemplo.json            # 1080x1920, 60 fps (~1,5 min de render)
+python bolas/bolas.py bolas/configs/ejemplo.json --rapido   # prueba barata: 540x960, 30 fps
+python bolas/bolas.py bolas/configs/ejemplo.json --cuadro 20  # solo una imagen del segundo 20
+python bolas/bolas.py --variar 7                            # variante aleatoria con semilla 7
+```
+
+El video sale en `out/`. Cada semilla de `--variar` cambia título, obstáculo, giro, regla,
+tamaño de bola, paleta, fondo, escala musical y duración, así que no hay dos videos iguales.
+La misma semilla siempre da el mismo video.
+
+## Parámetros principales (en el JSON)
+
+| Clave | Qué hace | Valores |
+|---|---|---|
+| `titulo`, `subtitulo`, `texto_final` | textos en pantalla | texto |
+| `duracion` | segundos del video | 45–60 |
+| `fraccion_llenado` | en qué punto del video se llena | 0.6–0.85 |
+| `radio_bola` | tamaño de las bolas (más pequeñas = más bolas) | 8–20 |
+| `llenado` | qué tanto del círculo ocupan al final | 0.3–0.6 |
+| `obstaculo` | forma que gira | `barra`, `cruz`, `aspas`, `triangulo`, `rampa`, `anillo_roto` |
+| `giro` | cómo gira | `constante`, `acelera`, `vaiven` |
+| `vueltas_por_segundo`, `sentido` | velocidad y dirección (1 / -1) | |
+| `regla` | qué divide una bola | `obstaculo`, `pared`, `ambos` |
+| `paleta`, `fondo`, `color_*` | colores | hex |
+| `escala`, `nota_base` | música de los choques | `pentatonica`, `mayor`, `menor`; MIDI |
+
+Todos los valores por defecto están en `DEFECTO`, al principio de `bolas.py`.
+
+## Añadir otros modos (retos)
+
+`comun.py` tiene lo que comparte cualquier video: escritura del mp4 (`Video`), audio
+sintetizado (`Pista`), fuentes y textos. Un modo nuevo, como "sigue el punto",
+"toca al ritmo" o "test yourself", es un archivo nuevo que dibuja cada cuadro con PIL,
+lo pasa a `Video.escribir` y pone sus sonidos en una `Pista`.
