@@ -40,6 +40,7 @@ La misma semilla siempre da el mismo video.
 | `obstaculo` | forma que gira | `barra`, `cruz`, `aspas`, `triangulo`, `rampa`, `anillo_roto` |
 | `giro` | cómo gira | `constante`, `acelera`, `vaiven` |
 | `vueltas_por_segundo`, `sentido` | velocidad y dirección (1 / -1) | |
+| `cara_activa`, `color_cara` | con `una`, solo la cara de color del obstáculo duplica, y destella al hacerlo; con `ambas`, cualquier lado | `una`, `ambas`; hex |
 | `regla` | qué divide una bola | `obstaculo`, `pared`, `ambos` |
 | `paleta`, `fondo`, `color_*` | colores | hex |
 | `escala`, `nota_base` | música de los choques | `pentatonica`, `mayor`, `menor`; MIDI |
