@@ -66,7 +66,7 @@ def visor(numero="13", verde=True):
     return _vineta(img)
 
 
-def porteria():
+def porteria(ernesto=True, mostrador=True):
     """Plano 3: la portería, don Ernesto tras el mostrador y el reloj en 12:13."""
     img = Image.new("RGB", (W, H), (34, 34, 38))
     d = ImageDraw.Draw(img)
@@ -80,25 +80,27 @@ def porteria():
     # 12:13
     for ang, largo, ancho in ((np.radians(13 * 6), r - 30, 8), (np.radians(0 + 13 * 0.5), r - 60, 12)):
         d.line([(cx, cy), (cx + np.sin(ang) * largo, cy - np.cos(ang) * largo)], fill=NEGRO, width=ancho)
-    # don Ernesto: cuerpo, cabeza, gorra con visera, bigote
-    ex, ey = 400, 820
-    d.polygon([(ex - 230, 1250), (ex + 230, 1250), (ex + 170, ey + 120), (ex - 170, ey + 120)], fill=(40, 52, 78), outline=NEGRO)
-    d.rectangle([ex - 60, ey + 60, ex + 60, ey + 140], fill=(150, 112, 88))
-    d.ellipse([ex - 105, ey - 120, ex + 105, ey + 110], fill=(160, 120, 92), outline=NEGRO, width=10)
-    d.chord([ex - 120, ey - 190, ex + 120, ey + 10], 180, 360, fill=(36, 46, 70), outline=NEGRO, width=10)
-    d.polygon([(ex - 140, ey - 82), (ex + 150, ey - 82), (ex + 110, ey - 42), (ex - 120, ey - 42)], fill=NEGRO)
-    # sombra de la visera sobre los ojos (trama)
-    sombra = Image.new("L", (W, H), 0)
-    ImageDraw.Draw(sombra).rectangle([ex - 105, ey - 45, ex + 105, ey + 20], fill=200)
-    img.paste(Image.new("RGB", (W, H), NEGRO), mask=E.semitono(sombra, 10))
-    d = ImageDraw.Draw(img)
-    _bigote(d, ex, ey + 45, 170, 50)
-    # mostrador de madera con libro de visitantes
-    d.rectangle([0, 1180, W, 1600], fill=(70, 52, 40), outline=NEGRO, width=12)
-    for y in range(1230, 1600, 70):
-        d.line([(0, y), (W, y)], fill=(52, 38, 30), width=4)
-    d.polygon([(560, 1180), (900, 1180), (930, 1130), (590, 1130)], fill=HUESO, outline=NEGRO)
-    d.line([(745, 1130), (745, 1180)], fill=NEGRO, width=4)
+    if ernesto:
+        # don Ernesto: cuerpo, cabeza, gorra con visera, bigote
+        ex, ey = 400, 820
+        d.polygon([(ex - 230, 1250), (ex + 230, 1250), (ex + 170, ey + 120), (ex - 170, ey + 120)], fill=(40, 52, 78), outline=NEGRO)
+        d.rectangle([ex - 60, ey + 60, ex + 60, ey + 140], fill=(150, 112, 88))
+        d.ellipse([ex - 105, ey - 120, ex + 105, ey + 110], fill=(160, 120, 92), outline=NEGRO, width=10)
+        d.chord([ex - 120, ey - 190, ex + 120, ey + 10], 180, 360, fill=(36, 46, 70), outline=NEGRO, width=10)
+        d.polygon([(ex - 140, ey - 82), (ex + 150, ey - 82), (ex + 110, ey - 42), (ex - 120, ey - 42)], fill=NEGRO)
+        # sombra de la visera sobre los ojos (trama)
+        sombra = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(sombra).rectangle([ex - 105, ey - 45, ex + 105, ey + 20], fill=200)
+        img.paste(Image.new("RGB", (W, H), NEGRO), mask=E.semitono(sombra, 10))
+        d = ImageDraw.Draw(img)
+        _bigote(d, ex, ey + 45, 170, 50)
+    if mostrador:
+        # mostrador de madera con libro de visitantes
+        d.rectangle([0, 1180, W, 1600], fill=(70, 52, 40), outline=NEGRO, width=12)
+        for y in range(1230, 1600, 70):
+            d.line([(0, y), (W, y)], fill=(52, 38, 30), width=4)
+        d.polygon([(560, 1180), (900, 1180), (930, 1130), (590, 1130)], fill=HUESO, outline=NEGRO)
+        d.line([(745, 1130), (745, 1180)], fill=NEGRO, width=4)
     # lámpara de escritorio: única luz cálida
     luz = Image.new("L", (W, H), 0)
     ImageDraw.Draw(luz).ellipse([520, 1000, 980, 1260], fill=255)
@@ -194,7 +196,7 @@ def ernesto_cerca():
     return _vineta(img, cx, 1000, 0.3)
 
 
-def ascensor_interior(verde=False):
+def ascensor_interior(verde=False, valeria=True):
     """Planos 7 y 8: dentro del ascensor, Valeria de espaldas frente al panel."""
     base_col = (60, 62, 66)
     img = Image.new("RGB", (W, H), base_col)
@@ -218,12 +220,13 @@ def ascensor_interior(verde=False):
     d.polygon([(930, 700), (1040, 640), (1040, 1180), (930, 1150)], fill=(96, 96, 102), outline=NEGRO)
     for i in range(6):
         d.ellipse([965, 700 + i * 70, 995, 730 + i * 70], fill=(60, 60, 66), outline=NEGRO, width=3)
-    # Valeria de espaldas: pelo recogido, chaqueta, maleta cuadrada
-    vx = 470
-    d.polygon([(vx - 250, H), (vx + 250, H), (vx + 190, 1180), (vx - 190, 1180)], fill=(28, 28, 30), outline=NEGRO)
-    d.rectangle([vx - 230, 820, vx + 230, 1220], fill=(36, 36, 40), outline=NEGRO, width=10)
-    d.ellipse([vx - 110, 760, vx + 110, 990], fill=(20, 16, 14), outline=NEGRO, width=8)
-    d.ellipse([vx - 50, 700, vx + 50, 800], fill=(20, 16, 14), outline=NEGRO, width=6)
+    if valeria:
+        # Valeria de espaldas: pelo recogido, chaqueta, maleta cuadrada
+        vx = 470
+        d.polygon([(vx - 250, H), (vx + 250, H), (vx + 190, 1180), (vx - 190, 1180)], fill=(28, 28, 30), outline=NEGRO)
+        d.rectangle([vx - 230, 820, vx + 230, 1220], fill=(36, 36, 40), outline=NEGRO, width=10)
+        d.ellipse([vx - 110, 760, vx + 110, 990], fill=(20, 16, 14), outline=NEGRO, width=8)
+        d.ellipse([vx - 50, 700, vx + 50, 800], fill=(20, 16, 14), outline=NEGRO, width=6)
     if verde:
         img = Image.blend(img, Image.new("RGB", (W, H), VERDE_S), 0.42)
         img = E.resplandor(img, m, VERDE, 300, 0.8)

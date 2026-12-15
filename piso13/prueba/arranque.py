@@ -16,6 +16,7 @@ from PIL import Image, ImageDraw
 
 import dibujos as D
 import estilo as E
+import personajes as PJ
 
 AQUI = Path(__file__).resolve().parent
 FPS, W, H, SR = 30, E.W, E.H, 48000
@@ -39,12 +40,12 @@ def planos():
         dict(n=1, imgs=[(0, v("10", False)), (0.55, v("11", False)), (1.1, v("12", False)), (1.65, v("13"))],
              min=2.6, voz=None, zoom=(1.0, 1.1), sacude=[(1.65, 0.5, 18)], sfx=[("ding", 1.65), ("golpe", 1.65)]),
         dict(n=2, imgs=[(0, "titulo")], min=2.2, voz="e1", zoom=(1.0, 1.04), parpadeo=True, marca=False),
-        dict(n=3, imgs=[(0, D.porteria())], min=3.0, voz="e2", zoom=(1.02, 1.1), centro=(0.4, 0.45), sfx=[("tictac", 0)]),
+        dict(n=3, imgs=[(0, None)], min=3.0, voz="e2", zoom=(1.02, 1.1), centro=(0.4, 0.45), sfx=[("tictac", 0)]),
         dict(n=4, imgs=[(0, D.entrada())], min=3.0, voz="e3", zoom=(1.12, 1.02), sfx=[("lluvia", 0)]),
         dict(n=5, imgs=[(0, D.celular())], min=2.5, voz="v1", zoom=(1.0, 1.08), sfx=[("noti", 0.1)]),
-        dict(n=6, imgs=[(0, D.ernesto_cerca())], min=3.0, voz="e4", zoom=(1.08, 1.0)),
-        dict(n=7, imgs=[(0, D.ascensor_interior(False))], min=2.5, voz=None, zoom=(1.0, 1.06), sfx=[("zumbido", 0)]),
-        dict(n=8, imgs=[(0, D.ascensor_interior(False)), (0.8, D.ascensor_interior(True))], min=2.5, voz=None,
+        dict(n=6, imgs=[(0, None)], min=3.0, voz="e4", zoom=(1.08, 1.0)),
+        dict(n=7, imgs=[(0, None)], min=2.5, voz=None, zoom=(1.0, 1.06), sfx=[("zumbido", 0)]),
+        dict(n=8, imgs=[(0, None)], min=2.5, voz=None,
              zoom=(1.06, 1.1), sacude=[(0.8, 0.7, 26)], parpadeo_desde=0.8, sfx=[("golpe", 0.8)]),
         dict(n=9, imgs=[(0, D.pasillo())], min=3.5, voz="e5", zoom=(1.0, 1.14), puertas=True, parpadeo=True,
              sfx=[("zumbido", 0)]),
@@ -57,9 +58,77 @@ def planos():
             p["dur"] = max(p["min"], inicio_voz + dur_voz(p["voz"]) + 0.45)
         else:
             p["dur"] = p["min"]
+        if p["n"] == 6:  # al final levanta la cabeza y se le ven los ojos
+            p["dur"] += 0.9
         p["t0"] = t
         t += p["dur"]
+    animar(lista)
     return lista, t
+
+
+def animar(lista):
+    """Planos con personajes articulados (personajes.py) en lugar de dibujos fijos."""
+    por_n = {p["n"]: p for p in lista}
+    # plano 3: don Ernesto tras el mostrador
+    fondo3 = D.porteria(ernesto=False, mostrador=False).convert("RGBA")
+    mostrador = mostrador_rgba()
+    er3 = PJ.ernesto(0.28, (400, 1176))
+    p3 = por_n[3]
+
+    def a3(t, p=p3):
+        pose, al = PJ.pose_ernesto(t, voz(p["voz"]), p["t_voz"])
+        img = er3.dibujar(fondo3.copy(), pose, al)
+        img.alpha_composite(mostrador)
+        return img.convert("RGB")
+    p3["anim"] = a3
+    # plano 6: primer plano; al terminar de hablar levanta la cabeza
+    fondo6 = Image.new("RGBA", (W, H), (22, 22, 26, 255))
+    er6 = PJ.ernesto(1.0, (540, 1960))
+    p6 = por_n[6]
+    fin = p6["t_voz"] + dur_voz(p6["voz"])
+
+    def a6(t, p=p6):
+        pose, al = PJ.pose_ernesto(t, voz(p["voz"]), p["t_voz"], mira_arriba=(fin - 0.1, fin + 3))
+        return er6.dibujar(fondo6.copy(), pose, al).convert("RGB")
+    p6["anim"] = a6
+    # planos 7 y 8: Valeria en el ascensor; en el 8 todo se vuelve verde y ella se sobresalta
+    f7 = D.ascensor_interior(False, valeria=False).convert("RGBA")
+    f8 = D.ascensor_interior(True, valeria=False).convert("RGBA")
+    va = PJ.valeria(1.0, (470, 1960))
+    d7 = por_n[7]["dur"]
+
+    def a7(t):
+        pose, al = PJ.pose_valeria(t, alcanza=(0.8, 2.0))
+        return va.dibujar(f7.copy(), pose, al).convert("RGB")
+
+    def a8(t):
+        verde = t >= 0.8
+        pose, al = PJ.pose_valeria(d7 + t, alcanza=(-9, -8))
+        if verde:  # sobresalto: se encoge y gira la cabeza hacia arriba, al visor
+            k = PJ.suave((t - 0.8) / 0.15) * (1 - 0.4 * PJ.suave((t - 1.3) / 0.6))
+            r, dx, dy, sx, sy = pose["cuerpo"]
+            pose["cuerpo"] = (r, dx, dy + 18 * k, sx, sy - 0.02 * k)
+            pose["cabeza"] = (pose["cabeza"][0] - 6 * k, pose["cabeza"][1], -14 * k, 1, 1 - 0.06 * k)
+        img = va.dibujar((f8 if verde else f7).copy(), pose, al)
+        if verde:
+            img = Image.blend(img, Image.new("RGBA", (W, H), (*E.VERDE_S, 255)), 0.3)
+        return img.convert("RGB")
+    por_n[7]["anim"] = a7
+    por_n[8]["anim"] = a8
+
+
+def mostrador_rgba():
+    capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(capa)
+    d.rectangle([0, 1180, W, 1600], fill=(70, 52, 40, 255), outline=E.NEGRO, width=12)
+    for y in range(1230, 1600, 70):
+        d.line([(0, y), (W, y)], fill=(52, 38, 30), width=4)
+    d.polygon([(560, 1180), (900, 1180), (930, 1130), (590, 1130)], fill=E.HUESO, outline=E.NEGRO)
+    d.line([(745, 1130), (745, 1180)], fill=E.NEGRO, width=4)
+    puntos = E.semitono(Image.linear_gradient("L").resize((W, H)).point(lambda v: max(0, int((v - 150) * 1.6))), 16)
+    capa.paste(Image.new("RGBA", (W, H), (*E.NEGRO, 255)), (0, 0), Image.fromarray(
+        np.minimum(np.asarray(puntos), np.asarray(capa.getchannel("A")))))
+    return capa
 
 
 # ---------- imagen por cuadro ----------
@@ -118,6 +187,8 @@ def cuadro(p, t, f):
     for desde, im in p["imgs"]:
         if t >= desde:
             base = im
+    if "anim" in p:
+        base = p["anim"](t)
     if base == "titulo":
         base = titulo(t)
     dur = p["dur"]
