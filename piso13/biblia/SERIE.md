@@ -4,13 +4,13 @@ Antología de misterio y terror suave en episodios verticales de 60 a 75 s. Cada
 
 ## La premisa en una línea
 
-En el Edificio Almagro, en el centro de Bogotá, el ascensor a veces se detiene en un piso que no existe. Detrás de cada puerta del piso 13 hay alguien que quiere algo tuyo.
+En el Edificio Almagro, en el centro de una gran ciudad (sin nombrarla), el ascensor a veces se detiene en un piso que no existe. Detrás de cada puerta del piso 13 hay alguien que quiere algo tuyo.
 
 ## El mundo
 
 | Elemento | Descripción |
 | --- | --- |
-| Edificio Almagro | Edificio de 1958 en el centro de Bogotá, 12 pisos, fachada de ladrillo, portería con mostrador de madera. Inventado: no es un edificio real. |
+| Edificio Almagro | Edificio de 1958 en el centro de una gran ciudad (sin nombrarla), 12 pisos, fachada de ladrillo, portería con mostrador de madera. Inventado: no es un edificio real. |
 | El ascensor | Cabina de acero con espejo rayado, panel de botones del 1 al 12 y un visor de números rojos. Cuando va al 13, el visor se pone verde y ningún botón está encendido. |
 | El pasillo del 13 | Largo, alfombra gastada, luz verde que parpadea, puertas numeradas 13-01 a 13-13. Las placas de nombre de las puertas están rayadas. |
 | La portería | Mostrador, libro de visitantes, un radio viejo y un reloj de pared que se detiene a las 12:13. |
@@ -33,7 +33,7 @@ Se revela una regla por episodio, como tarjeta en pantalla ("REGLA 1"). La lista
 | Don Ernesto | Portero de noche y narrador de cada episodio. Abre y cierra la historia desde la portería. | Unos 70 años, gorra de portero, bigote blanco, chaqueta azul gastada. Casi nunca se le ven los ojos: la visera los tapa. | Grave, lenta, con calma de quien ya vio todo. ElevenLabs: Jerome (`qqab7XtemzUr6wYwGSrQ`), modelo eleven_v4, para toda la serie. |
 | La voz del 13 | Quien habla desde detrás de las puertas. Nunca se ve. | Solo luz verde por la rendija, una mano o un ojo. | Imita la voz de alguien que el protagonista conoce. |
 
-Cada episodio suma un protagonista invitado (domiciliaria, inquilino nuevo, técnico del ascensor, niño que se perdió, policía…). Se le ve de espaldas, en silueta o en primeros planos de ojos y manos, para no necesitar sincronía de labios.
+Cada episodio suma un protagonista invitado (repartidora, inquilino nuevo, técnico del ascensor, niño que se perdió, policía…). Se le ve de espaldas, en silueta o en primeros planos de ojos y manos, para no necesitar sincronía de labios.
 
 ## El misterio de la temporada
 
@@ -68,7 +68,7 @@ Ritmo: ningún plano quieto dura más de 4 s, hay un sonido nuevo o un cambio de
 
 | # | Título | Protagonista | Regla |
 | --- | --- | --- | --- |
-| 1 | La entrega | Valeria, domiciliaria | 1. Nunca digas tu nombre |
+| 1 | La entrega | Valeria, repartidora | 1. Nunca digas tu nombre |
 | 2 | Once llamadas | Andrés, inquilino nuevo del 9 | 4. No contestes a una voz conocida |
 | 3 | El técnico | Wilson, técnico del ascensor | 2. Si se detiene en el 13, no salgas |
 | 4 | Regalo de bienvenida | Doña Inés, vecina del 5 | 5. Nada es gratis |
@@ -79,4 +79,4 @@ Ritmo: ningún plano quieto dura más de 4 s, hay un sonido nuevo o un cambio de
 
 - Miedo por sugerencia: sombras, sonidos y lo que no se ve. Sin sangre, sin violencia explícita y sin muertes en pantalla.
 - Nada de lugares, marcas ni personas reales. El Edificio Almagro es inventado.
-- Español neutro con sabor bogotano en don Ernesto ("sumercé", "mijo"), sin exagerarlo.
+- Español neutro latinoamericano, sin modismos de ningún país (nada de "mija", "sumercé" ni "parce"). Don Ernesto trata de usted; la voz del 13 tutea.

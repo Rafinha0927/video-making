@@ -20,10 +20,10 @@
     "gris_oscuro": "#2E2E33",
     "gris_medio": "#6B6B70",
     "hueso": "#EDE8DD",
-    "verde_13": "#8CFF5A",
-    "verde_13_sombra": "#2F6B1E",
-    "rojo_visor": "#FF3B2F",
-    "regla": "Todo es blanco, negro y grises. El verde #8CFF5A solo aparece en lo que viene del piso 13: la luz del pasillo, el visor del ascensor, la rendija de las puertas y los ojos de la voz. Si algo es verde, el espectador sabe que es del 13. El rojo solo para el visor normal del ascensor."
+    "verde_13": "#7F9A6A",
+    "verde_13_sombra": "#26331F",
+    "rojo_visor": "#8A2B23",
+    "regla": "Todo es blanco, negro y grises. El verde #7F9A6A solo aparece en lo que viene del piso 13: la luz del pasillo, el visor del ascensor, la rendija de las puertas y los ojos de la voz. Si algo es verde, el espectador sabe que es del 13. El rojo solo para el visor normal del ascensor."
   },
   "trazo": {
     "linea": "Tinta negra gruesa (6 a 10 px a 1080 de ancho), sin degradados suaves.",
@@ -39,12 +39,12 @@
   "subtitulos": {
     "posicion": "Tercio inferior, por encima de la zona segura (centro en el 68 % de la altura).",
     "estilo": "Oswald 600, 58 px, hueso, sin caja; contorno negro de 6 px.",
-    "resaltado": "La palabra clave de cada frase en verde #8CFF5A solo si se refiere al piso 13; si no, en blanco puro.",
+    "resaltado": "La palabra clave de cada frase en verde #7F9A6A solo si se refiere al piso 13; si no, en blanco puro.",
     "longitud": "Máximo 6 palabras por bloque, 2 líneas como máximo."
   },
   "tarjeta_de_regla": {
     "fondo": "Negro con grano.",
-    "etiqueta": "'REGLA N' en Bebas Neue sobre una franja verde #8CFF5A con texto negro.",
+    "etiqueta": "'REGLA N' en Bebas Neue sobre una franja verde #7F9A6A con texto negro.",
     "texto": "La regla en Bebas Neue, hueso, 120 a 150 px, alineada a la izquierda.",
     "duracion_s": 3.5
   },

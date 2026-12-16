@@ -10,7 +10,7 @@ Versión de unos 2 minutos 40 segundos de la misma historia que `01_la_entrega.m
 | Formato | 1080 × 1920, 30 fps (entra en Shorts, que permite hasta 3 min) |
 | Pistas del misterio | Reloj en 12:13 (planos 4 y 41); libro de visitantes con firmas viejas (plano 9); placa de la 13-13 sin rayar (plano 24) |
 
-**Personajes:** don Ernesto (narrador, portero), Valeria (24 años, domiciliaria) y la voz del 13 (habla con la voz de la mamá de Valeria).
+**Personajes:** don Ernesto (narrador, portero), Valeria (24 años, repartidora) y la voz del 13 (habla con la voz de la mamá de Valeria).
 
 ## Cómo se sostiene la atención
 
@@ -41,10 +41,10 @@ Reglas de ritmo:
 | 4 | 9,0–12,0 | Medio | Portería: don Ernesto bajo la visera; reloj de pared en 12:13. | ERNESTO: «Y yo les cuento quién se baja.» | Tictac |
 | **2. El pedido** | | | | | |
 | 5 | 12,0–15,0 | General | Puerta de vidrio bajo la lluvia; llega una moto y se apaga. | ERNESTO: «Esa noche llovía como hoy.» | Lluvia, moto |
-| 6 | 15,0–18,0 | Medio | Silueta de Valeria con la maleta de domicilios, empapada, empuja la puerta. | ERNESTO: «Llegó una muchacha con un pedido.» | Puerta, campanita |
-| 7 | 18,0–21,0 | Detalle | Celular: «Entregar en: Apto 1303 · Edificio Almagro · 11:58 p. m.» | VALERIA: «Buenas noches. Un domicilio para el mil trescientos tres.» | Notificación |
+| 6 | 15,0–18,0 | Medio | Silueta de Valeria con la mochila de reparto, empapada, empuja la puerta. | ERNESTO: «Llegó una muchacha con un pedido.» | Puerta, campanita |
+| 7 | 18,0–21,0 | Detalle | Celular: «Entregar en: Apto 1303 · Edificio Almagro · 11:58 p. m.» | VALERIA: «Buenas noches. Un pedido para el mil trescientos tres.» | Notificación |
 | 8 | 21,0–24,0 | Primer plano | Ernesto, solo bigote y visera; deja de escribir. | — | El tictac se detiene un segundo |
-| 9 | 24,0–27,5 | Detalle | Libro de visitantes abierto: firmas con tinta vieja, la última de 1964. Ernesto pasa la página despacio. | ERNESTO: «Firme aquí la entrada, mija. Solo la hora.» | Papel |
+| 9 | 24,0–27,5 | Detalle | Libro de visitantes abierto: firmas con tinta vieja, la última de 1964. Ernesto pasa la página despacio. | ERNESTO: «Firme aquí la entrada, señorita. Solo la hora.» | Papel |
 | 10 | 27,5–31,0 | Medio | Valeria mira el directorio del edificio: pisos 1 a 12. | VALERIA: «Pero aquí no hay piso trece.» | — |
 | 11 | 31,0–34,0 | Primer plano | Ernesto sonríe bajo el bigote. | ERNESTO: «Para usted sí.» | Drone sube |
 | 12 | 34,0–37,0 | Detalle | La mano de Ernesto le da una ficha de ascensor con un «13» rayado. | ERNESTO: «Suba. El ascensor sabe adónde va.» | Ficha sobre el mostrador |
@@ -59,7 +59,7 @@ Reglas de ritmo:
 | 20 | 58,5–62,0 | Medio | Valeria se sobresalta y se pega a la pared del ascensor. | ERNESTO: «Cuando el ascensor llega al trece…» | Silencio |
 | 21 | 62,0–65,0 | General | Las puertas se abren solas: el pasillo verde, largo, parpadeando. | ERNESTO: «…uno ya no decide si se baja.» | Zumbido de la luz |
 | **4. El pasillo** | | | | | |
-| 22 | 65,0–68,0 | Detalle | Los tenis de Valeria pisan la alfombra gastada. | VALERIA: «Es dejar el pedido y ya.» | Pasos ahogados |
+| 22 | 65,0–68,0 | Detalle | Las zapatillas de Valeria pisan la alfombra gastada. | VALERIA: «Es dejar el pedido y ya.» | Pasos ahogados |
 | 23 | 68,0–71,5 | Medio | Puertas con las placas rayadas. Zoom lento por el pasillo. | ERNESTO: «Todas esas placas tuvieron nombre alguna vez.» | Respiración |
 | 24 | 71,5–75,0 | Detalle | Una sola placa limpia: «13-13». Debajo, una rendija oscura. | — | Un golpe adentro |
 | 25 | 75,0–78,0 | Primer plano | Valeria la mira y sigue de largo, más rápido. | — | Pasos más rápidos |
@@ -68,20 +68,20 @@ Reglas de ritmo:
 | 28 | 84,0–87,0 | Detalle | …y antes de tocarlo, el cerrojo se abre solo. | — | Cerrojo, uno, dos, tres |
 | 29 | 87,0–92,0 | Medio | Se abre una rendija de luz verde. Silencio total. | — | Silencio |
 | **5. La voz** | | | | | |
-| 30 | 92,0–95,0 | Primer plano | En la rendija, un ojo verde parpadea. | VOZ (como su mamá): «¿Valeria? ¿Eres tú, mija?» | Drone |
+| 30 | 92,0–95,0 | Primer plano | En la rendija, un ojo verde parpadea. | VOZ (como su mamá): «¿Valeria? ¿Eres tú, hija?» | Drone |
 | 31 | 95,0–98,0 | Primer plano | Los ojos de Valeria, muy abiertos. | VALERIA (susurro): «¿Mamá?» | — |
 | 32 | 98,0–102,0 | Detalle | Foto en el celular de Valeria: ella con su mamá. Texto: «Mamá ♥ 1968–2023». | ERNESTO: «La mamá de Valeria había muerto hacía tres años.» | Nota grave de piano |
 | 33 | 102,0–105,5 | Primer plano | La rendija se abre un poco más. | VOZ: «Te extrañé tanto. Entra, que está lloviendo.» | Lluvia lejana, que no debería oírse |
 | 34 | 105,5–108,5 | Detalle | El pie de Valeria avanza un paso hacia la puerta. | ERNESTO: «Casi entra.» | Drone sube |
-| 35 | 108,5–111,5 | Detalle | Valeria se frena: aprieta la correa de la maleta. | VALERIA: «Usted no es ella.» | Corte seco |
+| 35 | 108,5–111,5 | Detalle | Valeria se frena: aprieta la correa de la mochila. | VALERIA: «Usted no es ella.» | Corte seco |
 | 36 | 111,5–115,0 | Primer plano | El ojo verde se entrecierra. | VOZ (más grave): «Entonces dígame a nombre de quién viene el pedido.» | — |
 | 37 | 115,0–118,0 | Detalle | Los labios de Valeria, apretados. | ERNESTO: «Ella sabía que eso no se dice.» | Corazón |
-| 38 | 118,0–121,5 | Medio | Una mano pálida sale de la rendija con un celular. Pantalla: «Firme aquí para confirmar la entrega.» | VOZ (otra vez dulce): «Entonces firme aquí, mija. Y se va.» | — |
+| 38 | 118,0–121,5 | Medio | Una mano pálida sale de la rendija con un celular. Pantalla: «Firme aquí para confirmar la entrega.» | VOZ (otra vez dulce): «Entonces firma aquí, hija. Y se va.» | — |
 | 39 | 121,5–125,0 | Detalle | El dedo de Valeria duda sobre la pantalla. | ERNESTO: «Firmar no es decir. ¿O sí?» | Corazón más rápido |
 | 40 | 125,0–128,0 | Detalle | Firma «Valeria». El trazo queda verde y brilla. | — | Silencio total el último segundo |
 | **6. El giro y la regla** | | | | | |
 | 41 | 128,0–131,0 | Negro | 3 cuadros en negro y la puerta se cierra de golpe. | — | Portazo, golpe grave |
-| 42 | 131,0–135,0 | Medio | Portería: Valeria sale del ascensor, confundida, sin la maleta. El reloj sigue en 12:13. | ERNESTO: «Ya bajó. ¿Y usted cómo se llama, mija?» | Tictac |
+| 42 | 131,0–135,0 | Medio | Portería: Valeria sale del ascensor, confundida, sin la mochila. El reloj sigue en 12:13. | ERNESTO: «Ya bajó. ¿Y usted cómo se llama, señorita?» | Tictac |
 | 43 | 135,0–139,0 | Primer plano | Valeria abre la boca para contestar. Los ojos se le quedan vacíos. | VALERIA: «Yo… no sé.» | — |
 | 44 | 139,0–144,0 | Detalle | El libro de visitantes: debajo de la firma de 1964 aparece una nueva entrada sin nombre, con la hora 12:13. | ERNESTO: «Ella no fue la primera. Y no va a ser la última.» | Pluma sobre papel |
 | 45 | 144,0–152,0 | Tarjeta | REGLA 1: «NUNCA DIGAS TU NOMBRE EN EL PISO 13.» | ERNESTO: «Regla número uno: nunca diga su nombre en el trece. Y escribirlo… también cuenta.» | Golpe grave |
@@ -106,3 +106,7 @@ Reglas de ritmo:
 | Coste en ElevenLabs | Una toma por personaje | Igual: una toma por personaje con todas sus frases |
 
 Las marionetas de don Ernesto y Valeria y los decorados se reutilizan sin cambios. El coste extra es sobre todo tiempo de render, no créditos.
+
+## Idioma
+
+Español neutro latinoamericano, sin modismos de un solo país. Don Ernesto trata de usted a todos; la voz del 13 tutea, como lo haría una mamá.
