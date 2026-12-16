@@ -20,3 +20,7 @@ Proyecto: Short animado "La noche de Armero" para el canal de Rafael. Respóndel
 ## Canal de Katie (carpeta `katie/`)
 
 Es otro canal, con otra identidad. Todo lo que esté en `katie/` sigue `katie/identidad/identidad.json`, `katie/biblia/KATIE.md` y `katie/animacion/GUIA.md`, no la identidad de Armero. Los guiones van en `katie/guiones/` con la plantilla `katie/guiones/PLANTILLA.md`. El reparto de áreas entre Claude Code y Codex y las reglas de ahorro son las mismas.
+
+## Canal PISO 13 (carpeta `piso13/`)
+
+Tercer canal: antología de misterio con animación limitada por código. Todo lo que esté en `piso13/` sigue `piso13/identidad/identidad.json` y `piso13/biblia/SERIE.md`. Los guiones van en `piso13/guiones/`. El reparto de áreas y las reglas de ahorro son las mismas.

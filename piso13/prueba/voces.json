@@ -1,0 +1,89 @@
+{
+  "_nota": "Cortes de las tomas de ElevenLabs (segundos dentro de cada archivo). Ernesto: Jerome (qqab7XtemzUr6wYwGSrQ), Valeria: Jennifer (Y11rBAl8on4Ba9ZpY3DY), modelo eleven_v4.",
+  "e1": {
+    "archivo": "ernesto_ep1.wav",
+    "inicio": 0.03,
+    "fin": 3.05,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "Este edificio tiene doce pisos."
+      }
+    ]
+  },
+  "e2": {
+    "archivo": "ernesto_ep1.wav",
+    "inicio": 4.38,
+    "fin": 7.72,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "Pero a veces…"
+      },
+      {
+        "desde": 1.46,
+        "texto": "el ascensor sube a uno más."
+      }
+    ]
+  },
+  "e3": {
+    "archivo": "ernesto_ep1.wav",
+    "inicio": 9.08,
+    "fin": 13.5,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "Esa noche llegó Valeria,"
+      },
+      {
+        "desde": 1.88,
+        "texto": "con un pedido para el 1303."
+      }
+    ]
+  },
+  "e4": {
+    "archivo": "ernesto_ep1.wav",
+    "inicio": 14.72,
+    "fin": 17.45,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "Suba, mija."
+      },
+      {
+        "desde": 1.04,
+        "texto": "El ascensor sabe adónde va."
+      }
+    ]
+  },
+  "e5": {
+    "archivo": "ernesto_ep1.wav",
+    "inicio": 18.52,
+    "fin": 23.1,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "En este edificio hay una regla:"
+      },
+      {
+        "desde": 2.6,
+        "texto": "uno no se baja en el 13."
+      }
+    ]
+  },
+  "v1": {
+    "archivo": "valeria_ep1.wav",
+    "inicio": 0.12,
+    "fin": 3.35,
+    "bloques": [
+      {
+        "desde": 0,
+        "texto": "¿Mil trescientos tres?"
+      },
+      {
+        "desde": 1.9,
+        "texto": "¿Eso existe?"
+      }
+    ]
+  }
+}
