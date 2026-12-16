@@ -1,0 +1,10 @@
+{
+  "titulo": "¿Se desbordará?",
+  "subtitulo": "si tocan el lado amarillo, se duplican",
+  "salida": "out/bolas_ejemplo.mp4",
+  "obstaculo": "barra",
+  "giro": "constante",
+  "vueltas_por_segundo": 0.18,
+  "regla": "obstaculo",
+  "duracion": 50
+}

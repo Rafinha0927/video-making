@@ -1,0 +1,2 @@
+InterDisplay-Black.otf: Inter, de Rasmus Andersson (https://rsms.me/inter).
+Licencia SIL Open Font License 1.1: se puede usar, incluir y redistribuir libremente.
