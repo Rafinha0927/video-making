@@ -25,6 +25,15 @@ NOMBRES = ["EASY", "HARD", "TESTRON"]
 T_REVELAR, T_FINAL = 1.8, 2.4
 AREA = (90, 520, 990, 1420)
 
+# Serie: un Short por nivel con 30 s para buscar ("--nivel 1|2|3")
+SERIE = [(5, 0.8, 30, "EASY"), (6, 1.2, 30, "MEDIUM"), (8, 1.7, 30, "IMPOSSIBLE")]
+NIVEL_SOLO = None
+if "--nivel" in sys.argv:
+    NIVEL_SOLO = int(sys.argv[sys.argv.index("--nivel") + 1])
+    n_, v_, s_, nom_ = SERIE[NIVEL_SOLO - 1]
+    NIVELES, NOMBRES = [(n_, v_, s_)], [nom_]
+    T_REVELAR, T_FINAL = 2.2, 2.6
+
 semilla = 2
 if "--semilla" in sys.argv:
     semilla = int(sys.argv[sys.argv.index("--semilla") + 1])
@@ -46,7 +55,7 @@ d0 = ImageDraw.Draw(fondo)
 marca(d0, W)
 texto_centrado(d0, W, 150, "Find the one", cargar_fuente(104), TESTRON["blanco"])
 texto_centrado(d0, W, 270, "going backwards", cargar_fuente(104), TESTRON["amarillo"])
-F_NIV, F_RELOJ, F_NUM = cargar_fuente(56), cargar_fuente(120), cargar_fuente(30)
+F_NIV, F_RELOJ, F_NUM, F_NUM_CH = cargar_fuente(56), cargar_fuente(120), cargar_fuente(30), cargar_fuente(22)
 F_GRANDE, F_MED = cargar_fuente(110), cargar_fuente(62)
 PAL = TESTRON["paleta"]
 
@@ -81,7 +90,8 @@ def rejilla(im, datos, tl, mostrar_numeros=True):
     if mostrar_numeros:
         d = ImageDraw.Draw(im)
         for j, (x, y) in enumerate(cs):
-            d.text((x - paso * 0.47, y - paso * 0.47), str(j + 1), font=F_NUM, fill=(150, 150, 180))
+            d.text((x - paso * 0.48, y - paso * 0.48), str(j + 1), font=F_NUM if paso > 130 else F_NUM_CH,
+                   fill=(150, 150, 180))
     return cs, paso
 
 
@@ -93,7 +103,11 @@ def dibujar(t):
     if datos:
         i = datos["i"]
         col = TESTRON["rojo"] if i == len(NIVELES) - 1 else TESTRON["amarillo"]
-        texto_centrado(d, W, 400, f"LEVEL {i + 1}/{len(NIVELES)} · {NOMBRES[i]}", F_NIV, col)
+        if NIVEL_SOLO:
+            col = TESTRON["rojo"] if NIVEL_SOLO == 3 else TESTRON["amarillo"]
+            texto_centrado(d, W, 400, f"LEVEL {NIVEL_SOLO}/3 · {NOMBRES[i]}", F_NIV, col)
+        else:
+            texto_centrado(d, W, 400, f"LEVEL {i + 1}/{len(NIVELES)} · {NOMBRES[i]}", F_NIV, col)
     if tipo == "buscar":
         rejilla(im, datos, t - ini)
         quedan = fin - t
@@ -113,8 +127,13 @@ def dibujar(t):
     u = (t - fases[-1][0]) / T_FINAL
     last = fases[-2][3]
     rejilla(im, last, 0, False)
-    return cartel(im, [("How many did", F_MED, TESTRON["blanco"]), ("you find?", F_MED, TESTRON["blanco"]),
-                       ("Comment your score /3", F_MED, TESTRON["amarillo"])], min(1, u * 5), 970, 230)
+    if NIVEL_SOLO:
+        sig = {1: "Level 2 is harder…", 2: "Level 3 is IMPOSSIBLE", 3: "Did you find it?"}[NIVEL_SOLO]
+        abajo = "Follow for the next level" if NIVEL_SOLO < 3 else "Comment if you got it"
+        return cartel(im, [(sig, F_MED, TESTRON["blanco"]), (abajo, F_MED, TESTRON["amarillo"])],
+                      min(1, u * 5), 970, 200)
+    return cartel(im, [("Did you find", F_MED, TESTRON["blanco"]), ("all 3?", F_GRANDE, TESTRON["amarillo"])],
+                  min(1, u * 5), 970, 200)
 
 
 pista = Pista(T)
@@ -129,4 +148,4 @@ for ini, fin, tipo, datos in fases:
     elif tipo == "revelar":
         acierto(pista, ini + 0.05)
 
-ejecutar("out/testron_find_backwards.mp4", T, dibujar, pista)
+ejecutar("out/testron_find_backwards" + (f"_nivel{NIVEL_SOLO}" if NIVEL_SOLO else "") + ".mp4", T, dibujar, pista)

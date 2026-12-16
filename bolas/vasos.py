@@ -169,7 +169,7 @@ def dibujar(t):
     escena(im, SLOTS, [PISO] * 3, 1, [0, 0, 0])
     u = (t - fases[-1][0]) / T_FINAL
     return cartel(im, [("How many did", f_media, TESTRON["blanco"]), ("you get right?", f_media, TESTRON["blanco"]),
-                       ("Comment your score /3", f_media, TESTRON["amarillo"])], min(1, u * 5), 760, 240)
+                       ("Did you follow it?", f_media, TESTRON["amarillo"])], min(1, u * 5), 760, 240)
 
 
 # ---------------------------------------------------------------- sonido
