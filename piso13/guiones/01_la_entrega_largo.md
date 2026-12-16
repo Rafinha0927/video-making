@@ -74,9 +74,9 @@ Reglas de ritmo:
 | 33 | 102,0–105,5 | Primer plano | La rendija se abre un poco más. | VOZ: «Te extrañé tanto. Entra, que está lloviendo.» | Lluvia lejana, que no debería oírse |
 | 34 | 105,5–108,5 | Detalle | El pie de Valeria avanza un paso hacia la puerta. | ERNESTO: «Casi entra.» | Drone sube |
 | 35 | 108,5–111,5 | Detalle | Valeria se frena: aprieta la correa de la mochila. | VALERIA: «Usted no es ella.» | Corte seco |
-| 36 | 111,5–115,0 | Primer plano | El ojo verde se entrecierra. | VOZ (más grave): «Entonces dígame a nombre de quién viene el pedido.» | — |
+| 36 | 111,5–115,0 | Primer plano | El ojo verde se entrecierra. | VOZ (más grave): «Entonces dime a nombre de quién viene el pedido.» | — |
 | 37 | 115,0–118,0 | Detalle | Los labios de Valeria, apretados. | ERNESTO: «Ella sabía que eso no se dice.» | Corazón |
-| 38 | 118,0–121,5 | Medio | Una mano pálida sale de la rendija con un celular. Pantalla: «Firme aquí para confirmar la entrega.» | VOZ (otra vez dulce): «Entonces firma aquí, hija. Y se va.» | — |
+| 38 | 118,0–121,5 | Medio | Una mano pálida sale de la rendija con un celular. Pantalla: «Firme aquí para confirmar la entrega.» | VOZ (otra vez dulce): «Entonces firma aquí, hija. Y te vas.» | — |
 | 39 | 121,5–125,0 | Detalle | El dedo de Valeria duda sobre la pantalla. | ERNESTO: «Firmar no es decir. ¿O sí?» | Corazón más rápido |
 | 40 | 125,0–128,0 | Detalle | Firma «Valeria». El trazo queda verde y brilla. | — | Silencio total el último segundo |
 | **6. El giro y la regla** | | | | | |
