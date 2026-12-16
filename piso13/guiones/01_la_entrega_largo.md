@@ -109,4 +109,4 @@ Las marionetas de don Ernesto y Valeria y los decorados se reutilizan sin cambio
 
 ## Idioma
 
-Español neutro latinoamericano, sin modismos de un solo país. Don Ernesto trata de usted a todos; la voz del 13 tutea, como lo haría una mamá.
+Español neutro, sin nacionalidad ni modismos de ningún país. Don Ernesto trata de usted a todos; la voz del 13 tutea, como lo haría una mamá.

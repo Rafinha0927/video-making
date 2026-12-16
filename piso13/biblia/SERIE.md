@@ -79,4 +79,4 @@ Ritmo: ningún plano quieto dura más de 4 s, hay un sonido nuevo o un cambio de
 
 - Miedo por sugerencia: sombras, sonidos y lo que no se ve. Sin sangre, sin violencia explícita y sin muertes en pantalla.
 - Nada de lugares, marcas ni personas reales. El Edificio Almagro es inventado.
-- Español neutro latinoamericano, sin modismos de ningún país (nada de "mija", "sumercé" ni "parce"). Don Ernesto trata de usted; la voz del 13 tutea.
+- Español neutro, sin nacionalidad ni modismos de ningún país (nada de "mija", "sumercé" ni "parce"). Don Ernesto trata de usted; la voz del 13 tutea.
