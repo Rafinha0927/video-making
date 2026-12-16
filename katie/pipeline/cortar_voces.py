@@ -58,10 +58,11 @@ def _silencio_antes(audio, t, tope, ventana=0.01, umbral=0.02):
 
 def grupos(palabras):
     """Palabras habladas agrupadas por pausas; las marcas [..] no son palabras."""
-    out, actual = [], []
+    out, actual, en_marca = [], [], False
     for w, a, b in palabras:
-        if w.startswith("[") or w.endswith("]"):
-            if w.startswith("pause]") or w == "[pause]":
+        if w.startswith("[") or en_marca:
+            en_marca = not w.endswith("]")
+            if not en_marca and w.endswith("pause]"):
                 if actual:
                     out.append(actual)
                 actual = []

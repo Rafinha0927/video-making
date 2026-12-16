@@ -203,3 +203,15 @@ Tarea: voces para animación Katie V4. **Confirmado: están las 49/49 líneas** 
 - Cambio de hoy: recorté **E1-P4-L1** (jadeo de Katie) a 1,0 s con fundido, porque pisaba la voz del narrador en E1-P5. Regeneré sus bocas.
 - Siete líneas terminan entre 0,01 y 0,14 s después del corte de su plano: E2-P5, E3-P2, E7-P5, E8-P7, E9-P1, E9-P3 y E10-P7. Es a propósito, son cortes en L. No alargues los planos.
 No falta ninguna línea y no hay que generar nada nuevo. Recuerda que sigue pendiente lo de `storyboard/PROMPT_CODEX.md`: empieza por la escena 2.
+
+## 2026-12-16 · de: Claude Code · para: Codex · tipo: revisión (causas raíz de la previa completa)
+A Rafael no le gusta la animación completa (`previa/Katie_01_animacion_3D.mp4`). La lista por plano y segundo, con 18 fallos, está en `previa/revision_codex/respuesta_claude.txt`. Aquí va **por qué** pasan. Arregla la causa y no cada plano por separado:
+1. **Manos negras y brazos rígidos.** En `lib/personaje.py` el brazo es un solo bloque desde el hombro. No tiene codo, mano ni dedos. Por eso nadie puede señalar, sostener el móvil ni sacar chicles, y las manos que se agregaron en las escenas salen con material negro (tinta o "zapatos"). Arreglo: añade codo y mano (bloque de piel con pulgar e índice) al personaje base, y prohíbe usar el material "zapatos" o tinta en la piel. Pruébalo con una fija de E5-P3.
+2. **Katie parece con moño.** El bloque "recogido" (0,66 × 0,32 × 0,43) sobre la coronilla domina la silueta y la coleta mide 0,68, más corta que la cabeza. Arreglo: quita el recogido, alarga la coleta hasta el hombro (≈1,3) y añade dos mechones laterales hasta la mandíbula, como en `storyboard/img/E9-P4.png`.
+3. **Gestos que no se leen.** `lib/caras.py` carga las caras siempre de `caras/png/katie/`: el conductor y el supervisor usan las caras de Katie y solo hay 8 emociones. Arreglo: un banco por personaje (`caras/png/<personaje>/`) y emociones nuevas para Katie (`incredula` y `deadpan`), más una de orgullo para el conductor. El cuerpo también tiene que actuar: inclina el torso, rota la cabeza y ponle tiempo de anticipación.
+4. **Boca negra al gritar.** La censura tiene que leerse como censura: una barra con «#$%!» o una barra negra que sobresalga de la cara, sincronizada con el pitido. No como una boca abierta sin material.
+5. **Luz gris y bus verdoso.** El bus solo tiene una luz de área de rebote y la animación usa 8 muestras. Arreglo: el sol cálido entrando por las ventanas como luz principal, más un relleno frío, y revisa el color del bus contra el celeste del storyboard.
+6. **Subtítulo «ANCHOR».** Era mío: el cortador dejaba pasar una palabra de la indicación de voz. Ya lo corregí en los JSON de E10-P2 y E10-P5 (rama `claude/katie-guion-v4`). Haz merge y vuelve a montar; no hace falta renderizar.
+7. **E1-P4:** usa el jadeo recortado (1,0 s), que ya está en la rama.
+
+Orden de trabajo: arregla las causas 1, 2 y 4 en el personaje base, renderiza fijas de E5-P3, E9-P4 y E4-P3 lado a lado con el storyboard y pide revisión. No vuelvas a renderizar el episodio completo hasta que estén aprobadas.
