@@ -44,16 +44,18 @@ Pistas sembradas en el fondo, una o dos por episodio, que no se explican:
 - La puerta 13-13 es la única cuya placa no está rayada, pero está vacía.
 - **Revelación final de la temporada:** don Ernesto es el inquilino de la 13-13. Dijo su nombre hace 60 años, y por eso nadie en el edificio recuerda cómo se llama de verdad. "Ernesto" es el nombre que lee en su placa de portero.
 
-## Estructura de cada episodio (65 s aprox.)
+## Estructura de cada episodio (2 a 3 min)
 
-1. **Gancho (0–5 s):** una imagen y una frase imposibles. El visor del ascensor marca 13.
-2. **Quién y por qué (5–15 s):** don Ernesto presenta al protagonista y qué vino a hacer al edificio.
-3. **La llegada (15–25 s):** el ascensor, el pasillo verde y la puerta.
-4. **La tentación (25–40 s):** la voz del 13 pide algo: un nombre, una respuesta, que entre.
-5. **El momento límite (40–50 s):** el protagonista casi rompe la regla, o la rompe sin saberlo.
-6. **El giro (50–58 s):** la consecuencia, que el espectador entiende un segundo antes que el personaje.
-7. **La regla (58–62 s):** la tarjeta "REGLA N" en pantalla, leída por don Ernesto.
-8. **Cierre y siguiente (62–66 s):** una pregunta para los comentarios y el título del próximo episodio.
+Cada episodio dura entre 2 y 3 minutos, para que siga entrando como Short, Reel y TikTok. Se arma en 6 tramos de 20 a 35 s, y cada tramo termina con algo que obliga a seguir viendo. El modelo es `guiones/01_la_entrega_largo.md`.
+
+1. **Gancho (0–12 s):** se muestra primero el final (una imagen imposible) y después el visor del ascensor marcando 13.
+2. **El motivo (12–40 s):** don Ernesto presenta al protagonista, qué vino a hacer y la advertencia.
+3. **La subida (40–65 s):** el ascensor sube al 13 sin que nadie lo pida.
+4. **El pasillo (65–92 s):** el pasillo verde, una pista del misterio y una puerta que reacciona.
+5. **La tentación (92–128 s):** la voz del 13 pide algo, el protagonista casi rompe la regla o la rompe sin saberlo.
+6. **El giro y la regla (128–160 s):** la consecuencia, la tarjeta "REGLA N" leída por don Ernesto, la pregunta para comentarios y el próximo episodio. El último plano repite el del gancho para cerrar el círculo.
+
+Ritmo: ningún plano quieto dura más de 4 s, hay un sonido nuevo o un cambio de luz cada 8 a 10 s, los subtítulos están siempre en pantalla y el primer segundo ya tiene imagen y voz.
 
 ## Por qué no es contenido repetitivo
 
