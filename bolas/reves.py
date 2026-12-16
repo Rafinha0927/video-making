@@ -20,9 +20,9 @@ from comun import (TESTRON, Pista, acierto, cargar_fuente, cartel, ejecutar, fon
 
 W, H = 1080, 1920
 # (lado de la cuadrícula, vueltas por segundo, segundos para buscar)
-NIVELES = [(3, 0.7, 5), (4, 1.0, 5), (5, 1.35, 5)]
+NIVELES = [(3, 0.7, 7), (4, 1.0, 7), (5, 1.35, 8)]
 NOMBRES = ["EASY", "HARD", "TESTRON"]
-T_REVELAR, T_FINAL = 1.4, 2.0
+T_REVELAR, T_FINAL = 1.8, 2.4
 AREA = (90, 520, 990, 1420)
 
 semilla = 2
