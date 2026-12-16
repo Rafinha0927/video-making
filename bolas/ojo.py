@@ -23,6 +23,11 @@ W, H = 1080, 1920
 NIVELES = [(4, 0.16, 4), (5, 0.10, 4), (6, 0.065, 4), (7, 0.04, 4), (8, 0.025, 4)]
 NOMBRES = ["EASY", "NORMAL", "HARD", "EXPERT", "TESTRON"]
 T_INTRO, T_REVELAR, T_FINAL = 1.0, 1.4, 2.8
+CORTO = "--corto" in sys.argv   # versión de ~20 s: 3 niveles, sin pausas largas
+if CORTO:
+    NIVELES = [(4, 0.13, 4), (6, 0.06, 4), (8, 0.03, 4)]
+    NOMBRES = ["EASY", "HARD", "TESTRON"]
+    T_INTRO, T_REVELAR, T_FINAL = 0.5, 1.2, 2.0
 AREA = (110, 560, 970, 1420)
 
 semilla = 4
@@ -78,8 +83,8 @@ def dibujar(t):
     d = ImageDraw.Draw(im)
     if datos:
         i = datos["nivel"]
-        col = TESTRON["rojo"] if i == 4 else TESTRON["amarillo"]
-        texto_centrado(d, W, 290, f"LEVEL {i + 1}/5 · {NOMBRES[i]}", f_nivel, col)
+        col = TESTRON["rojo"] if i == len(NIVELES) - 1 else TESTRON["amarillo"]
+        texto_centrado(d, W, 290, f"LEVEL {i + 1}/{len(NIVELES)} · {NOMBRES[i]}", f_nivel, col)
     if tipo == "intro":
         rejilla(im, datos, suave(u * 1.4))
         return im
@@ -102,7 +107,7 @@ def dibujar(t):
         return im
     u = (t - fases[-1][0]) / T_FINAL
     return cartel(im, [("How many did", f_media, TESTRON["blanco"]), ("you find?", f_media, TESTRON["blanco"]),
-                       ("Comment your score /5", f_media, TESTRON["amarillo"])], min(1, u * 5), 990, 240)
+                       (f"Comment your score /{len(NIVELES)}", f_media, TESTRON["amarillo"])], min(1, u * 5), 990, 240)
 
 
 pista = Pista(T)
@@ -116,4 +121,4 @@ for ini, fin, tipo, datos in fases:
     elif tipo == "revelar":
         acierto(pista, ini + 0.05)
 
-ejecutar("out/testron_2_only_1_percent.mp4", T, dibujar, pista)
+ejecutar("out/testron_2_only_1_percent" + ("_corto" if CORTO else "") + ".mp4", T, dibujar, pista)
