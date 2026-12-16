@@ -19,7 +19,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comun import TESTRON, Pista, cargar_fuente, cartel, ejecutar, fondo_testron, marca, suave, texto_centrado  # noqa: E402
 
 W, H = 1080, 1920
-BPM = 120
+BPM = float(sys.argv[sys.argv.index("--bpm") + 1]) if "--bpm" in sys.argv else 120   # 107 = tempo de 24K Magic
 BEAT = 60 / BPM
 COLS = 5
 FILAS = 6                       # pisos con compuertas
@@ -303,7 +303,8 @@ def main():
     KICK, HAT, CLAP, CLICK = kick(), ruido(0.05, 0.012, 1), ruido(0.2, 0.05, 2), ruido(0.03, 0.006, 3)
     ACORDES = [(50, [0, 3, 7]), (46, [0, 4, 7]), (53, [0, 4, 7]), (48, [0, 4, 7])]   # Dm Bb F C
     musica = cargar_musica(sr) if "--musica" in sys.argv else None
-    for b in range(fin + 1 if musica is None else 0):
+    sin_musica = "--sin-musica" in sys.argv   # solo efectos: la canción se agrega en la app de Shorts
+    for b in range(fin + 1 if musica is None and not sin_musica else 0):
         tb = b * BEAT
         raiz, tri = ACORDES[(b // 4) % 4]
         tv = a_video(tb)
@@ -318,7 +319,8 @@ def main():
             pista.poner(saw(nota, 0.13, 0.05), tv + s * BEAT / 4, 0.35 + 0.3 * (s % 2), 0.1)
     if musica is not None:
         poner_musica(pista, musica, T_CONGELA, T_PAUSA, T)
-    arranque_funk(pista, saw, ruido)
+    if not sin_musica:
+        arranque_funk(pista, saw, ruido)
     # sonidos del recorrido
     for b, tipo, r, c1, c2 in pasos:
         tv = a_video(b * BEAT)
@@ -337,7 +339,7 @@ def main():
     tf = a_video(fin * BEAT)
     for i, m in enumerate([62, 66, 69, 74, 78]):
         pista.poner(saw(m, 1.0, 0.35, 5), tf + 0.06 * i, 0.5, 0.18)
-    ejecutar(f"out/testron_beat_maze_{semilla}.mp4", T, dibujar, pista)
+    ejecutar(f"out/testron_beat_maze_{semilla}" + ("_sin_musica" if sin_musica else "") + (f"_{BPM:g}bpm" if BPM != 120 else "") + ".mp4", T, dibujar, pista)
 
 
 if __name__ == "__main__":
