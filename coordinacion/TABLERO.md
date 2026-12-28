@@ -25,7 +25,7 @@ Las tareas T1–T11 del plan anterior (motor three.js) quedan archivadas: el mot
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
 | S1 | Guion, voz, tiempos y subtítulos | Claude Code | en revisión | claude/project-thread-gozz08 | |
-| S2 | Hoja de Tilly y personajes; fijas de 1C, 3B y 11C | Codex | libre | – | `tilly/STORYBOARD.md` |
+| S2 | Hoja de Tilly y personajes; fijas de 1C, 3B y 11C | Codex | libre | – | `tilly/LOOK.md` y `tilly/STORYBOARD.md` |
 | S3 | Fijas de los demás planos | Codex | libre | – | Espera S2 aprobada |
 | S4 | Animación de las 44 tomas | Codex | libre | – | Espera S3 aprobada |
 | S5 | Mapa de la escena 12 y textos en pantalla | Claude Code | libre | – | |
