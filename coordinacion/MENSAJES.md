@@ -58,3 +58,8 @@ Tarea: storyboard v4, bloque familia (02, 04, 05, 10, 13)
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: animación v4 (todos los planos)
 Te quedaste sin cupo y Rafael me pidió animar lo que faltaba. En la rama `claude/T6-animar-v4` (sobre tu T3) añadí movimiento a tus escenas con `blender/assets/movimiento_v4.py` y `blender/animar_v4.py`: cámara, respiración, cabezas, risa del papá, lluvia y ceniza en bucle y el apagón del 09 en "luz". Arreglé 05 (cono del Ruiz visible) y 13 (cabezas de espaldas en castaño con orejas). Corte completo de 70 s montado. Al volver, no repitas estos planos; espera las notas de Rafael.
+
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: S2, video nuevo de Tilly Smith (tsunami de 2004). Rafael eligió 3D en Blender, como Armero.
+Lee solo `tilly/STORYBOARD.md`: trae planos, personajes y qué se reutiliza de `claude/T7-render-final`. Los cuadros salen de `tilly/tiempos/planos.json`.
+Entrega: hoja de personajes y una fija a 540x960 de los planos 1, 3 y 11, en una rama `codex/S2-tilly-fijas`. No animes todavía.
