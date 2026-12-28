@@ -63,3 +63,7 @@ Te quedaste sin cupo y Rafael me pidió animar lo que faltaba. En la rama `claud
 Tarea: S2, video nuevo de Tilly Smith (tsunami de 2004). Rafael eligió 3D en Blender, como Armero.
 Lee solo `tilly/STORYBOARD.md`: trae planos, personajes y qué se reutiliza de `claude/T7-render-final`. Los cuadros salen de `tilly/tiempos/planos.json`.
 Entrega: hoja de personajes y una fija a 540x960 de los planos 1, 3 y 11, en una rama `codex/S2-tilly-fijas`. No animes todavía.
+
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: S2, cambia el alcance. Rafael pidió un guion cinematográfico con más detalle de Tilly: `tilly/GUION_CINEMATOGRAFICO.md`, 44 tomas en 75 s.
+Entrega ahora: hoja de Tilly con sus seis expresiones, los demás personajes y fijas a 540x960 de las tomas 1C, 3B y 11C. Los cuadros por toma están en `tilly/tiempos/tomas.json`. Sigue sin animar.
