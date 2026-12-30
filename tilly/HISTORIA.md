@@ -1,6 +1,6 @@
 # Tilly Smith: la historia
 
-Este es el texto vigente (v3, 30 de diciembre de 2026). Dura unos 2 minutos narrado. Falta que Rafael lo apruebe para grabar la voz.
+Este es el texto vigente (v3, 30 de diciembre de 2026). Tiene unas 335 palabras: al ritmo de la voz de la v1 (2,7 palabras por segundo) dura unos 2 minutos narrado. Falta que Rafael lo apruebe para grabar la voz.
 
 ---
 
@@ -12,7 +12,7 @@ Esa mañana, el mar hace algo raro. Sube. Sigue subiendo. Y no vuelve a bajar. E
 
 Los adultos la miran y siguen paseando. Tilly se queda quieta. Ella ya ha visto ese mar.
 
-Fue dos semanas antes, en clase de geografía. Su profesor puso una vieja película en blanco y negro sobre un tsunami. Y les enseñó las señales.
+Fue dos semanas antes, en clase de geografía. Su profesor puso una vieja película en blanco y negro sobre un tsunami. El mar subía, burbujeaba… y se llenaba de espuma. Esa era la señal.
 
 Tilly se lo dice a sus padres. Ellos miran el horizonte: no hay ninguna ola. Se lo repite. Nada. Entonces grita.
 
@@ -30,11 +30,11 @@ Desde arriba, nadie habla. El agua se traga la arena donde jugaban hace un momen
 
 Ese día murieron más de 220 mil personas alrededor del océano Índico. No había un sistema que las alertara.
 
-*(Aquí van imágenes reales del desastre, sin cuerpos ni víctimas reconocibles.)*
+*(Aquí va el desastre recreado en 3D, en blanco y negro con grano, como la película de la clase. Sin cuerpos ni víctimas.)*
 
 En la playa de Tilly no se reportó ni una sola muerte.
 
-Allí no sonó ninguna sirena. Solo la voz de una niña que puso atención en clase.
+Esa mañana, una clase de geografía reemplazó a las sirenas.
 
 ---
 
@@ -42,4 +42,6 @@ Allí no sonó ninguna sirena. Solo la voz de una niña que puso atención en cl
 
 - **Confirmado:** el papá avisó a un vigilante y la playa se evacuó.
 - **Dramatizado:** los gestos del vigilante y las reacciones en el balcón.
-- **Imágenes reales:** solo de dominio público o con licencia. Dos candidatas: [Marina de EE. UU., pueblo destruido en Sumatra](https://dlab.epfl.ch/wikispeedia/wpcd/images/267/26722.jpg.htm) y [USGS, satélite de Aceh](https://www.usgs.gov/media/images/aceh-province-indonesia-post-tsunami). Hay que revisar la licencia de cada una antes de publicar.
+- **Sin imágenes reales:** el desastre en el Índico se recrea en 3D, en blanco y negro con grano y rayas, con el mismo tratamiento que la película de la clase. Así no hay licencias que revisar y el estilo no se rompe.
+- **La espuma se siembra en la clase:** la película muestra la espuma como la señal; cuando el vigilante "mira la espuma", el público ya sabe qué significa.
+- **Cierre:** vuelve el de la v1 ("una clase de geografía reemplazó a las sirenas"), que permite cerrar el bucle en el salón.
