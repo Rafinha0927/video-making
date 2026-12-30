@@ -1,7 +1,7 @@
 # Storyboard · Tilly Smith
 
 Estilo aprobado por Rafael (2026-12-28): 3D en Blender, como Armero. 1080x1920, 30 fps, 75 s.
-Rige `identidad/identidad.json`. **Qué se ve en cada toma, ficha de personajes, luz y sonido: `GUION_CINEMATOGRAFICO.md`.** Este archivo solo dice cómo construirlo.
+Rige `identidad/identidad.json`. **Look detallado (malla esculpida, esqueleto, SSS, niebla, etc.): `LOOK.md`, que manda en todo lo visual.** **Qué se ve en cada toma, ficha de personajes, luz y sonido: `GUION_CINEMATOGRAFICO.md`.** Este archivo solo dice cómo construirlo.
 Voz del montaje: `voz/voz_v1_montada.mp3` (la original con tres pausas). Cuadros exactos: `tiempos/planos.json` (14 escenas) y `tiempos/tomas.json` (44 tomas). No copies los números a mano en los scripts.
 
 ## Identidad de esta historia

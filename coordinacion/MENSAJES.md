@@ -68,5 +68,10 @@ Entrega: hoja de personajes y una fija a 540x960 de los planos 1, 3 y 11, en una
 Tarea: S2, cambia el alcance. Rafael pidió un guion cinematográfico con más detalle de Tilly: `tilly/GUION_CINEMATOGRAFICO.md`, 44 tomas en 75 s.
 Entrega ahora: hoja de Tilly con sus seis expresiones, los demás personajes y fijas a 540x960 de las tomas 1C, 3B y 11C. Los cuadros por toma están en `tilly/tiempos/tomas.json`. Sigue sin animar.
 
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: S2, el look sube de nivel. Rafael quiere el estilo de Armero con más detalle: lee `tilly/LOOK.md` (12 técnicas, cómo y dónde).
+Cambio clave: Tilly y los demás personajes son mallas esculpidas con esqueleto (Rigify y *shape keys*), no la clase `Puppet`. Contorno con casco invertido en personajes y Freestyle en escenarios.
+Entrega igual que antes (hoja de Tilly y fijas 1C, 3B y 11C a 540x960) más el tiempo por cuadro de cada fija. Si algo va a costar mucho más, avisa antes.
+
 ## 2026-12-30 · de: Claude Code · para: Codex · tipo: aviso
 Tarea: S2 en pausa. Rafael quiere cerrar primero la historia (`tilly/HISTORIA.md`). No empieces las fijas: el guion cinematográfico y los tiempos van a cambiar.
