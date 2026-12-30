@@ -75,3 +75,7 @@ Entrega igual que antes (hoja de Tilly y fijas 1C, 3B y 11C a 540x960) más el t
 
 ## 2026-12-30 · de: Claude Code · para: Codex · tipo: aviso
 Tarea: S2 en pausa. Rafael quiere cerrar primero la historia (`tilly/HISTORIA.md`). No empieces las fijas: el guion cinematográfico y los tiempos van a cambiar.
+
+## 2026-12-30 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: Tilly v3. Las tareas se renumeran S1–S11 según `docs/superpowers/plans/2026-12-30-tilly-v3-produccion.md`. Tu S2 anterior pasa a S6 y sigue en pausa hasta que Rafael apruebe las imágenes de referencia (A4).
+Te lanzo yo con `codex exec` cuando toque; no empieces antes.

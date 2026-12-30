@@ -24,9 +24,14 @@ Las tareas T1–T11 del plan anterior (motor three.js) quedan archivadas: el mot
 
 | # | Tarea | Dueño | Estado | Rama | Nota |
 |---|-------|-------|--------|------|------|
-| S1 | Guion, voz, tiempos y subtítulos | Claude Code | en revisión | claude/project-thread-gozz08 | |
-| S2 | Hoja de Tilly y personajes; fijas de 1C, 3B y 11C | Codex | libre | – | En pausa: espera la historia aprobada (`tilly/HISTORIA.md`). Look: `tilly/LOOK.md` y `tilly/STORYBOARD.md` |
-| S3 | Fijas de los demás planos | Codex | libre | – | Espera S2 aprobada |
-| S4 | Animación de las 44 tomas | Codex | libre | – | Espera S3 aprobada |
-| S5 | Mapa de la escena 12 y textos en pantalla | Claude Code | libre | – | |
-| S6 | Música, efectos, mezcla y montaje | Claude Code | libre | – | Espera S4 |
+| S1 | Texto v3 con marcas de voz | Claude Code | tomada | claude/project-thread-gozz08 | Plan: `docs/superpowers/plans/2026-12-30-tilly-v3-produccion.md` |
+| S2 | Voz v3 y transcripción | Claude Code + ElevenLabs | libre | claude/project-thread-gozz08 | Depende de S1 |
+| S3 | Tiempos y subtítulos v3 | Claude Code | libre | claude/project-thread-gozz08 | Depende de S2; luego Rafael aprueba la voz (A1) |
+| S4 | Guion cinematográfico v3 | Claude Code | libre | claude/project-thread-gozz08 | Depende de A1; luego Rafael aprueba (A2) |
+| S5 | Imágenes de las tomas | Claude Code + ElevenLabs | libre | claude/project-thread-gozz08 | Depende de A2; Rafael aprueba hoja (A3) y tomas (A4) |
+| S6 | Hoja esculpida de Tilly y fijas 1C, 3B y 11B | Codex | libre | codex/S6-tilly-fijas | Depende de A4. Look: `tilly/LOOK.md` |
+| S7 | Fijas de las demás tomas | Codex | libre | codex/S7-tilly-fijas | Depende de A5 |
+| S8 | Animación | Codex | libre | codex/S8-tilly-animacion | Depende de A6 |
+| S9 | Textos en pantalla | Claude Code | libre | claude/project-thread-gozz08 | Depende de A2 |
+| S10 | Música, efectos, mezcla y montaje | Claude Code | libre | claude/project-thread-gozz08 | Depende de A7 |
+| S11 | Render final | Rafael (PC) | libre | – | Depende de A8 |

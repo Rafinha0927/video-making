@@ -77,7 +77,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 
 ---
 
-### Tarea 0: Tablero al día
+### Task 0: Tablero al día
 
 **Dueño:** Claude Code.
 
@@ -104,7 +104,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 2:** Agregar a `MENSAJES.md` un aviso a Codex: «S2 anterior pasa a S6 y sigue en pausa hasta A4. Plan: `docs/superpowers/plans/2026-12-30-tilly-v3-produccion.md`.»
 - [ ] **Paso 3:** Commit `Tilly v3: tablero S1–S11 y plan de producción` y push.
 
-### Tarea 1: Texto v3 con marcas de voz
+### Task 1: Texto v3 con marcas de voz
 
 **Dueño:** Claude Code.
 
@@ -121,7 +121,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 4:** `python3 tilly/guion/comprobar_texto.py`. Esperado: `OK: 3xx palabras iguales`.
 - [ ] **Paso 5:** Commit `Tilly v3: texto con marcas de voz` y push.
 
-### Tarea 2: Voz v3 y transcripción
+### Task 2: Voz v3 y transcripción
 
 **Dueño:** Claude Code con ElevenLabs.
 
@@ -137,7 +137,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 6:** Escuchar por la transcripción los números del Review Focus 1: deben aparecer «veintiséis», «dos mil cuatro», «diez» y «doscientas veinte mil». Si una palabra falta o está mal, regenerar solo esa frase sería un segundo cobro: preguntarle antes a Rafael.
 - [ ] **Paso 7:** Commit `Tilly v3: voz y transcripción` y push.
 
-### Tarea 3: Tiempos, pausas y subtítulos v3
+### Task 3: Tiempos, pausas y subtítulos v3
 
 **Dueño:** Claude Code.
 
@@ -168,7 +168,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 5:** Commit `Tilly v3: tiempos, pausas y subtítulos` y push.
 - [ ] **Paso 6 (A1):** Pedirle a Rafael que escuche `tilly/voz/voz_v3_montada.mp3`. No seguir sin su aprobación.
 
-### Tarea 4: Guion cinematográfico v3
+### Task 4: Guion cinematográfico v3
 
 **Dueño:** Claude Code.
 
@@ -189,7 +189,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 4:** Commit `Tilly v3: guion cinematográfico` y push. Publicar el `.md` en el documento de Claude «Tilly Smith: guion cinematográfico» para que Rafael lo lea y comente.
 - [ ] **Paso 5 (A2):** Esperar la aprobación de Rafael. Sus comentarios se aplican en `tomas.json`, nunca en el `.md`.
 
-### Tarea 5: Imágenes de las tomas en ElevenLabs
+### Task 5: Imágenes de las tomas en ElevenLabs
 
 **Dueño:** Claude Code con ElevenLabs.
 
@@ -210,7 +210,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 7:** Commit `Tilly v3: referencias de ElevenLabs` y push.
 - [ ] **Paso 8 (A4):** Rafael aprueba la hoja de contacto. Las tomas fallidas no se regeneran sin su permiso; Codex puede guiarse por el guion en esas.
 
-### Tarea 6: Hoja esculpida y 3 fijas (Codex)
+### Task 6: Hoja esculpida y 3 fijas (Codex)
 
 **Dueño:** Codex, lanzado y revisado por Claude Code.
 
@@ -232,7 +232,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 5:** Push de la rama y TABLERO en «en revisión».
 - [ ] **Paso 6 (A5):** Rafael aprueba la hoja y las fijas.
 
-### Tarea 7: Fijas de las demás tomas (Codex)
+### Task 7: Fijas de las demás tomas (Codex)
 
 **Dueño:** Codex, lanzado y revisado por Claude Code. Misma forma que la Tarea 6, en la rama `codex/S7-tilly-fijas`.
 
@@ -240,7 +240,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 2:** QA por escenario como en la Tarea 6, paso 4, más la continuidad entre tomas vecinas: posición del sol, ropa y la concha en la mano derecha.
 - [ ] **Paso 3 (A6):** Rafael aprueba la hoja de todas las fijas.
 
-### Tarea 8: Animación (Codex)
+### Task 8: Animación (Codex)
 
 **Dueño:** Codex, lanzado y revisado por Claude Code. Rama `codex/S8-tilly-animacion`.
 
@@ -248,7 +248,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 2:** QA cuadro por cuadro sobre la previa: que no parpadee la línea, contactos de pies, labios sin sincronía (no hay diálogo en pantalla) y que el corte caiga 3 cuadros antes de cada frase.
 - [ ] **Paso 3 (A7):** Rafael aprueba la previa.
 
-### Tarea 9: Textos en pantalla y escena del Índico
+### Task 9: Textos en pantalla y escena del Índico
 
 **Dueño:** Claude Code. Puede correr en paralelo desde A2.
 
@@ -260,7 +260,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 2:** Comprobación: `textos.py` hace `assert` de que cada texto cae dentro de su toma y de que ninguno se cruza con un subtítulo de `subtitulos.srt`.
 - [ ] **Paso 3:** Commit y push.
 
-### Tarea 10: Música, efectos, mezcla y montaje
+### Task 10: Música, efectos, mezcla y montaje
 
 **Dueño:** Claude Code.
 
@@ -273,7 +273,7 @@ Ninguna tarea arranca hasta que su punto anterior esté aprobado.
 - [ ] **Paso 3:** Comprobación: `ffmpeg -i tilly/Tilly_v3.mp4 -af loudnorm=print_format=summary -f null - 2>&1 | tail -12` da entre −15 y −13 LUFS. `ffprobe` da 1080 × 1920 a 30 fps y la misma duración que el último cuadro de `planos.json`.
 - [ ] **Paso 4 (A8):** Rafael aprueba el corte.
 
-### Tarea 11: Render final
+### Task 11: Render final
 
 **Dueño:** Rafael, en su PC, una sola vez.
 
