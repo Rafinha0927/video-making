@@ -1,7 +1,7 @@
 """Cortes, tomas y subtítulos a partir de los tiempos por palabra de la voz (transcripción de ElevenLabs).
 python3 tilly/tiempos/tiempos.py [--voz]
 Lee palabras.json y ../guion/tomas.json; escribe planos.json, tomas.json y subtitulos.srt.
-Con --voz monta además ../voz/voz_v1_montada.mp3: la voz original con las pausas añadidas."""
+Con --voz monta además ../voz/voz_v3_montada.mp3: la voz original con las pausas añadidas."""
 import json
 import re
 import subprocess
@@ -14,14 +14,14 @@ ADELANTO = 3   # el corte cae 3 cuadros antes de la primera palabra, igual que e
 COLA = 1.3     # segundos de imagen después de la última palabra
 # Segundos sin voz para que la imagen respire: (última palabra antes de la pausa, punto de corte en la voz original, duración).
 # El corte cae dentro de un silencio de la grabación; la voz no se recorta ni se estira.
-PAUSAS = [(37, 11.87, 2.5), (151, 51.95, 3.5), (181, 62.3, 1.0)]
-# (id del plano, primeras palabras de su frase)
+PAUSAS = [(243, 84.55, 2.5), (248, 87.15, 3.5), (327, 113.69, 1.0)]
+# (id de la escena, primeras palabras de su párrafo en HISTORIA.md)
 PLANOS = [
-    ("01_espuma", "una niña"), ("02_playa", "veintiséis de|26 de"), ("03_agua_sube", "pero el"),
-    ("04_cerveza", "encima flota"), ("05_adultos", "los adultos"), ("06_clase", "dos semanas"),
-    ("07_avisa", "tilly avisa"), ("08_insiste", "ella insiste"), ("09_vigilante", "su papá"),
-    ("10_evacuan", "vacían la"), ("11_ola", "minutos después"), ("12_indico", "ese día"),
-    ("13_balcon", "en la"), ("14_sirenas", "esa mañana"),
+    ("01_gancho", "en esta"), ("02_tilly", "se llama"), ("03_mar_raro", "esa mañana"),
+    ("04_adultos", "los adultos"), ("05_clase", "fue dos"), ("06_padres", "tilly se"),
+    ("07_dilema", "su papá"), ("08_le_cree", "le cree"), ("09_vigilante", "el vigilante"),
+    ("10_playa_vacia", "la playa"), ("11_ola", "minutos después"), ("12_desde_arriba", "desde arriba"),
+    ("13_indico", "ese día"), ("14_sin_muertes", "en la"), ("15_sirenas", "esa mañana"),
 ]
 
 
@@ -71,7 +71,7 @@ def parte(frase):
 
 
 def monta_voz():
-    origen = AQUI.parent / "voz/voz_v1.mp3"
+    origen = AQUI.parent / "voz/voz_v3.mp3"
     filtros, partes, ini = [], [], 0
     for n, (_, corte, dura) in enumerate(PAUSAS):
         filtros.append(f"[0:a]atrim={ini}:{corte},asetpts=PTS-STARTPTS,apad=pad_dur={dura}[p{n}]")
@@ -80,7 +80,7 @@ def monta_voz():
     filtros.append(f"[0:a]atrim=start={ini},asetpts=PTS-STARTPTS[fin]")
     cadena = ";".join(filtros) + ";" + "".join(partes) + f"[fin]concat=n={len(partes) + 1}:v=0:a=1[a]"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(origen), "-filter_complex", cadena, "-map", "[a]",
-                    "-b:a", "192k", str(AQUI.parent / "voz/voz_v1_montada.mp3")], check=True)
+                    "-b:a", "192k", str(AQUI.parent / "voz/voz_v3_montada.mp3")], check=True)
 
 
 palabras = json.loads((AQUI / "palabras.json").read_text())
