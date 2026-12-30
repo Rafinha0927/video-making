@@ -59,4 +59,43 @@ for _, corte, _ in const["PAUSAS"]:
     if not any(a <= corte <= b for a, b in silencios):
         falla(f"la pausa en {corte} s no cae en un silencio de 0,25 s o más")
 
+# El índice de cada pausa es la última palabra antes del corte (si no, subtítulos y audio se desfasan).
+for indice, corte, _ in const["PAUSAS"]:
+    if not palabras[indice]["s"] < corte < palabras[indice + 1]["s"]:
+        falla(f"la pausa en {corte} s no cae entre las palabras {indice} y {indice + 1}")
+
+# Subtítulos en orden, sin solaparse y dentro del video.
+def seg(t):
+    h, m, s = t.replace(",", ".").split(":")
+    return int(h) * 3600 + int(m) * 60 + float(s)
+
+anterior = 0
+for bloque in (AQUI / "subtitulos.srt").read_text().strip().split("\n\n"):
+    a, b = (seg(x.strip()) for x in bloque.split("\n")[1].split("-->"))
+    if not anterior <= a < b <= fin / FPS:
+        falla(f"subtítulo fuera de orden, solapado o fuera del video: {bloque.split(chr(10))[1]}")
+    anterior = b
+
+# Cada escena empieza en su párrafo de HISTORIA.md.
+historia = (AQUI.parent / "HISTORIA.md").read_text().split("---")[1]
+parrafos = [p for p in historia.strip().split("\n\n") if not p.startswith("*(")]
+if len(parrafos) != len(planos):
+    falla(f"{len(parrafos)} párrafos en HISTORIA.md y {len(planos)} escenas")
+limpia = lambda t: re.sub(r"[^\wáéíóúñü]", "", t.lower())
+desplazadas = []
+for i, p in enumerate(palabras):
+    desplazadas.append(p["s"] + sum(d for ultima, _, d in const["PAUSAS"] if i > ultima))
+for plano, parrafo in zip(planos, parrafos):
+    primera = limpia(parrafo.split()[0])
+    k = min(range(len(palabras)), key=lambda i: abs(desplazadas[i] * FPS - 3 - plano["a"]))
+    if plano["a"] and limpia(palabras[k]["w"]) != primera:
+        falla(f"la escena {plano['id']} empieza en «{palabras[k]['w']}», su párrafo en «{primera}»")
+
+# La voz montada existe y dura lo de la original más las pausas.
+montada = AQUI.parent / "voz/voz_v3_montada.mp3"
+dur = lambda f: float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                                               "-of", "csv=p=0", str(f)]))
+if not montada.exists() or abs(dur(montada) - dur(voz) - pausa_total) > 0.1:
+    falla("voz_v3_montada.mp3 falta o no dura la original más las pausas")
+
 print(f"OK: {len(planos)} escenas, {len(tomas)} tomas, {fin / FPS:.1f} s")
