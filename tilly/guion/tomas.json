@@ -1,0 +1,75 @@
+{
+"escenas": [
+{"n":1,"titulo":"La espuma","lugar":"Orilla, mañana","intencion":"Abrir con la pista antes de que el espectador sepa que es una pista.","luz":"Sol bajo de mañana a contraluz; la espuma brilla casi blanca.","sonido":"Burbujeo muy cercano, exagerado. Sin música los dos primeros segundos; entra una nota grave con «antes de que nadie».",
+"tomas":[
+["1A",0,"Detalle extremo","La espuma ocupa todo el cuadro. Las burbujas crecen, tiemblan y revientan.","Fija a ras de agua, 65 mm"],
+["1B",5,"Detalle","Los pies de Tilly. El agua ya le cubre los tobillos y los dedos se aferran a la arena.","Retrocede despacio"],
+["1C",10,"Primer plano","Sube por la camiseta blanca y la pulsera hasta los ojos. La espuma se refleja en ellos. Detrás, bañistas desenfocados ríen.","Grúa corta hacia arriba, termina en los ojos"]]},
+{"n":2,"titulo":"El paraíso","lugar":"Playa y hotel","intencion":"Enseñar el lugar completo y sembrar todo lo que después importa: castillo, vaso, vigilante, escalera y balcón.","luz":"Sol cálido, sombras cortas, mar turquesa. Es la escena más saturada del video.","sonido":"Olas suaves, risas, vajilla del bar. Música ligera de cuerdas pulsadas.",
+"tomas":[
+["2A",17,"Gran plano general","La bahía, las palmeras y el hotel de varios pisos. Texto: «26 de diciembre de 2004».","Dron que baja hacia la arena, 28 mm"],
+["2B",24,"Plano medio a primer plano","Presentación de Tilly: camina descalza, recoge una concha, la mira a contraluz y sonríe. Vemos las pecas, la coleta y la pulsera azul.","La acompaña de frente y se acerca a la cara"],
+["2C",33,"Plano entero","Los cuatro caminan: papá, mamá, Tilly y la hermana, que salta sobre las huellas de los demás. El agua las borra detrás.","Travelling lateral"],
+["2D",[37,0.15],"Recorrido sin voz","En un solo movimiento: castillo de arena, vaso de cerveza en la barra, vigilante que saluda, escalera del hotel y balcón vacío.","Travelling continuo que sube al balcón"]]},
+{"n":3,"titulo":"El mar no vuelve","lugar":"Orilla","intencion":"Que el espectador note la rareza con sus propios ojos. El agua sube y no se retira.","luz":"El turquesa empieza a volverse gris verdoso.","sonido":"El vaivén de las olas pierde el ritmo: solo se oye agua que llega. La música se queda en una nota sostenida.",
+"tomas":[
+["3A",38,"Plano general bajo","El mar se ve hinchado, más alto que la arena. Una sandalia empieza a flotar.","A ras de arena, 35 mm"],
+["3B",43,"Detalle","El agua rodea el castillo de arena, sube por la muralla y llega a la bandera de papel.","Fija, muy baja"],
+["3C",48,"Primer plano","El castillo se deshace. Tilly espera con la mano extendida a que el agua baje. No baja.","Empuje lento a la mano"]]},
+{"n":4,"titulo":"Como una cerveza","lugar":"Orilla y bar","intencion":"Convertir la comparación de Tilly en una imagen que se recuerde.","luz":"Agua fría arriba; ámbar dentro del vaso.","sonido":"El siseo del mar se funde con el siseo del vaso. Son el mismo sonido.",
+"tomas":[
+["4A",53,"Cenital","La superficie hierve con espuma alrededor de la sombra de Tilly.","Gira lentamente sobre el eje"],
+["4B",59,"Detalle extremo","Corte por forma: la espuma ahora es la de un vaso de cerveza que se desborda en la barra.","Misma posición y giro que 4A"]]},
+{"n":5,"titulo":"La única que mira","lugar":"Playa","intencion":"Separar a Tilly del mundo adulto.","luz":"Los adultos en luz cálida; Tilly con sombra fría en la cara.","sonido":"Risas y una radio lejana. Con «Tilly sí» todo se apaga menos el siseo.",
+"tomas":[
+["5A",64,"Plano medio","Un turista lee, otro brinda, otra toma fotos. El agua ya les moja las tumbonas y ninguno mira.","Paneo por las tumbonas"],
+["5B",69,"Plano entero","Todos se mueven a su alrededor. Tilly está inmóvil, con la concha apretada en el puño.","Empuje lento hacia ella, 50 mm"],
+["5C",71,"Primerísimo plano","Sus ojos. La pupila se dilata y dentro parpadea una luz de proyector.","Entra en la pupila y enlaza con 6A"]]},
+{"n":6,"titulo":"La clase","lugar":"Salón, dos semanas antes","intencion":"Mostrar el momento exacto en que aprendió a ver.","luz":"Oscuridad; el haz ámbar del proyector es la única fuente.","sonido":"Traqueteo del proyector y lluvia inglesa en la ventana. La música se vuelve un piano sencillo.",
+"tomas":[
+["6A",77,"Detalle","El carrete gira. El polvo flota dentro del haz de luz.","Sale del lente y sigue el haz"],
+["6B",80,"Plano general","El salón de espaldas. El profesor, en silueta, señala la pantalla. Un mapa y un globo terráqueo a los lados.","Travelling entre los pupitres"],
+["6C",84,"Pantalla completa","Película en blanco y negro con rayas y grano: el mar se hincha, hace espuma y cubre un muelle vacío.","Fija, con el temblor del proyector"],
+["6D",95,"Primer plano","Tilly dibuja una ola y puntos de espuma en su cuaderno. Levanta la vista y la luz le tiembla en la cara.","Del cuaderno a los ojos"]]},
+{"n":7,"titulo":"No hay ninguna ola","lugar":"Playa","intencion":"El peligro es invisible para quien no sabe leerlo.","luz":"Vuelve el sol, ahora duro y pálido.","sonido":"Corte seco al presente. Viento, y el siseo un poco más fuerte.",
+"tomas":[
+["7A",99,"Plano medio","Tilly corre, toma a su mamá del brazo y señala el agua. Respira rápido.","Cámara en mano suave"],
+["7B",104,"Plano de dos","Los padres se cubren los ojos con la mano y buscan en el horizonte. El papá se encoge de hombros.","Fija, a la altura de Tilly"],
+["7C",108,"Subjetivo","Lo que ellos ven: un horizonte recto, vacío y hermoso.","Fija. Es la calma más incómoda del video"]]},
+{"n":8,"titulo":"No se rinde","lugar":"Playa","intencion":"El corazón del personaje: tiene miedo y aun así insiste.","luz":"Contraluz; el borde de su pelo se enciende.","sonido":"Latido grave. En el grito no se oye su voz, solo el narrador y un silencio repentino.",
+"tomas":[
+["8A",112,"Plano medio","Tira de la mano de su papá con las dos manos. Los talones se hunden en la arena.","Fija, 35 mm"],
+["8B",[113,0.05],"Primer plano","Grita. Lágrimas en los ojos, cejas juntas. Los pájaros levantan el vuelo detrás.","Más cerca, 50 mm"],
+["8C",115,"Primerísimo plano","Cierra la boca, traga y aprieta los puños. No se mueve.","Aún más cerca, 65 mm"]]},
+{"n":9,"titulo":"Alguien escucha","lugar":"Entrada del hotel","intencion":"El gesto del papá: arriesgarse al ridículo por creerle a su hija.","luz":"Sombra del hotel contra el resplandor de la playa.","sonido":"Pasos rápidos en la arena y luego en madera. La música se tensa con cuerdas graves.",
+"tomas":[
+["9A",118,"Plano entero","El papá cruza la playa a paso rápido, mirando atrás hacia Tilly.","Travelling de espaldas"],
+["9B",126,"Plano de dos","Habla con el vigilante, se rasca la nuca, señala el mar. El vigilante sonríe por cortesía.","Fija, los dos de perfil"],
+["9C",130,"Primer plano","En las gafas del vigilante se reflejan la espuma y Tilly. La sonrisa desaparece. Levanta la radio.","Empuje al reflejo"]]},
+{"n":10,"titulo":"La playa se vacía","lugar":"Playa, escalera y balcón","intencion":"De una sola voz a cien personas en movimiento.","luz":"El sol se vela y la paleta se enfría.","sonido":"Silbato, pasos, sillas que caen. Percusión rápida.",
+"tomas":[
+["10A",136,"Plano general","El vigilante agita los brazos. La gente deja toallas y tumbonas y corre hacia el hotel.","Seguimiento lateral"],
+["10B",139,"Detalle a plano medio","Pies que suben la escalera. Tilly lleva a su hermana de la mano.","Sube con ellas"],
+["10C",144,"Plano general alto","Desde el balcón: la playa vacía. Quedan sandalias, el vaso y la bandera del castillo flotando.","Se detiene de golpe"]]},
+{"n":11,"titulo":"La ola","lugar":"Balcón y playa","intencion":"Lo que Tilly vio en clase ocurre delante de ella. Sin nadie en la playa.","luz":"Gris verdoso, casi sin sombras.","sonido":"Silencio total con «Minutos después». Con «llega la ola» entra un rugido grave que llena los segundos sin voz.",
+"tomas":[
+["11A",147,"Plano sobre el hombro","Tilly de espaldas en la baranda. Una línea blanca cruza el horizonte.","Fija"],
+["11B",149,"Gran plano general","La línea ya es una pared de agua que toca la orilla.","Fija, desde arriba, 28 mm"],
+["11C",[151,0.25],"Gran plano general, sin voz","El agua cubre la playa vacía, dobla las palmeras, arrastra las tumbonas y golpea la planta baja.","Tiembla y sube apenas con el agua"],
+["11D",[151,2.35],"Primer plano, sin voz","La cara de Tilly. No hay triunfo, solo miedo. La mano de su hermana aprieta la suya.","Empuje muy lento"]]},
+{"n":12,"titulo":"El océano","lugar":"Mapa del Índico","intencion":"Pasar de una playa a toda la tragedia, con respeto y sin mostrar víctimas.","luz":"Mapa en azul noche con puntos de luz ámbar en las costas.","sonido":"Un acorde largo. Casi nada más.",
+"tomas":[
+["12A",152,"Cenital","La onda sale del norte de Sumatra y se abre en círculos por el agua.","Se aleja despacio"],
+["12B",161,"Gran plano cenital","La onda alcanza Indonesia, Tailandia, Sri Lanka, India y Somalia. Las luces de las costas se apagan una a una.","Sigue alejándose"],
+["12C",165,"Detalle","La radio del vigilante sobre una mesa mojada. No suena nada.","Fija"]]},
+{"n":13,"titulo":"Los que subieron","lugar":"Balcón","intencion":"Dar cara a la vida que siguió.","luz":"Marfil suave; el sol vuelve entre nubes.","sonido":"Agua que escurre y gente que respira. Regresa el piano de la clase.",
+"tomas":[
+["13A",170,"Plano general","La playa cubierta de agua quieta, ramas y tumbonas rotas. Nadie en ella.","Paneo hacia el hotel"],
+["13B",178,"Plano medio","Los rostros de los huéspedes en los balcones: el turista del brindis, el vigilante, la mujer de la cámara.","Paneo lento por las caras"],
+["13C",[181,0.35],"Primer plano, sin voz","Sus padres abrazan a Tilly y a su hermana. Tilly abre el puño: todavía tiene la concha.","Baja de los ojos a la mano"]]},
+{"n":14,"titulo":"La lección","lugar":"Salón vacío","intencion":"Cerrar el círculo: lo que salvó a todos cabía en un cuaderno.","luz":"El haz del proyector y polvo dorado.","sonido":"Vuelve el traqueteo del proyector. Con «sirenas» se convierte en burbujeo y el video vuelve a empezar.",
+"tomas":[
+["14A",182,"Detalle","La concha descansa sobre el pupitre de Tilly, junto al lápiz.","Fija; enlaza por forma con 13C"],
+["14B",184,"Plano general","El salón vacío con el proyector encendido. En el cuaderno abierto, la ola que dibujó.","Avanza entre los pupitres"],
+["14C",188,"Pantalla a detalle","La luz de la pantalla se llena de puntos blancos hasta volverse espuma, igual que en 1A.","Empuje hasta llenar el cuadro"]]}
+]}

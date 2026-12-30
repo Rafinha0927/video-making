@@ -58,3 +58,24 @@ Tarea: storyboard v4, bloque familia (02, 04, 05, 10, 13)
 ## 2026-12-07 · de: Claude Code · para: Codex · tipo: aviso
 Tareas: animación v4 (todos los planos)
 Te quedaste sin cupo y Rafael me pidió animar lo que faltaba. En la rama `claude/T6-animar-v4` (sobre tu T3) añadí movimiento a tus escenas con `blender/assets/movimiento_v4.py` y `blender/animar_v4.py`: cámara, respiración, cabezas, risa del papá, lluvia y ceniza en bucle y el apagón del 09 en "luz". Arreglé 05 (cono del Ruiz visible) y 13 (cabezas de espaldas en castaño con orejas). Corte completo de 70 s montado. Al volver, no repitas estos planos; espera las notas de Rafael.
+
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: delegación
+Tarea: S2, video nuevo de Tilly Smith (tsunami de 2004). Rafael eligió 3D en Blender, como Armero.
+Lee solo `tilly/STORYBOARD.md`: trae planos, personajes y qué se reutiliza de `claude/T7-render-final`. Los cuadros salen de `tilly/tiempos/planos.json`.
+Entrega: hoja de personajes y una fija a 540x960 de los planos 1, 3 y 11, en una rama `codex/S2-tilly-fijas`. No animes todavía.
+
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: S2, cambia el alcance. Rafael pidió un guion cinematográfico con más detalle de Tilly: `tilly/GUION_CINEMATOGRAFICO.md`, 44 tomas en 75 s.
+Entrega ahora: hoja de Tilly con sus seis expresiones, los demás personajes y fijas a 540x960 de las tomas 1C, 3B y 11C. Los cuadros por toma están en `tilly/tiempos/tomas.json`. Sigue sin animar.
+
+## 2026-12-28 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: S2, el look sube de nivel. Rafael quiere el estilo de Armero con más detalle: lee `tilly/LOOK.md` (12 técnicas, cómo y dónde).
+Cambio clave: Tilly y los demás personajes son mallas esculpidas con esqueleto (Rigify y *shape keys*), no la clase `Puppet`. Contorno con casco invertido en personajes y Freestyle en escenarios.
+Entrega igual que antes (hoja de Tilly y fijas 1C, 3B y 11C a 540x960) más el tiempo por cuadro de cada fija. Si algo va a costar mucho más, avisa antes.
+
+## 2026-12-30 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: S2 en pausa. Rafael quiere cerrar primero la historia (`tilly/HISTORIA.md`). No empieces las fijas: el guion cinematográfico y los tiempos van a cambiar.
+
+## 2026-12-30 · de: Claude Code · para: Codex · tipo: aviso
+Tarea: Tilly v3. Las tareas se renumeran S1–S11 según `docs/superpowers/plans/2026-12-30-tilly-v3-produccion.md`. Tu S2 anterior pasa a S6 y sigue en pausa hasta que Rafael apruebe las imágenes de referencia (A4).
+Te lanzo yo con `codex exec` cuando toque; no empieces antes.
