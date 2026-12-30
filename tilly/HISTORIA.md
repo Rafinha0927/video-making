@@ -1,6 +1,6 @@
 # Tilly Smith: la historia
 
-Este es el texto vigente (v3, 30 de diciembre de 2026). Tiene unas 335 palabras: al ritmo de la voz de la v1 (2,7 palabras por segundo) dura unos 2 minutos narrado. Falta que Rafael lo apruebe para grabar la voz.
+Este es el texto vigente (v3, 30 de diciembre de 2026). Tiene unas 335 palabras: al ritmo de la voz de la v1 (2,7 palabras por segundo) dura unos 2 minutos narrado. Rafael decidió mantener los 2 minutos (30 de diciembre): el texto no se recorta. Falta que Rafael lo apruebe para grabar la voz.
 
 ---
 
